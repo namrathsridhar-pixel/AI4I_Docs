@@ -2,14 +2,14 @@
 
 # Create an API key
 
-Create an API key to authorise an application to access AI services. The key defines the permitted task types, the budget and the expiry.
+An API key is the credential that an application uses to authenticate its requests to models. Each key belongs to one application and receives an allocation from that application's budget.
 
 | | |
 |---|---|
+| **Objective** | Create an API key that gives an onboarded application access to models. |
 | **Role** | Institution Admin, Adopter Admin |
 | **Navigation** | **Manage > API Keys > Create API Key** |
-| **Prerequisites** | The institution has a tier and a current budget, and the application has a budget allocation |
-| **Outcome** | The application can authenticate its requests |
+| **Prerequisites** | The application is onboarded and has a budget allocation. The permissions, budget allocation and expiry of the key are decided. |
 
 ## Process flow
 
@@ -19,14 +19,17 @@ Create an API key to authorise an application to access AI services. The key def
 
 ## Procedure
 
-1. Open **Manage > API Keys** and click **Create API Key**.
-2. Enter the key name, then select the application and the permissions.
-3. Set the budget allocation and the expiry.
+1. In the left navigation, under **Manage**, click **API Keys** to open API Key Management. Click **Create API Key** to open the form.
+2. Enter a **Key Name**, select the **Application** that will use the key, and choose the **Permissions** it needs.
+3. Enter the required **Budget Allocation** as a percentage of the application's budget. Set the **Expiry (Days)** between 1 and 365.
 4. Click **Create API Key**.
-5. Click **Copy** and store the key securely before you close the panel.
+5. Click **Copy** and store the new API key securely before you close the panel.
 
 > [!IMPORTANT]
-> The complete key is displayed only once.
+> The full API key is displayed only once and cannot be retrieved later. If it is lost, [rotate the key](rotate-an-api-key.md) to issue a new one.
+
+> [!NOTE]
+> Use a **Key Name** that identifies its purpose, such as Web App or Mobile App for two keys under one application. Each key belongs to the application selected when it is created and cannot be reassigned to another application.
 
 ## Field reference
 
@@ -46,7 +49,6 @@ Create an API key to authorise an application to access AI services. The key def
 
 - Permissions apply to task types. A key with LLM permission can access every published LLM service in the institution's tier.
 - The total allocation to the keys of an application cannot exceed 100% of its budget.
-- [Rotate](rotate-an-api-key.md) each key before its expiry date and on a regular schedule.
 
 ## Troubleshooting
 
@@ -57,15 +59,20 @@ Create an API key to authorise an application to access AI services. The key def
 | The budget allocation is rejected | The value exceeds the unallocated budget of the application. Enter a lower percentage |
 | The key was not saved | [Rotate the key](rotate-an-api-key.md) to obtain a new one |
 
-## Next step
-
-Provide the application team with the following information:
+## Information for the application team
 
 | Information | Source |
 |---|---|
 | API key | Step 5 of this procedure |
 | Platform URL | Adopter Admin |
 | **Service ID** of each service | Adopter Admin. For LLM services, the application can also [retrieve the list](../09-ai-ml-model-types/README.md#openai-compatible-endpoints) with its API key |
+
+## Outcome and next step
+
+| | |
+|---|---|
+| **Outcome** | The application has an API key with the defined permissions, budget allocation and expiry. |
+| **Next** | Provide the application team with the information listed above, then continue to [Usage Dashboard](../11-usage-dashboard/README.md) to track its usage. |
 
 ---
 

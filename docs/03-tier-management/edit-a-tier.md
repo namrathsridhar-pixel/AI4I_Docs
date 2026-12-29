@@ -6,10 +6,10 @@ An active tier can be edited. A quota change takes effect at the start of the ne
 
 | | |
 |---|---|
+| **Objective** | View a tier, update its details or schedule a quota change. |
 | **Role** | Adopter Admin |
 | **Navigation** | **Catalog > Tiers**, edit icon |
-| **Prerequisites** | The tier exists |
-| **Outcome** | The new quota takes effect on the first day of the next month |
+| **Prerequisites** | At least one tier exists. |
 
 ## Effective date of changes
 
@@ -27,11 +27,14 @@ An active tier can be edited. A quota change takes effect at the start of the ne
 
 ## Procedure
 
-1. Click the edit icon next to the tier.
-2. Click **Schedule a change** next to the quota.
-3. Enter the new limit and click **Confirm Schedule**.
+1. In the left navigation, under **Catalog**, click **Tiers** to open Tier Management. To view the details of a tier, click its name. To change it, click the edit icon next to it.
+2. Click the **Schedule a change** icon next to the quota.
+3. Enter the new limit, then click **Confirm Schedule**. A quota change is scheduled, not applied immediately.
 
-To change the name, description or rate limit, update the field and click **Save Changes**.
+To change the **Tier Name**, **Description** or **Rate Limit (per minute)**, update the field in the edit form, then click **Save Changes**.
+
+> [!NOTE]
+> A scheduled quota change takes effect at the start of the next month.
 
 ## Field reference
 
@@ -61,9 +64,12 @@ The Standard tier has a quota of 1M translation characters a month. On 10 Jan 20
 | The quota field cannot be edited | Quotas are changed only through **Schedule a change** |
 | An additional task type is required | Task types cannot be added to an existing tier. Create a new tier that includes the task type |
 
-## Next step
+## Outcome and next step
 
-See [Tier status](tier-status.md) to deactivate or delete a tier.
+| | |
+|---|---|
+| **Outcome** | The changes are saved to the tier, or the quota change is scheduled. |
+| **Next** | Continue to [Tier status](tier-status.md). |
 
 ---
 

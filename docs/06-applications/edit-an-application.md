@@ -2,14 +2,14 @@
 
 # Edit an application
 
-Update the details of an application, or increase or reduce its budget allocation.
+The budget allocation of an application is a percentage of the institution's budget. It can be increased or reduced within the allowed range. Its API keys remain valid.
 
 | | |
 |---|---|
+| **Objective** | View the applications of an institution, and adjust their details and budget allocations. |
 | **Role** | Institution Admin, Adopter Admin |
 | **Navigation** | **Applications** tab of the institution, **Actions** column |
-| **Prerequisites** | The application exists |
-| **Outcome** | The change takes effect immediately. API keys remain valid |
+| **Prerequisites** | The institution has at least one onboarded application. |
 
 ## Process flow
 
@@ -19,11 +19,11 @@ Update the details of an application, or increase or reduce its budget allocatio
 
 ## Procedure
 
-1. Click the **Edit budget** icon next to the application.
-2. Review the allocated, consumed and remaining amounts.
-3. Enter the new percentage within the **Allowed range** and click **Save Changes**.
+1. Open the **Applications** tab to view the applications and their budget allocations. Click the **Edit budget** icon next to the application you want to update.
+2. Review the **Allocated**, **Consumed** and **Remaining (Institution)** amounts.
+3. Enter the new percentage within the **Allowed Range**, then click **Save Changes**. The allocation cannot be reduced below what the application has already consumed.
 
-To update the name, description or domain, click the edit icon. To update several allocations in one operation, click **Bulk Update Budgets**.
+To view the details of an application, click the application in the list. The details show its domain, budget status, allocation, active API keys and service fallbacks. To update the name, description or domain, click the edit icon. To update several allocations in one operation, click **Bulk Update Budgets**.
 
 ## Field reference
 
@@ -51,9 +51,12 @@ To update the name, description or domain, click the edit icon. To update severa
 | The value is below the allowed range | Reduce the budgets of the application's API keys first, or enter a higher percentage |
 | The value is above the allowed range | Reduce the allocation of another application, or request a budget increase from the Adopter Admin |
 
-## Next step
+## Outcome and next step
 
-[Update the budgets of its API keys](../07-api-key-management/edit-an-api-key.md) if required.
+| | |
+|---|---|
+| **Outcome** | The changes are saved, and the new budget allocation applies immediately. |
+| **Next** | Continue to [Service fallback](service-fallback.md). |
 
 ---
 

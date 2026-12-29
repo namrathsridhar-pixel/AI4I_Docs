@@ -2,14 +2,14 @@
 
 # Rotate an API key
 
-Rotation replaces an API key with a new key without interrupting the application. The previous key remains valid for a defined **grace period**. Rotate keys on a regular schedule, and whenever a key may have been exposed.
+Key rotation replaces an API key with a new one, for example on a regular security schedule or if the key may have been exposed. The old key keeps working for a selected **grace period**, so applications can switch over without downtime.
 
 | | |
 |---|---|
+| **Objective** | Replace an API key with a new one while its application, budget, permissions and expiry are kept. |
 | **Role** | Institution Admin, Adopter Admin |
 | **Navigation** | **Manage > API Keys**, **Rotate key** icon |
-| **Prerequisites** | The key is Active, and the application team is informed |
-| **Outcome** | The application uses the new key, and the previous key has expired |
+| **Prerequisites** | The key is Active, and the application team is informed of the change. |
 
 ## How it works
 
@@ -25,10 +25,13 @@ The new key retains the application, budget, permissions and expiry date of the 
 
 ## Procedure
 
-1. Click the **Rotate key** icon next to the key.
-2. Select a grace period and click **Rotate API Key**.
-3. Click **Copy**, store the new key securely, then click **I've saved the new key**.
+1. In API Key Management, find the key and click the **Rotate key** icon in its **Actions** column.
+2. In the **Rotate** dialog, select a **Grace period**: 1 day, 3 days, 7 days or 14 days. The old key keeps working for this period, then it stops. Click **Rotate API Key**.
+3. Copy the new key and store it securely. It is displayed only once. The dialog also shows the date and time until which the old key keeps working. Click **I've saved the new key** to close the dialog.
 4. Update the application to use the new key before the grace period ends.
+
+> [!IMPORTANT]
+> Update your applications to use the new key before the grace period ends. Revoking the key during the grace period stops both the old and the new key immediately.
 
 ## Field reference
 
@@ -56,9 +59,12 @@ During the grace period, expand the key in the list to display the new and the o
 | The key cannot be rotated | A grace period is already in progress. Wait until it ends, or revoke the old key |
 | Requests are rejected after the grace period | The application still uses the old key. Update it with the new key |
 
-## Next step
+## Outcome and next step
 
-Verify the application's requests in the [Logs Dashboard](../13-logs-dashboard/README.md).
+| | |
+|---|---|
+| **Outcome** | The new key replaces the old key after the grace period. |
+| **Next** | Continue to [Logs Dashboard](../13-logs-dashboard/README.md) to verify the application's requests with the new key. |
 
 ---
 

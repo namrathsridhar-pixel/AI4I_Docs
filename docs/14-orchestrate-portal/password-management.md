@@ -6,10 +6,10 @@ Users with an email and password account can reset a forgotten password or chang
 
 | | |
 |---|---|
+| **Objective** | Reset a forgotten password, or change the current password. |
 | **Role** | All users with an email and password account |
 | **Navigation** | **Forgot Password?** on the sign-in page |
-| **Prerequisites** | Access to the registered email account |
-| **Outcome** | The user can sign in with the new password |
+| **Prerequisites** | The user has an email and password account and can access the registered email address. |
 
 ## Process flow
 
@@ -54,9 +54,12 @@ Each requirement turns green when it is met.
 | The email is not received | Verify the address and check the spam folder. For security, the portal displays the same message for registered and unregistered addresses |
 | The new password is rejected | The password does not meet all requirements. When you change a password, it must also differ from the current one |
 
-## Next step
+## Outcome and next step
 
-[Sign in](authentication.md) with the new password.
+| | |
+|---|---|
+| **Outcome** | The password is updated, and the user can sign in with it. |
+| **Next** | Continue to [Sign in](authentication.md). |
 
 ---
 

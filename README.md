@@ -1,6 +1,6 @@
 ![AI4I Orchestrate functional documentation. The control layer for running AI as reliable and governed infrastructure.](docs/assets/hero.svg)
 
-AI4I Orchestrate enables a nation, state or organisation to run AI as reliable and governed infrastructure. It operates between AI models and the applications that use them. An **adopter** hosts the models and governs their use. **Institutions** consume those models in their applications, within defined limits on access, usage and spending.
+AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as reliable and governed infrastructure. It sits between AI models and AI-powered applications, enabling the AI infrastructure to be consumed in a controlled and accountable manner while maintaining centralised governance, operational visibility and consumption oversight across multiple institutions and applications.
 
 ## Platform overview
 
@@ -33,6 +33,20 @@ Complete the six steps in order. Select a step to open it.
 [![Step 6: Monitor and govern. Track usage and spending, configure alerts and analyse requests.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
 
 [Usage Dashboard](docs/11-usage-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Logs Dashboard](docs/13-logs-dashboard/README.md)
+
+## Manage and maintain
+
+After setup, use these pages for day-to-day operations.
+
+| Area | Tasks |
+|---|---|
+| **Institutions** | [Suspend, reactivate or deactivate](docs/05-multi-tenancy/institution-status.md) &nbsp;·&nbsp; [Change tier or budget](docs/05-multi-tenancy/assign-tier-and-budget.md#change-an-assignment) &nbsp;·&nbsp; [Manage users](docs/05-multi-tenancy/institution-users.md) |
+| **Applications** | [Adjust budgets](docs/06-applications/edit-an-application.md) &nbsp;·&nbsp; [Configure service fallbacks](docs/06-applications/service-fallback.md) |
+| **API keys** | [Edit](docs/07-api-key-management/edit-an-api-key.md) &nbsp;·&nbsp; [Rotate](docs/07-api-key-management/rotate-an-api-key.md) &nbsp;·&nbsp; [Revoke](docs/07-api-key-management/revoke-an-api-key.md) |
+| **Tiers** | [Edit, or schedule a quota change](docs/03-tier-management/edit-a-tier.md) &nbsp;·&nbsp; [Deactivate or delete](docs/03-tier-management/tier-status.md) |
+| **Models** | [Release a new version](docs/02-model-management/model-versioning.md) &nbsp;·&nbsp; [Deprecate or reactivate](docs/02-model-management/model-status.md) |
+| **Services** | [Edit](docs/04-service-management/edit-a-service.md) &nbsp;·&nbsp; [Unpublish or delete](docs/04-service-management/service-status.md) |
+| **Roles and profile** | [Change a role](docs/08-rbac/assign-roles.md) &nbsp;·&nbsp; [Update a profile](docs/14-orchestrate-portal/profile.md) &nbsp;·&nbsp; [Change a password](docs/14-orchestrate-portal/password-management.md) |
 
 ## Documentation by role
 

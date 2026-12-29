@@ -6,10 +6,10 @@ The status of an institution determines whether its users can sign in and whethe
 
 | | |
 |---|---|
+| **Objective** | Suspend an institution, reactivate a suspended institution, or deactivate it. |
 | **Role** | Adopter Admin |
 | **Navigation** | **Manage > Institutions**, **Actions** column |
-| **Prerequisites** | The restriction is identified as temporary or permanent |
-| **Outcome** | Access is restricted or restored |
+| **Prerequisites** | The institution is already onboarded. |
 
 ## Status definitions
 
@@ -40,15 +40,16 @@ The status of an institution determines whether its users can sign in and whethe
 
 ## Procedure
 
-1. Locate the institution and open the menu in its **Actions** column.
-2. Click **Suspend** for a temporary restriction or **Deactivate** for a permanent restriction. Specify the reason and confirm.
+1. In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Find the institution and open its **Actions** dropdown.
+2. To suspend the institution, click **Suspend** and confirm in the dialog. A reason is optional. To deactivate the institution, click **Deactivate**, select a **Reason**, then click **Deactivate**. A reason is required before you can deactivate the institution.
 
-| Action | Reason |
-|---|---|
-| **Suspend** | Optional |
-| **Deactivate** | Required |
+To reactivate the institution, open its **Actions** dropdown, click **Activate** and confirm in the dialog.
 
-To restore access, click **Activate** in the same menu and confirm.
+> [!IMPORTANT]
+> **Suspending** an institution immediately makes its API keys Inactive and blocks requests from its applications. Its Institution Admin and users can no longer sign in to the portal. On reactivation, these keys automatically return to Active. Keys that were revoked are not restored.
+
+> [!IMPORTANT]
+> **Deactivating** an institution revokes its API keys. If the institution is reactivated later, its Institution Admin must create new keys before its applications can access models again.
 
 ![Two dialogs. Suspend institution: API keys become Inactive and return to Active on reactivation. The reason is optional. Deactivate institution: API keys are Revoked and new ones must be created. The reason is required.](../assets/screen-institution-status.svg)
 
@@ -67,9 +68,12 @@ To restore access, click **Activate** in the same menu and confirm.
 | The **Deactivate** button is disabled | Select a reason |
 | Applications cannot connect after activation | If the institution was deactivated, its previous keys are revoked. [Create new API keys](../07-api-key-management/create-an-api-key.md) |
 
-## Next step
+## Outcome and next step
 
-Review the record in [Audit logs](audit-logs.md).
+| | |
+|---|---|
+| **Outcome** | The status of the institution is updated to reflect the confirmed action. |
+| **Next** | Continue to [Audit logs](audit-logs.md) to review the record of the change. |
 
 ---
 

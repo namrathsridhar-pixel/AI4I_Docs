@@ -6,10 +6,10 @@ Users sign in with an email address and password, or with Google single sign-on 
 
 | | |
 |---|---|
+| **Objective** | Sign in to AI4I Orchestrate with the email address and password of an account, or with Google. |
 | **Role** | All users |
 | **Navigation** | Portal URL provided by the Adopter Admin or implementation team |
-| **Prerequisites** | An active account. To create one, see [Sign up](#sign-up) |
-| **Outcome** | The landing page for the user's role is displayed |
+| **Prerequisites** | The account is activated and its password is set. To create an account, see [Sign up](#sign-up). |
 
 ## Process flow
 
@@ -19,9 +19,12 @@ Users sign in with an email address and password, or with Google single sign-on 
 
 ## Procedure
 
-1. Open the portal URL.
-2. Enter the email address and password.
+1. Open the AI4I Orchestrate link. The implementation team shares it with the Adopter Admin, and the Adopter Admin shares it with each Institution Admin.
+2. On the sign-in page, enter the email address and password. If the account uses the same email address as a Google account, **Sign in with Google** is also available.
 3. Click **Sign In**.
+
+> [!NOTE]
+> The Usage Dashboard is the default home page of the Adopter Admin and Institution Admin. On a new deployment, it shows little or no data until institutions start using the platform.
 
 ## Field reference
 
@@ -69,9 +72,12 @@ Open the account menu at the top right and click **Sign out**. This ends the use
 | The email address is already registered | Sign in with the existing account, or reset the password |
 | The verification link has expired | On the page that opens, click **Resend verification email** |
 
-## Next step
+## Outcome and next step
 
-Evaluate a service in the [Playground](playground.md).
+| | |
+|---|---|
+| **Outcome** | The user is signed in. The Usage Dashboard opens for the Adopter Admin, Institution Admin and Usage Viewer. The Playground opens for the other roles. |
+| **Next** | Continue to [End-to-end setup](../00-introduction/end-to-end-setup.md) as Adopter Admin, or [Create an application](../06-applications/create-an-application.md) as Institution Admin. |
 
 ---
 

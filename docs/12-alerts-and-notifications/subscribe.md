@@ -6,10 +6,10 @@ An Institution Admin manages the optional alerts and notifications of the instit
 
 | | |
 |---|---|
+| **Objective** | Manage the optional alerts and notifications that an institution receives, and add recipients. |
 | **Role** | Institution Admin |
 | **Navigation** | **Govern > Alerts & Notifications** |
-| **Prerequisites** | Additional recipients are active users of the institution |
-| **Outcome** | The selected recipients receive the subscribed items by email |
+| **Prerequisites** | Additional recipients are active users of the institution. |
 
 ## Process flow
 
@@ -48,9 +48,12 @@ An Institution Admin manages the optional alerts and notifications of the instit
 | An item cannot be unsubscribed | The item is mandatory for all institutions |
 | A user is not listed as a recipient | The user is not active, or is an Institution Admin and already receives the item |
 
-## Next step
+## Outcome and next step
 
-See [Email delivery rules](delivery.md).
+| | |
+|---|---|
+| **Outcome** | The selected recipients receive the subscribed items by email. |
+| **Next** | Continue to [Email delivery rules](delivery.md). |
 
 ---
 

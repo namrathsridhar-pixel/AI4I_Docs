@@ -6,8 +6,20 @@ The **Budget** tab reports allocated, spent and remaining amounts, and identifie
 
 | | |
 |---|---|
+| **Objective** | Track allocated, spent and remaining budgets, and identify budget risk by institution, application and API key. |
 | **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage > Budget** tab |
+| **Prerequisites** | Adopter Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
+
+## Procedure
+
+1. Click the **Budget** tab. **Budget Overview** shows the **Total Allocated Budget**, the amount **Spent to Date**, the **Remaining Budget** and the percentage used.
+2. Review **Institution Budget Risk**. Institutions are grouped by how much of their budget they have used. Click **View in table** under a budget status to see the institutions in that group.
+3. In **Budget Utilisation by Institution**, review the tier, allocated budget, and the amount used and remaining for each institution. Use the status and tier filters to narrow the list, or click **Reset** to clear them.
+4. Click an institution to see its **Budget Overview**, **Application Budget Risk** and **Spending Activity**. Click an application to see its own **Budget Overview** and **API Key Budget Risk**.
+
+> [!NOTE]
+> **Spent to Date** is the total spent against the allocated budget so far. It is different from **Total Spend in Period** in Spending Activity, which covers only the selected date range.
 
 ## Screen reference
 
@@ -35,13 +47,15 @@ Select an institution to display its applications, and an application to display
 
 ## Key points
 
-- **Spent to Date** covers the entire budget period. **Total Spend in Period** covers the selected date range.
 - If spending exceeds the budget, **Overspent by** displays the excess amount.
 - The 80% threshold is the default value.
 
-## Next step
+## Outcome and next step
 
-To adjust a budget, see [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) or [Edit an application](../06-applications/edit-an-application.md).
+| | |
+|---|---|
+| **Outcome** | Spending can be tracked by institution and application, and budget risk identified down to API key level. |
+| **Next** | Continue to the [Applications](applications.md) report. To adjust a budget, see [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) or [Edit an application](../06-applications/edit-an-application.md). |
 
 ---
 

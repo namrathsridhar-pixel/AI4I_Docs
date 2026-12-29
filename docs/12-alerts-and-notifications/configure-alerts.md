@@ -6,10 +6,10 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 
 | | |
 |---|---|
+| **Objective** | Define which alerts and notifications are sent, at what threshold and to whom. |
 | **Role** | Adopter Admin |
 | **Navigation** | **Govern > Alerts & Notifications** |
-| **Prerequisites** | The required thresholds are approved, for example 80% and 90% of a budget |
-| **Outcome** | The selected recipients are notified when a threshold is reached |
+| **Prerequisites** | The required thresholds are decided, for example 80% and 90% of a budget. |
 
 ## Process flow
 
@@ -71,9 +71,12 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 | Alerts are not received | Confirm that at least one threshold is enabled. For monitoring alerts, confirm that a recipient is also selected |
 | A threshold value is rejected | The value is a duplicate or outside the permitted range |
 
-## Next step
+## Outcome and next step
 
-See [Email delivery rules](delivery.md) for the conditions under which an alert is repeated.
+| | |
+|---|---|
+| **Outcome** | The selected recipients are notified by email when an event occurs or a threshold is reached. |
+| **Next** | Continue to [Email delivery rules](delivery.md). |
 
 ---
 

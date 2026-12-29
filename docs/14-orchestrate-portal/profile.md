@@ -2,14 +2,14 @@
 
 # Profile
 
-Users can view and update their account details, or permanently delete their account.
+The profile contains the account details of a user, the password settings and the option to delete the account.
 
 | | |
 |---|---|
+| **Objective** | Update profile details, or delete an account. |
 | **Role** | All users with a personal account |
 | **Navigation** | Account menu at the top right, **Profile** |
-| **Prerequisites** | The user is signed in |
-| **Outcome** | The account details are updated, or the account is deleted |
+| **Prerequisites** | The user is signed in. |
 
 ## Account details
 
@@ -29,13 +29,16 @@ The following flow applies to the deletion of an account.
 
 ## Procedure
 
-1. Open **Profile > User Details** and click **Delete Account**.
-2. Read and select each confirmation.
+1. Open the menu in the top-right corner, then click **Profile**. On the **User Details** tab, scroll to **Delete Account** and click **Delete Account**.
+2. Read the confirmation and select each acknowledgement checkbox.
 3. Click **Delete Account**.
+
+> [!NOTE]
+> An account can be deleted only if the institution has another active Institution Admin. If the user is the only Institution Admin, assign that role to another active user first.
 
 ## Key points
 
-- Account deletion is irreversible. The email address can be registered again.
+- A deleted account cannot be restored. The email address can be registered again.
 - An Adopter Admin account cannot be deleted from this page.
 
 ## Troubleshooting
@@ -44,9 +47,12 @@ The following flow applies to the deletion of an account.
 |---|---|
 | The account cannot be deleted | The user is the only active Institution Admin. [Assign the role](../08-rbac/assign-roles.md) to another user first |
 
-## Next step
+## Outcome and next step
 
-See [Password management](password-management.md) to change a password.
+| | |
+|---|---|
+| **Outcome** | The profile details are updated, or the account is deleted, depending on the action completed. |
+| **Next** | Continue to [Password management](password-management.md) to change a password. |
 
 ---
 

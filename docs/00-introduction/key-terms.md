@@ -2,57 +2,59 @@
 
 # Key terms
 
-Definitions of the terms used throughout this documentation.
+The following terms are used throughout this documentation.
 
-## Organisations
+## Organisations and roles
 
 | Term | Definition |
 |---|---|
-| **Adopter** | The organisation that deploys and governs an AI4I Orchestrate instance. It hosts models and onboards institutions |
-| **Institution** | An organisation onboarded by the adopter to use its hosted models. Also referred to as a tenant |
-| **Default organisation** | The adopter's own organisation on the platform. It contains the adopter's users |
-| **Application** | A solution built by an institution that uses models through an API key |
+| **Adopter** | The organisation that deploys and governs an AI4I Orchestrate instance. It hosts models and onboards institutions that use them |
+| **Institution** | An organisation onboarded by the adopter to use its hosted models. It receives a tier and budget, and registers applications that operate within those limits. Also referred to as a tenant |
+| **Default organisation** | The adopter's own organisation on the platform. It contains the adopter's users and applications |
+| **Implementation team** | The team that deploys AI4I Orchestrate for the adopter organisation. It shares the Adopter Admin credentials |
+
+## Applications and access
+
+| Term | Definition |
+|---|---|
+| **Application** | A solution built by an institution to use models through an API key. An institution can register one or more applications |
+| **API key** | A credential an institution creates for an application to authenticate its requests to models. Each key belongs to one application and receives an allocation from that application's budget |
+| **Key rotation** | Replacing an API key with a new one while keeping its application, budget, permissions and expiry. The old key keeps working for a selected grace period, so applications can switch over without downtime |
+| **Service fallback** | A secondary service set for an application. If the primary service is unavailable, requests from every API key of that application are sent to the fallback service |
 
 ## Models and services
 
 | Term | Definition |
 |---|---|
-| **Model** | An AI model registered on the platform |
-| **Model task type** | The category of task a model performs, such as translation or speech recognition |
-| **Service** | A registered model hosted on a specific machine and available through its endpoint, with its own price and permitted tiers |
+| **Model** | An AI model hosted by the adopter and registered on the platform |
+| **Model task type** | The type of task a model performs, such as translation or speech recognition |
+| **Service** | A registered model hosted on a specific machine and made available through the endpoint of that machine, with its own pricing and the tiers allowed to use it. A model can have more than one service |
 | **Endpoint** | The network address at which a model is hosted |
-| **Service fallback** | A secondary service that receives an application's requests when the primary service is unavailable |
 
 ## Limits and pricing
 
 | Term | Definition |
 |---|---|
-| **Tier** | A named set of usage limits assigned to an institution |
-| **Quota** | The maximum monthly usage for a task type. Defined on the tier. Resets on the first day of each month |
-| **Rate limit** | The maximum number of requests per minute (RPM). Defined on the tier and counted separately for each API key |
-| **Budget** | The maximum amount that an institution, application or API key can spend |
-| **Price** | The charge for each unit size of a service, for example for 1M tokens |
-| **Metering** | The recording of usage and charges for each institution |
-
-## Access
-
-| Term | Definition |
-|---|---|
-| **API key** | The credential that authenticates an application's requests |
-| **Key rotation** | The replacement of an API key with a new key, without interruption to the application |
-| **Grace period** | The period after a rotation during which both the old and the new key are valid |
+| **Tier** | A named set of usage limits assigned to an institution, with quotas for the model task types it covers and a configurable request rate limit. Tiers allow the adopter to share its infrastructure fairly, giving each institution capacity matched to its use case, criticality and scale |
+| **Quota** | The maximum usage allowed each month for a model task type, set on the tier and measured in the unit of that task type, for example tokens for LLMs. Quotas reset automatically at the start of each month. When the quota of one task type is used, that task type is blocked for the rest of the month while other task types keep working |
+| **Rate limit** | The maximum number of requests allowed per minute (RPM), set on the tier and applied to each API key. Each API key has its own counter, which resets every minute. The rate limit protects the platform from request bursts |
+| **Budget** | A monetary spending limit assigned to an institution along with its tier. The *Effective From* and *Effective To* dates define when it applies. The budget limits spend independently of the remaining quota |
+| **Pricing** | The price of a service per unit size, set when the service is created. LLM services are priced in tokens, with three prices (input, cached input and output). Other task types are priced in their own unit, for example characters for translation. A price change applies from the moment it is saved |
+| **Metering** | The recording of model usage across institutions, including the combined usage of each institution's applications. Usage is tracked against the assigned budget |
 
 ## Observability
 
 | Term | Definition |
 |---|---|
-| **Trace** | The complete record of the processing stages of a request |
+| **Trace** | The complete record of the processing of one request |
 | **Span** | One processing stage within a trace |
-| **Monitoring** | The measurement of platform health: response time, error rate, CPU, memory and disk utilisation |
+| **Monitoring** | The ongoing tracking of platform and application performance, including response time, error rates, request and response sizes, and CPU, memory and disk usage |
 
 ## Key points
 
-AI4I Orchestrate calculates charges. Invoicing and payment collection take place outside the platform.
+- Quota is an infrastructure protection mechanism. It ensures that no single institution exhausts platform capacity.
+- Quota limits total monthly usage. The rate limit controls how quickly requests are sent.
+- AI4I Orchestrate calculates charges only. Invoicing and payment collection happen outside AI4I Orchestrate.
 
 ## Next step
 

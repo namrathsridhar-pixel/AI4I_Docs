@@ -6,10 +6,10 @@ Revocation invalidates an API key immediately and permanently. Use it when acces
 
 | | |
 |---|---|
+| **Objective** | Stop an API key from authenticating requests, immediately and permanently. |
 | **Role** | Institution Admin, Adopter Admin |
 | **Navigation** | **Manage > API Keys**, **Revoke key** icon |
-| **Prerequisites** | The application no longer requires the key |
-| **Outcome** | Requests that use the key are rejected, and its unused budget is returned to the application |
+| **Prerequisites** | The application no longer needs the key. |
 
 ## Process flow
 
@@ -19,9 +19,12 @@ Revocation invalidates an API key immediately and permanently. Use it when acces
 
 ## Procedure
 
-1. Click the **Revoke key** icon next to the key.
-2. Review **Total Allocated**, **Already Consumed** and **Unused**.
-3. Click **Revoke API Key**.
+1. In API Key Management, click the **Revoke key** icon next to the key.
+2. In the confirmation dialog, review the **Total Allocated**, **Already Consumed** and **Unused** amounts. The unused amount returns to the application.
+3. Click **Revoke API Key** to confirm.
+
+> [!IMPORTANT]
+> Revoking a key is permanent. A revoked key cannot be reactivated. If the application still needs access, create a new key and update the application to use it.
 
 ## Field reference
 
@@ -31,8 +34,7 @@ Revocation invalidates an API key immediately and permanently. Use it when acces
 
 ## Key points
 
-- Revocation is irreversible.
-- If a grace period is in progress, both the old and the new key are revoked.
+- For a rotated key, revoking stops both the current and previous keys.
 - Deactivating an institution automatically revokes all its keys.
 
 ## Troubleshooting
@@ -42,9 +44,12 @@ Revocation invalidates an API key immediately and permanently. Use it when acces
 | The application still requires access | [Create a new key](create-an-api-key.md) and update the application |
 | The key must be replaced without interruption | [Rotate the key](rotate-an-api-key.md) instead |
 
-## Next step
+## Outcome and next step
 
-[Create a new key](create-an-api-key.md), or return to [API Key Management](README.md).
+| | |
+|---|---|
+| **Outcome** | The key immediately stops authenticating requests, and its unused budget returns to the application. |
+| **Next** | Continue to [Create an API key](create-an-api-key.md) if the application still needs access. |
 
 ---
 

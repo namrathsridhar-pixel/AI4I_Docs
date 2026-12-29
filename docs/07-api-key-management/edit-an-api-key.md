@@ -6,10 +6,10 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 | | |
 |---|---|
+| **Objective** | Rename an API key, change its permissions or adjust its budget. |
 | **Role** | Institution Admin, Adopter Admin |
 | **Navigation** | **Manage > API Keys**, **Actions** column |
-| **Prerequisites** | The key is Active |
-| **Outcome** | The updated settings are in effect |
+| **Prerequisites** | At least one Active API key exists. |
 
 ## Process flow
 
@@ -19,9 +19,12 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 ## Procedure
 
-1. Locate the key in **Manage > API Keys**.
-2. Select the action: **Update key** for the name or permissions, **Edit budget** for its budget, or **Bulk Update Budgets** for several keys.
-3. Update the values and save.
+1. In the left navigation, under **Manage**, click **API Keys**. Use the search box and the application, permission and status filters to find the key.
+2. Click the action you need. **Update key** changes the **Key Name** or **Permissions**. **Edit budget** changes the budget of one key. **Bulk Update Budgets** changes the budgets of several keys of one application.
+3. Update the values and save. For a budget, review the **Allocated**, **Consumed** and **Remaining** amounts and enter the new percentage within the **Allowed Range**.
+
+> [!NOTE]
+> The application and expiry of a key cannot be changed. Create a new key instead.
 
 ## Field reference
 
@@ -42,8 +45,8 @@ Select the application and enter the new percentage under **Allocation** for eac
 
 ## Key points
 
-- Only the keys that are changed are saved.
-- The total allocation can be lower than 100%.
+- In **Bulk Update Budgets**, only the edited keys are updated when you save. Other keys keep their current budgets.
+- A part of the application's budget can remain unallocated. The total does not have to reach 100%.
 
 ## Troubleshooting
 
@@ -52,9 +55,12 @@ Select the application and enter the new percentage under **Allocation** for eac
 | The actions are disabled | The key is expired or revoked. Create a new key |
 | The budget is rejected | The value is outside the **Allowed range** displayed in the dialog |
 
-## Next step
+## Outcome and next step
 
-[Rotate the key](rotate-an-api-key.md) on a regular schedule.
+| | |
+|---|---|
+| **Outcome** | The budget, name or permissions of the selected key are updated. The key value does not change. |
+| **Next** | Continue to [Rotate an API key](rotate-an-api-key.md). |
 
 ---
 

@@ -6,10 +6,10 @@ A role is assigned when a user is added and can be changed later.
 
 | | |
 |---|---|
+| **Objective** | Assign or change the role of a user. |
 | **Role** | Adopter Admin, Institution Admin |
 | **Navigation** | **Users** tab of the institution |
-| **Prerequisites** | The user exists. To add a user, see [Institution users](../05-multi-tenancy/institution-users.md) |
-| **Outcome** | The new role applies from the user's next sign-in |
+| **Prerequisites** | The user already exists. To add a user, see [Institution users](../05-multi-tenancy/institution-users.md). |
 
 ## Assignment authority
 
@@ -56,9 +56,12 @@ For users of the adopter organisation, the Adopter Admin can also open **Profile
 | The change is rejected | The institution would have no active Institution Admin. Assign the role to another user first |
 | The user is not listed under **Profile > Roles** | The list contains only users of the adopter organisation. For other users, open the **Users** tab of their institution |
 
-## Next step
+## Outcome and next step
 
-Review the permissions of the role in the [Role and permission mapping](permission-mapping.md).
+| | |
+|---|---|
+| **Outcome** | The role of the user is updated and applies from the next sign-in. |
+| **Next** | Continue to [Role and permission mapping](permission-mapping.md) to review the permissions of the role. |
 
 ---
 

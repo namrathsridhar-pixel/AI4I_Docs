@@ -6,10 +6,10 @@ A new version is registered with the **same model name** and a **new version ide
 
 | | |
 |---|---|
+| **Objective** | Release a new version of a model, migrate applications to it and deprecate the earlier version. |
 | **Role** | Adopter Admin. A Moderator can register and deprecate versions |
 | **Navigation** | **Catalog > Models** and **Catalog > Services** |
-| **Prerequisites** | The new version is hosted and running |
-| **Outcome** | Applications use the new version, and the earlier version is deprecated |
+| **Prerequisites** | The new version is hosted and running on your infrastructure. |
 
 ## Process flow
 
@@ -37,9 +37,12 @@ A new version is registered with the **same model name** and a **new version ide
 | The version is rejected | The version is already registered, or the limit of active versions is reached. Specify a new version, or deprecate an earlier one |
 | It is unclear whether the earlier version is in use | Review the requests for its services in the [Model tab](../11-usage-dashboard/model.md) of the Usage Dashboard |
 
-## Next step
+## Outcome and next step
 
-[Create a service](../04-service-management/create-a-service.md) for the new version.
+| | |
+|---|---|
+| **Outcome** | Applications use the new version, and the earlier version is **Deprecated**. |
+| **Next** | Continue to [Model status](model-status.md) for the conditions of deprecation. |
 
 ---
 

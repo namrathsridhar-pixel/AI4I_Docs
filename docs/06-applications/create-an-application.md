@@ -6,10 +6,10 @@ Register an application so that it can receive API keys and a budget allocation.
 
 | | |
 |---|---|
+| **Objective** | Onboard an application under an institution and allocate a percentage of the institution's budget to it. |
 | **Role** | Institution Admin, Adopter Admin |
 | **Navigation** | **Applications** tab of the institution |
-| **Prerequisites** | The institution has a tier and a budget |
-| **Outcome** | The application is registered and ready for its first API key |
+| **Prerequisites** | The institution has an assigned tier and budget. The name of the application is available. A description, domain and budget allocation percentage are optional. |
 
 ## Process flow
 
@@ -19,10 +19,13 @@ Register an application so that it can receive API keys and a budget allocation.
 
 ## Procedure
 
-1. Open the **Applications** tab and click **Create Application**.
-2. Enter the application name. The description, domain and budget allocation are optional.
+1. Institution Admin: in the left navigation, under **Manage**, click **Institution**. Adopter Admin: click **Institutions** and open the institution. Click the **Applications** tab to see its applications and budget allocation, then click **Create Application**.
+2. Enter the **Application name**. The name must be unique within the institution. Add a **Description**, **Domain** and **Budget allocation** if needed.
 3. Click **Create Application**.
-4. Configure [service fallbacks](service-fallback.md), or skip this step.
+4. Configure [service fallbacks](service-fallback.md) for the application, or skip this step.
+
+> [!NOTE]
+> Budget allocation is optional and is a percentage of the institution's budget. If it is blank, no separate spending ceiling applies to the application, and the institution's budget still applies. The allocation can be set or changed later.
 
 ## Field reference
 
@@ -39,8 +42,8 @@ Register an application so that it can receive API keys and a budget allocation.
 
 ## Key points
 
-- If no budget is allocated, the portal displays **No ceiling** and the institution's budget applies.
-- A budget allocation is required before an API key can be created for the application. It can be added later.
+- A budget allocation is required before an API key can be created for the application.
+- The Adopter Admin registers the adopter's own applications under *default organisation*.
 
 ## Troubleshooting
 
@@ -49,9 +52,12 @@ Register an application so that it can receive API keys and a budget allocation.
 | The application name is rejected | Another application in the institution uses this name. Enter a unique name |
 | The budget allocation is rejected | The value exceeds the unallocated budget of the institution. Enter a lower percentage, or reduce the allocation of another application |
 
-## Next step
+## Outcome and next step
 
-[Create an API key](../07-api-key-management/create-an-api-key.md) for the application.
+| | |
+|---|---|
+| **Outcome** | The application is onboarded under the institution, with a budget allocation if one was entered. |
+| **Next** | Continue to [Create an API key](../07-api-key-management/create-an-api-key.md). |
 
 ---
 

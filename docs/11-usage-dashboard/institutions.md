@@ -6,8 +6,17 @@ The **Institution** tab reports request volume, success rate and quota usage.
 
 | | |
 |---|---|
+| **Objective** | Review request activity across institutions, or for one institution. |
 | **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage > Institution** tab |
+| **Prerequisites** | Adopter Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
+
+## Procedure
+
+1. Use the date range to set the period: **Today**, **Yesterday**, **Last 7 Days**, **Last 30 Days** or **Custom Range**.
+2. Click the **Institution** tab to review **Total Requests**, **Successful Requests**, **Failed Requests** and **Average Requests per Second**.
+3. In **Usage Concentration**, review the institutions ranked by request volume. This shows which institutions account for the most usage. Switch between **Top 10** and **Top 25** to change how many are shown.
+4. To review a single institution, select it in the **Institution** filter.
 
 ## Adopter view
 
@@ -47,9 +56,12 @@ The **Institution** tab reports request volume, success rate and quota usage.
 - Fallback requests are included in the total number of requests.
 - Quota utilisation always refers to the current calendar month. The selected date range does not affect it.
 
-## Next step
+## Outcome and next step
 
-Review usage by model in the [Model](model.md) report.
+| | |
+|---|---|
+| **Outcome** | The request volume, success rate and quota usage of institutions can be reviewed. |
+| **Next** | Continue to the [Model](model.md) report. |
 
 ---
 

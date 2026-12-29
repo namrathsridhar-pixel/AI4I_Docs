@@ -4,9 +4,9 @@
 
 # Introduction
 
-AI4I Orchestrate is the control layer that enables a nation, state or organisation to run AI as reliable and governed infrastructure. It operates between AI models and the applications that use them.
+AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as reliable and governed infrastructure. It sits between AI models and AI-powered applications, enabling the AI infrastructure to be consumed in a controlled and accountable manner while maintaining centralised governance, operational visibility and consumption oversight across multiple institutions and applications.
 
-The **adopter** hosts AI models, defines the rules for their use and onboards institutions. Each **institution** consumes those models in its own applications, within the limits assigned to it.
+AI4I Orchestrate has two levels of access. The **adopter** governs the platform, and each **institution** uses it within the limits the adopter sets.
 
 ![AI4I Orchestrate sits between applications and AI models. Applications send requests with an API key. AI4I Orchestrate verifies access and limits, routes the request to the published model service, and records usage and spending.](../assets/pic-platform.svg)
 

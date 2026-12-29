@@ -2,21 +2,22 @@
 
 # Roles and navigation
 
-The portal displays the menu items that each role requires. This page defines the roles and their navigation.
+AI4I Orchestrate has two levels of access. The adopter governs the platform, and each institution uses it within the limits the adopter sets.
 
 ![Roles by level. Adopter: Adopter Admin, Moderator, Usage Viewer and User. Institution: Institution Admin and User. Without a personal account: guest and visitor.](../assets/pic-role-levels.svg)
 
-## Roles
+## Roles and responsibilities
 
-| Role | Organisation | Responsibility |
-|---|---|---|
-| **Adopter Admin** | Adopter | Governs the platform: models, tiers, services, institutions, budgets and alerts |
-| **Moderator** | Adopter | Administers models and services, and reviews request logs |
-| **Usage Viewer** | Adopter | Reviews usage and spending across all institutions |
-| **Institution Admin** | Institution | Administers the institution's users, applications and API keys, and reviews its usage |
-| **User** | Adopter or institution | Explores and evaluates the available services |
+| Role | Responsibility |
+|---|---|
+| **Adopter Admin** | Governs the platform for the adopter organisation. Registers models, creates tiers with quotas and rate limits, creates services and sets their pricing, publishes services, onboards institutions and assigns each a tier and budget, and manages day-to-day operations. Also monitors platform health, model performance, usage and budgets |
+| **Moderator** | Administers models and services for the adopter organisation, and reviews request logs across institutions |
+| **Usage Viewer** | Reviews usage and spending across all institutions |
+| **Adopter User** | A member of the adopter organisation who can explore available models through the portal. The Adopter Admin adds the user, or users register themselves |
+| **Institution Admin** | The primary contact entered when an institution is onboarded. Creates applications and API keys for the institution, allocates its budget across applications and API keys, adds institution users, and tracks the institution's usage and spend |
+| **Institution User** | A member of an institution, added by its Institution Admin. Can sign in to explore available models in the portal |
 
-Access without a personal account is described in [Anonymous access](../14-orchestrate-portal/anonymous-access.md).
+In the portal, the role of both Adopter Users and Institution Users is named **User**. Access without a personal account is described in [Anonymous access](../14-orchestrate-portal/anonymous-access.md).
 
 ## Navigation by role
 
@@ -28,10 +29,11 @@ Access without a personal account is described in [Anonymous access](../14-orche
 | **Usage Viewer** | **Monitor:** Usage |
 | **User** | **Try:** Explore |
 
-**Profile**, **Onboarding guide** and **Sign out** are available in the account menu at the top right.
+**Profile**, **Onboarding guide** and **Sign out** are available in the menu in the top-right corner.
 
 ## Key points
 
+- The implementation team shares the Adopter Admin credentials. This is the team that deploys AI4I Orchestrate for the adopter organisation.
 - Page titles can differ from menu labels. For example, **Catalog > Models** opens the Model Management page.
 - **Playground** and **Explore** refer to the same page.
 

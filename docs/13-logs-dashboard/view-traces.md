@@ -6,8 +6,17 @@ A trace records the complete processing of a request. Each processing stage is a
 
 | | |
 |---|---|
+| **Objective** | Review the trace of a request to see its details, timing and result. |
 | **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Logs**, select a request |
+| **Prerequisites** | At least one request is listed in the Logs Dashboard. |
+
+## Procedure
+
+1. In the Logs Dashboard, click a request to open its trace details.
+2. Review the **Trace ID**, service, institution and environment.
+3. Review each span: its timestamp, duration, status and attributes.
+4. Under **Span attributes**, the *request* section describes the API call: its status code, method, URL, total time, service, task type, tier and status. The *model* section describes what handled the request: the model and service used, and `is_fallback`, which shows whether a fallback service served the request.
 
 ## Screen reference
 
@@ -34,9 +43,12 @@ A trace records the complete processing of a request. Each processing stage is a
 
 In the example above, the request was completed in 247 ms, of which the model accounted for 192 ms. The request was processed by a fallback service.
 
-## Next step
+## Outcome and next step
 
-If a service fails repeatedly, review its availability in the [Service registry](../04-service-management/service-registry.md) and configure a [Service fallback](../06-applications/service-fallback.md).
+| | |
+|---|---|
+| **Outcome** | The request can be traced, and its timing reviewed, when an application issue is investigated. |
+| **Next** | If a service fails repeatedly, review it in the [Service registry](../04-service-management/service-registry.md) or configure a [Service fallback](../06-applications/service-fallback.md). |
 
 ---
 

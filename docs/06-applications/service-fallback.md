@@ -2,14 +2,14 @@
 
 # Service fallback
 
-A service fallback maintains application availability when a primary service is unavailable. AI4I Orchestrate automatically routes the application's requests to the configured fallback service.
+A service fallback keeps an application working when one of its services is unavailable. If the primary service is unavailable, requests from every API key of the application are sent to the fallback service.
 
 | | |
 |---|---|
+| **Objective** | Set the service that receives an application's requests when its primary service is unavailable. |
 | **Role** | Institution Admin, Adopter Admin |
 | **Navigation** | **Applications** tab of the institution, **Service fallbacks** icon |
-| **Prerequisites** | The tier includes at least two published services of the same task type |
-| **Outcome** | The fallback applies to all API keys of the application |
+| **Prerequisites** | The institution has at least one onboarded application, and its tier includes at least two published services of the same task type. |
 
 ## How it works
 
@@ -27,10 +27,13 @@ No change is required in the application. It continues to call the primary servi
 
 ## Procedure
 
-1. Click the **Service fallbacks** icon next to the application.
-2. Click **Add fallback**.
-3. Select the **Primary service**, then the **Fallback service**.
-4. Click **Save changes**.
+1. In the **Applications** tab, find the application and click the **Service fallbacks** icon in its **Actions** column. The tooltip shows whether fallbacks are configured.
+2. In the **Service fallbacks** dialog, check the tier of the application, then click **Add fallback**.
+3. Under **Fallback 1**, select the **Primary service**, then select the **Fallback service** to use when the primary service is unavailable. To add another pair, click **Add fallback**. To remove a pair, click **Remove**.
+4. Click **Save changes**. You can save only when every fallback has both a primary and a fallback service selected.
+
+> [!NOTE]
+> If the fallback service uses a different model from the primary service, the dialog displays “Different model. Output may differ when used.” Select a fallback whose output is acceptable for the application. With the same model, the output stays consistent.
 
 ## Field reference
 
@@ -54,7 +57,7 @@ No change is required in the application. It continues to call the primary servi
 
 ## Key points
 
-- When both services use the same model, the output remains consistent. When the models differ, the output may differ. Select a model that is suitable for the application.
+- Fallbacks are optional.
 - A fallback does not guarantee that every request succeeds. The request fails if the fallback service is also unavailable.
 
 ## Troubleshooting
@@ -65,9 +68,12 @@ No change is required in the application. It continues to call the primary servi
 | No fallback service is listed | The tier includes only one published service of this task type |
 | A saved fallback is marked as unavailable | Its service is unpublished or no longer mapped to the tier. Replace or remove the fallback, then save |
 
-## Next step
+## Outcome and next step
 
-Review fallback usage in the [Usage Dashboard](../11-usage-dashboard/applications.md).
+| | |
+|---|---|
+| **Outcome** | When a primary service is unavailable, the application's requests are routed to its fallback service. |
+| **Next** | Continue to [Create an API key](../07-api-key-management/create-an-api-key.md), or review fallback usage in the [Usage Dashboard](../11-usage-dashboard/applications.md). |
 
 ---
 

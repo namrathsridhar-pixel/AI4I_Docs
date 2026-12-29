@@ -6,8 +6,18 @@ The request list can be searched and filtered by time, institution, task type, s
 
 | | |
 |---|---|
+| **Objective** | Review request logs and find a specific request. |
 | **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Logs** |
+| **Prerequisites** | At least one request has been made. For an Institution Admin, the request used an API key of the institution. |
+
+## Procedure
+
+1. In the left navigation, under **Monitor**, click **Logs** to open the Logs Dashboard.
+2. Review the total, successful and failed requests at the top of the page.
+3. To find a request, use **Search**, **Institution**, **Task Type**, **Status**, **Time range**, or the **Start Time** and **End Time**. Click **Reset** to clear the filters.
+4. To choose which columns the request list shows, click **Columns**. To keep the list up to date automatically, turn on **Auto-refresh**.
+5. Click a request in the list to open its trace.
 
 ## Screen reference
 
@@ -36,9 +46,12 @@ The request list can be searched and filtered by time, institution, task type, s
 - For chat requests, applications can send **end user** and **metadata** values. Both values are searchable.
 - A request that is not listed may have been rejected before it reached a service. Review the [response code](../08-rbac/resource-access.md#response-codes-for-rejected-requests) received by the application.
 
-## Next step
+## Outcome and next step
 
-Select a request to [view its trace](view-traces.md).
+| | |
+|---|---|
+| **Outcome** | Requests can be reviewed and filtered to find a specific request. |
+| **Next** | Continue to [View traces](view-traces.md). |
 
 ---
 

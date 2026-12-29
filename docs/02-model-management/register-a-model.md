@@ -6,10 +6,10 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 | | |
 |---|---|
+| **Objective** | Register a hosted model so that a service can be created for it. |
 | **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Models > Create Model** |
-| **Prerequisites** | The model is hosted and running |
-| **Outcome** | The model is registered with **Active** status |
+| **Prerequisites** | The model is hosted and running on your infrastructure. Hosting is managed outside AI4I Orchestrate. |
 
 ## Process flow
 
@@ -19,10 +19,13 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 ## Procedure
 
-1. Open **Catalog > Models** and click **Create Model**.
-2. Under **Upload Model Definition**, click **Sample JSON** for the model category: NLP or LLM.
-3. Complete the model details in the file and save it. Click **Browse** and select the file.
-4. Verify the details under **Review Model**, then click **Create Model**.
+1. In the left navigation, under **Catalog**, click **Models** to open Model Management. Click **Create Model** to open the form.
+2. Under **Upload Model Definition**, find the template for the model type and click its **Sample JSON** button: the NLP template (ULCA spec) for NLP models, or the LLM template (OpenAI spec) for LLMs.
+3. Enter the required model information in the downloaded JSON file and save it. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. The platform checks the file against the required schema and displays an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
+4. Review the model details shown under **Review Model**, such as the model name, version and task type. Then click **Create Model**.
+
+> [!NOTE]
+> If the same model (same name and version) runs on more than one machine, register it only once. Then create one service for each machine, each with the endpoint of that machine. See [Create a service](../04-service-management/create-a-service.md).
 
 ## Field reference
 
@@ -58,7 +61,6 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 ## Key points
 
 - A registered model cannot be edited. To correct its details, register it again with a new version.
-- When a model runs on multiple machines, register it once and create one service for each machine.
 
 ## Troubleshooting
 
@@ -68,9 +70,12 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 | The name and version are already registered | Specify a new version |
 | The limit of active versions is reached | [Deprecate](model-status.md) an earlier version. The default limit is five active versions for each model |
 
-## Next step
+## Outcome and next step
 
-[Create a tier](../03-tier-management/create-a-tier.md) if none exists, then [create a service](../04-service-management/create-a-service.md) for the model.
+| | |
+|---|---|
+| **Outcome** | The model appears in Model Management with its version, task type and **Active** status. |
+| **Next** | To make the model available to institutions, continue to [Create a tier](../03-tier-management/create-a-tier.md) and [Create a service](../04-service-management/create-a-service.md). |
 
 ---
 

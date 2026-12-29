@@ -2,14 +2,14 @@
 
 # Create a tier
 
-Define the usage limits of the tier, then activate it. Only an active tier can be mapped to services and assigned to institutions.
+Tiers allow the adopter to share its infrastructure fairly. Each tier gives an institution capacity matched to its use case, criticality and scale, so that no institution can use so much that others lose access.
 
 | | |
 |---|---|
+| **Objective** | Create a tier that sets how much model usage an institution is allowed. |
 | **Role** | Adopter Admin |
 | **Navigation** | **Catalog > Tiers > Create Tier** |
-| **Prerequisites** | The rate limit and the monthly quota for each task type are approved |
-| **Outcome** | The tier is **Active** |
+| **Prerequisites** | The monthly quota for each model task type and the rate limit of the tier are decided. |
 
 ## Process flow
 
@@ -19,10 +19,10 @@ Define the usage limits of the tier, then activate it. Only an active tier can b
 
 ## Procedure
 
-1. Open **Catalog > Tiers** and click **Create Tier**.
-2. Enter the tier name, the rate limit and a quota for each task type.
-3. Click **Create Tier**. The tier is listed with **Inactive** status.
-4. Click the **Activate** icon next to the tier, then click **Activate** to confirm.
+1. In the left navigation, under **Catalog**, click **Tiers** to open Tier Management. Click **Create Tier** to open the form.
+2. Enter a **Tier Name** and **Description**. Under **Usage limits**, set the **Rate Limit (per minute)**. Under **Quotas**, select the **Model Task Type**, such as LLM. The **Unit** is filled in automatically. In **Limit**, enter the monthly quota: the total usage allowed each month, in the unit shown. To add a quota for another task type, click **Add Quota** and complete the new row.
+3. Click **Create Tier** to save the tier. The new tier appears in the list with **Inactive** status.
+4. Click the **Activate** icon in its **Actions** column. In the confirmation dialog, click **Activate**.
 
 ## Field reference
 
@@ -52,9 +52,12 @@ Define the usage limits of the tier, then activate it. Only an active tier can b
 | The tier name is rejected | Another tier uses this name. Enter a unique name |
 | The tier is not available for services or institutions | The tier is Inactive. Activate it (step 4) |
 
-## Next step
+## Outcome and next step
 
-[Create a service](../04-service-management/create-a-service.md) and map it to this tier.
+| | |
+|---|---|
+| **Outcome** | The tier appears in Tier Management with **Active** status and the model task types it covers. It can now be selected when a service is created. |
+| **Next** | Continue to [Create a service](../04-service-management/create-a-service.md). |
 
 ---
 

@@ -6,10 +6,10 @@ A service can be edited while it is published. Institutions retain access during
 
 | | |
 |---|---|
+| **Objective** | View a service and edit its settings. |
 | **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Services**, edit icon |
-| **Prerequisites** | If the endpoint changes, the new endpoint is running |
-| **Outcome** | The service uses the updated configuration |
+| **Prerequisites** | At least one service exists. If the endpoint changes, the new endpoint is running. |
 
 ## Process flow
 
@@ -19,9 +19,12 @@ A service can be edited while it is published. Institutions retain access during
 
 ## Procedure
 
-1. Click the edit icon next to the service.
-2. Update the required settings.
+1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click the name of a service to see its configuration. To change its settings, click the edit icon next to it.
+2. In the edit form, update the **Endpoint**, **Authentication Token**, **Hardware Description**, pricing or **Tier** as needed. For LLM services, review the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for the selected **Unit Size**.
 3. Click **Save Changes**.
+
+> [!NOTE]
+> A price change applies from the moment it is saved. Earlier requests keep the old price, later requests use the new price, and past charges are never recalculated.
 
 ## Field reference
 
@@ -48,9 +51,12 @@ If the authentication token field is left empty, the saved token is retained.
 | The changes are not saved | The new endpoint did not respond. Verify the address and save again |
 | A different model or Service ID is required | These values are not editable. [Create a new service](create-a-service.md) |
 
-## Next step
+## Outcome and next step
 
-Review the updated configuration in the [Service registry](service-registry.md).
+| | |
+|---|---|
+| **Outcome** | The changes are saved to the service, and its status is unchanged. |
+| **Next** | Continue to [Service registry](service-registry.md) to review the updated configuration. |
 
 ---
 

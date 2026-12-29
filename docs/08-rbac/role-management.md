@@ -8,17 +8,17 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 
 | Role | Responsibilities |
 |---|---|
-| **Adopter Admin** | Onboards institutions and manages their tier, budget and status<br/>Registers models, and creates tiers and services<br/>Manages users, applications and API keys for any institution<br/>Configures alerts, and reviews usage and logs across the platform |
+| **Adopter Admin** | Registers models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages users, applications and API keys for any institution<br/>Configures alerts, and monitors platform health, usage and budgets |
 | **Moderator** | Registers models and their versions, and deprecates earlier versions<br/>Edits, publishes, unpublishes and deletes services<br/>Reviews request logs for all institutions |
 | **Usage Viewer** | Reviews usage and spending for all institutions |
-| **User** (Adopter User) | Explores and evaluates the available services |
+| **User** (Adopter User) | Explores available models through the portal. Added by the Adopter Admin, or self-registered |
 
 ## Institution roles
 
 | Role | Responsibilities |
 |---|---|
-| **Institution Admin** | Manages the institution's users, applications and API keys<br/>Allocates the institution's budget to applications and API keys<br/>Reviews the institution's usage, budget, quota and logs<br/>Manages optional notification subscriptions |
-| **User** (Institution User) | Explores and evaluates the available services |
+| **Institution Admin** | Creates applications and API keys for the institution<br/>Allocates its budget across applications and API keys<br/>Onboards institution users and manages their access<br/>Tracks the institution's budget and usage against its assigned tier<br/>Manages optional notification subscriptions |
+| **User** (Institution User) | Signs in to explore available models in the portal. Added by the Institution Admin |
 
 ## Access without a personal account
 

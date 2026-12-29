@@ -6,8 +6,17 @@ The **Applications** tab reports the activity, request health and fallback usage
 
 | | |
 |---|---|
+| **Objective** | Review the usage, request health and fallback usage of applications. |
 | **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage > Applications** tab |
+| **Prerequisites** | Adopter Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
+
+## Procedure
+
+1. Click the **Applications** tab. **Total Applications** shows how many applications are registered, and **Active Applications** shows how many made requests in the selected period.
+2. Review **Applications with Requests**, which shows how many applications made at least one request on each day.
+3. Scroll down to **Applications** to see the institution, total requests, percentage of all requests and request health of each application. Use the search box or the **All Applications** filter to narrow the list.
+4. Click an application to see its **Request Performance** and **API Key Performance**.
 
 ## Screen reference
 
@@ -37,9 +46,12 @@ Select an application to display the following reports.
 - Filter the table by applications with requests, without requests, or with failed requests only.
 - A high fallback rate indicates that the primary service is frequently unavailable. Review its availability in the [Service registry](../04-service-management/service-registry.md).
 
-## Next step
+## Outcome and next step
 
-To investigate failed requests, open the [Logs Dashboard](../13-logs-dashboard/README.md).
+| | |
+|---|---|
+| **Outcome** | The performance of each application and its API keys can be reviewed. |
+| **Next** | Continue to the [Logs Dashboard](../13-logs-dashboard/README.md) to investigate failed requests. |
 
 ---
 

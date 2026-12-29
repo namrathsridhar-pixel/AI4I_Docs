@@ -8,14 +8,15 @@ Every page follows the same structure, and every flowchart uses the same notatio
 
 | Element | Content |
 |---|---|
+| **Objective** | The purpose of the task |
 | **Role** | The role authorised to perform the task |
 | **Navigation** | The menu path, for example **Catalog > Models** |
-| **Prerequisites** | The conditions that must be met before you start |
-| **Outcome** | The result of the completed task |
+| **Prerequisites** | The conditions that must be met before the task starts |
 | **Process flow** | A flowchart of the task, including validation and exceptions |
 | **Procedure** | The numbered steps |
 | **Field reference** | Each field, whether it is required, and its validation rule |
 | **Troubleshooting** | Common issues and their resolution |
+| **Outcome and Next** | The result of the completed task, and the page to continue with |
 
 ## Flowchart notation
 

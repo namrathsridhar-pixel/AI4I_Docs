@@ -6,10 +6,10 @@ The Playground enables users to evaluate AI services in the browser without deve
 
 | | |
 |---|---|
+| **Objective** | Explore the available model task types and evaluate a service directly in the portal. |
 | **Role** | Adopter Admin, Moderator, Institution Admin, User, Guest |
 | **Navigation** | **Playground**, or **Try > Explore** |
-| **Prerequisites** | At least one service is published |
-| **Outcome** | The output of the service is available for assessment |
+| **Prerequisites** | At least one service is published. |
 
 ## Process flow
 
@@ -19,9 +19,9 @@ The Playground enables users to evaluate AI services in the browser without deve
 
 ## Procedure
 
-1. Open the **Playground** and click **Try it now** for a task type.
-2. Select a service and its options, such as the source and target language.
-3. Provide text, audio or an image, and run the service.
+1. In the left navigation, click **Playground** to open the AI Accessibility Studio, which shows the available model task types. Click **Try it now** on a task type, for example **Large Language Model (LLM)**.
+2. Select an available service from the **LLM Service** dropdown. The service name and description appear below it. Then choose its options, such as the **Source Language** and **Target Language**.
+3. Enter the input for the selected service and run it. For a service set up for translation, enter the **Source Text** and click **Translate**. Other services can require different inputs. Review the output, the word counts and the response time. Use the copy icon to copy the output, or click **Clear Results** to clear it.
 
 ## Task type selection
 
@@ -66,9 +66,12 @@ The following example uses a large language model.
 | No service is listed | No service of this task type is published |
 | The input is rejected | The input exceeds a limit. Reduce the text length or file size |
 
-## Next step
+## Outcome and next step
 
-To integrate the service into an application, [create an API key](../07-api-key-management/create-an-api-key.md).
+| | |
+|---|---|
+| **Outcome** | The output of the selected service is displayed and can be reviewed in the portal. |
+| **Next** | To integrate the service into an application, continue to [Create an API key](../07-api-key-management/create-an-api-key.md). |
 
 ---
 

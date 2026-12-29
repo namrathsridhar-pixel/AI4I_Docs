@@ -6,8 +6,20 @@ The **Model** tab reports the usage and success rate of each model and service.
 
 | | |
 |---|---|
+| **Objective** | Review model usage and request performance for the selected period. |
 | **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage > Model** tab |
+| **Prerequisites** | Adopter Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
+
+## Procedure
+
+1. Click the **Model** tab to see the **Overall Success Rate** and the **Most Used Model**.
+2. In **Model Consumption**, review the models ranked by request volume to compare demand. Switch between **Top 5** and **Top 10** to change how many are shown.
+3. Scroll down to **Model Consumption Drill Down** to see total requests and success rate for each model and service. Use the **Task Type** filter to narrow the results.
+4. To see the token breakdown of an LLM row, click the arrow (›) at the start of the row to expand it.
+
+> [!NOTE]
+> One model can be available through several services, each with its own hosted endpoint. This view groups those services under the model they use.
 
 ## Screen reference
 
@@ -25,14 +37,16 @@ An Institution Admin also sees **Total Models** and **Active Models**.
 
 ## Key points
 
-- A model with multiple services has one row for each service.
 - Consumption is displayed in the native unit of the task type, such as tokens or characters.
 - Expand an LLM row to display input, cached input and output tokens.
 - Use the **Task Type** filter to limit the table to specific task types.
 
-## Next step
+## Outcome and next step
 
-Review the cost of this usage in the [Budget](budget.md) report.
+| | |
+|---|---|
+| **Outcome** | Demand and performance can be compared across models and services. |
+| **Next** | Continue to the [Budget](budget.md) report. |
 
 ---
 

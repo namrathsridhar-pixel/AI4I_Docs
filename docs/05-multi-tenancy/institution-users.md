@@ -6,10 +6,10 @@ Add users to an institution and assign the role that each user requires.
 
 | | |
 |---|---|
+| **Objective** | Add users to an institution so that they can sign in and evaluate available models, and manage their access. |
 | **Role** | Institution Admin: own institution. Adopter Admin: any institution |
 | **Navigation** | Institution Admin: **Manage > Institution > Users** tab<br/>Adopter Admin: **Manage > Institutions**, select the institution, **Users** tab |
-| **Prerequisites** | The institution is Active, and the name and email address of each user are available |
-| **Outcome** | The user can sign in with the assigned role |
+| **Prerequisites** | The institution is Active. The name and email address of the user are available. A phone number is optional. |
 
 ## Process flow
 
@@ -19,9 +19,15 @@ Add users to an institution and assign the role that each user requires.
 
 ## Procedure
 
-1. Open the **Users** tab and click **Add User**.
-2. Enter the user details, select the role and click **Add User**.
-3. The new user opens the activation email and sets a password.
+1. Open the **Users** tab of the institution, then click **Add User**.
+2. Enter the **Email** and **Full Name** of the user, and select their **Role**. Add a **Phone Number** if available. Select the checkbox to agree to the Terms of Service and Privacy Policy, then click **Add User**. The user appears with **Pending Activation** status.
+3. The user receives an activation email to verify their email address and set their password.
+
+> [!NOTE]
+> Select **User** for a user who needs to explore available models. Select **Institution Admin** for a user who needs the same administrative access as an Institution Admin.
+
+> [!NOTE]
+> If email is not configured for your deployment, the user does not receive an activation email. The Adopter Admin activates the account and shares the credentials directly.
 
 ## Field reference
 
@@ -67,7 +73,8 @@ To suspend or activate a user, verify the new status in the dialog and click **U
 
 - The activation link is valid for 48 hours by default.
 - API keys belong to applications, not to users. Suspending or deleting a user does not affect any API key.
-- An institution must have at least one active Institution Admin.
+- An institution must have at least one active Institution Admin. A user cannot be suspended or deleted if this would leave the institution without an active Institution Admin.
+- A deleted user cannot be restored from the portal.
 
 ## Troubleshooting
 
@@ -77,9 +84,12 @@ To suspend or activate a user, verify the new status in the dialog and click **U
 | An Institution Admin cannot be suspended, deleted or assigned another role | If the user is the only active Institution Admin, assign the role to another user first. If the user is the institution contact, the Adopter Admin must use **Change contact** first |
 | The activation email is not received | Click **Resend setup link**. If email is not configured for your deployment, the Adopter Admin activates the account and shares the sign-in credentials directly |
 
-## Next step
+## Outcome and next step
 
-See [User and role assignment](../08-rbac/assign-roles.md) to change a role.
+| | |
+|---|---|
+| **Outcome** | The user is added with the selected role. The account becomes **Active** after the user verifies the email address and sets a password through the activation email. |
+| **Next** | Continue to [User and role assignment](../08-rbac/assign-roles.md) to change a role later. |
 
 ---
 

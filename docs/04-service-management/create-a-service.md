@@ -2,14 +2,14 @@
 
 # Create a service
 
-Connect a registered model to its endpoint, define the price and map the permitted tiers. Then publish the service.
+A service is a registered model hosted on a specific machine and made available through the endpoint of that machine, with its own pricing and the tiers allowed to use it. A model can have more than one service.
 
 | | |
 |---|---|
+| **Objective** | Create a service by linking a registered model to its endpoint, setting its price and choosing the tiers that can access it. |
 | **Role** | Adopter Admin |
 | **Navigation** | **Catalog > Services > Create Service** |
-| **Prerequisites** | The model is Active, at least one tier is Active, and the platform can reach the endpoint of the model |
-| **Outcome** | Institutions on the mapped tiers can use the service |
+| **Prerequisites** | The model is registered, at least one tier is Active, and the platform can reach the endpoint where the model is hosted. |
 
 ## Process flow
 
@@ -19,12 +19,15 @@ Connect a registered model to its endpoint, define the price and map the permitt
 
 ## Procedure
 
-1. Open **Catalog > Services** and click **Create Service**.
-2. Select the **Model Task Type**, then the **Model Name**.
-3. Complete the **Service ID** and enter the **Endpoint**.
-4. Set the **Unit Size** and price, and select one or more tiers.
-5. Click **Create Service**. AI4I Orchestrate verifies the endpoint before it saves the service.
-6. Click the publish icon next to the service, then click **Confirm**.
+1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click **Create Service** to open the form.
+2. Select the **Model Task Type**, such as LLM, and the **Model Name**. The **Model ID** and **Model Submission Date** are filled in automatically.
+3. The **Service ID** starts with the model name, which is filled in automatically. Complete it with the machine name or other details that identify this service, then enter a **Service Description**. Enter the **Endpoint** where the model is hosted. If the endpoint requires authentication, enter its **Authentication Token**. Add a **Hardware Description**, such as NVIDIA: RTX 3090.
+4. Under **Pricing & Access**, the **Unit Type** is filled in automatically for the selected task type, such as tokens for LLM. Select the **Unit Size**. For LLM services, enter the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for that unit size. All three prices are required and can be zero. For other task types, enter the **Price per unit size**. Select the **Currency**. Under **Tier**, select at least one tier that should have access to the service.
+5. Click **Create Service**. The platform tests the endpoint before it saves the service.
+6. In Services Management, click the publish icon next to the new service, then click **Confirm** in the confirmation dialog.
+
+> [!NOTE]
+> For a configuration where the numerical spend should equal the number of units consumed, set **Unit Size** and each applicable price to 1,000. For LLM services, set all three token prices to this value. The dashboard still reports spend in the selected currency.
 
 ## Field reference
 
@@ -69,8 +72,8 @@ A translation service is priced at ₹20 for each 1M characters.
 
 ## Key points
 
-- For LLM services, each input token is charged as either input or cached input, never as both.
-- To make the reported spending equal to the number of units consumed, set the unit size and each price to 1,000.
+- Each input token is priced as either input or cached input, never as both.
+- A service must be priced, mapped to a tier and published before institutions can use it. Its spend counts against the budget of the institution.
 
 ## Troubleshooting
 
@@ -81,9 +84,12 @@ A translation service is priced at ₹20 for each 1M characters.
 | The Service ID is rejected | The Service ID is already in use. The Service ID of a deleted service cannot be reused |
 | The model is not listed | The model is Deprecated, or belongs to another task type |
 
-## Next step
+## Outcome and next step
 
-[Onboard an institution](../05-multi-tenancy/onboard-an-institution.md), or review the service in the [Service registry](service-registry.md).
+| | |
+|---|---|
+| **Outcome** | The service is created and published. Institutions on the selected tiers can use it once they have a tier and budget assigned. |
+| **Next** | Continue to [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md). |
 
 ---
 

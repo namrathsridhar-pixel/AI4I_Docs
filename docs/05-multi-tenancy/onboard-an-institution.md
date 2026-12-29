@@ -2,14 +2,14 @@
 
 # Onboard an institution
 
-The Adopter Admin creates the institution and specifies its primary contact. The contact activates the account and becomes the first Institution Admin.
+An institution is an organisation onboarded by the adopter to use its hosted models. It receives a tier and budget, and registers applications that operate within those limits.
 
 | | |
 |---|---|
+| **Objective** | Add an institution to the platform and activate its Institution Admin account. |
 | **Role** | Adopter Admin, followed by the institution contact |
 | **Navigation** | **Manage > Institutions > Create Institution** |
-| **Prerequisites** | The name of the institution, and the name and email address of its contact, are available |
-| **Outcome** | The institution is **Active**, and its contact can sign in |
+| **Prerequisites** | The name of the institution, and the name and email address of its primary contact, are available. A phone number is optional. |
 
 ## Process flow
 
@@ -19,14 +19,15 @@ The Adopter Admin creates the institution and specifies its primary contact. The
 
 ## Procedure
 
-1. **Adopter Admin:** Click **Create Institution**, enter the details and click **Create Institution** to submit.
-2. **Institution contact:** Open the activation email and click **Set Your Password**.
-3. **Institution contact:** Enter and confirm the password, then click **Set Password**. Click **Go to sign in**.
-
-The contact receives a confirmation email with the institution name and the sign-in email address.
+1. **Adopter Admin:** In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Click **Create Institution** to open the form. Enter the **Organisation**, **Contact Name** and **Email**, and add a **Phone Number** if available. Review the Terms of Service and Privacy Policy, select the agreement checkbox and click **Create Institution**. The institution appears in the list with **Pending Activation** status.
+2. **Institution contact:** Open the activation email from AI4I Orchestrate and click **Set Your Password**.
+3. **Institution contact:** Enter a password that meets the requirements shown. Enter it again in **Confirm Password**, then click **Set Password**. Once the password is set, click **Go to sign in**. A confirmation email includes the institution name and sign-in email address. Keep it for reference.
 
 > [!NOTE]
-> **If email is not configured for your deployment**, these emails are not sent. The Adopter Admin activates the institution and shares the sign-in credentials with the Institution Admin directly.
+> The person entered as the contact becomes the default Institution Admin of the institution.
+
+> [!IMPORTANT]
+> The institution must be activated before its applications can send any requests to models. If email is not configured for your deployment, the Adopter Admin activates the institution and shares the sign-in credentials with the Institution Admin directly.
 
 ## Field reference
 
@@ -45,7 +46,7 @@ The contact receives a confirmation email with the institution name and the sign
 ## Key points
 
 - The activation link can be used once and is valid for 48 hours by default.
-- An institution can be onboarded before its tier and budget are approved.
+- An institution can be onboarded before its tier and budget are decided. Its applications cannot access any models until it has both.
 
 ## Troubleshooting
 
@@ -55,9 +56,12 @@ The contact receives a confirmation email with the institution name and the sign
 | The email address is incorrect | While the institution is in Pending Activation, edit it and select **Correct email**. A new activation link is sent |
 | The email address is rejected | The address is registered to another user. Enter a different address |
 
-## Next step
+## Outcome and next step
 
-[Assign a tier and budget](assign-tier-and-budget.md). The institution cannot create API keys until both are assigned.
+| | |
+|---|---|
+| **Outcome** | The institution and its Institution Admin account are **Active**, and the password is set. |
+| **Next** | Continue to [Assign tier and budget](assign-tier-and-budget.md), so that the Institution Admin can manage applications and API keys within those limits. |
 
 ---
 

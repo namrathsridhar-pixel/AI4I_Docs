@@ -6,10 +6,10 @@ An institution requires a tier and a budget before its applications can use any 
 
 | | |
 |---|---|
+| **Objective** | Assign an institution a tier and budget so that it can access models within the defined limits. |
 | **Role** | Adopter Admin |
 | **Navigation** | **Manage > Institutions**, **Assign Tier** in the **Actions** column |
-| **Prerequisites** | At least one active tier has a published service |
-| **Outcome** | The limits and budget of the institution are in effect |
+| **Prerequisites** | The institution is onboarded, and at least one tier has a published service mapped to it. |
 
 ## Process flow
 
@@ -19,9 +19,12 @@ An institution requires a tier and a budget before its applications can use any 
 
 ## Procedure
 
-1. Locate the institution and click the **Assign Tier** icon.
-2. Select the tier, enter the budget and set its effective dates.
-3. Click **Assign**.
+1. In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Find the institution in the list. In its **Actions** column, click the **Assign Tier** icon.
+2. Select the **Tier**, enter the **Budget**, and set the **Budget Effective From** and **Budget Effective To** dates.
+3. Click **Assign** to save the tier and budget for this institution.
+
+> [!NOTE]
+> Budget and quota are separate limits. Budget limits spend in currency. Quota limits usage in units for each model task type. A request can be blocked when either limit is reached, even if the other still has capacity.
 
 ## Field reference
 
@@ -59,9 +62,12 @@ Click **Manage Tier** next to the institution.
 | **Budget expired** is displayed | The budget period has ended, and requests are rejected. Extend the end date, then increase the budget if required |
 | Applications cannot access a service | Confirm that the tier includes the published service |
 
-## Next step
+## Outcome and next step
 
-The Institution Admin can [create an application](../06-applications/create-an-application.md).
+| | |
+|---|---|
+| **Outcome** | The institution has an assigned tier and budget. Its Institution Admin can create applications and API keys to access models within the quotas of the tier and the allocated budget. |
+| **Next** | Continue to [Create an application](../06-applications/create-an-application.md). |
 
 ---
 

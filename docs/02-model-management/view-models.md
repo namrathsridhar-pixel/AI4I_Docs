@@ -6,8 +6,19 @@ The model list displays every registered model with its version, status, task ty
 
 | | |
 |---|---|
+| **Objective** | View the models registered on the platform. |
 | **Role** | Adopter Admin, Moderator, Institution Admin (view only) |
 | **Navigation** | **Catalog > Models** |
+| **Prerequisites** | At least one model is registered. |
+
+## Procedure
+
+1. In the left navigation, under **Catalog**, click **Models** to open Model Management.
+2. Review each model, including its name, version, task type and provider name. Use the search box and the **Status** and **Task type** filters to find a model, and **Columns** to choose which columns are shown.
+3. Click a model to see its complete details.
+
+> [!NOTE]
+> For the Institution Admin, this view is read-only.
 
 ## Screen reference
 
@@ -29,9 +40,12 @@ Select a model to view its complete details.
 - Each version of a model is listed in a separate row.
 - The **Status** column can be hidden. Enable it under **Columns**.
 
-## Next step
+## Outcome and next step
 
-[Release a new version](model-versioning.md) or [change the model status](model-status.md).
+| | |
+|---|---|
+| **Outcome** | The details of the registered models can be reviewed. |
+| **Next** | Continue to [Model versioning](model-versioning.md) or [Model status](model-status.md). |
 
 ---
 

@@ -6,10 +6,10 @@ A model is either **Active** or **Deprecated**. Deprecate a model to withdraw it
 
 | | |
 |---|---|
+| **Objective** | Check the status of a registered model, deprecate it, or reactivate a deprecated model. |
 | **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Models**, **Actions** column |
-| **Prerequisites** | All services of the model are unpublished |
-| **Outcome** | The model is unavailable for new services |
+| **Prerequisites** | At least one model is registered. |
 
 ## Status definitions
 
@@ -36,11 +36,14 @@ A model is either **Active** or **Deprecated**. Deprecate a model to withdraw it
 
 ## Procedure
 
-1. Locate the model in **Catalog > Models**.
-2. Turn off the toggle in the **Actions** column.
-3. Click **Confirm**.
+1. In the left navigation, under **Catalog**, click **Models** to open Model Management. In the model list, review the name, version, task type and status of each model. Use the search and filters to find a model.
+2. Click the **Deprecate model** toggle next to the model.
+3. In the confirmation dialog, click **Confirm**.
 
-To activate a deprecated model, turn on the toggle and click **Confirm**.
+To reactivate a deprecated model, click the **Activate model** toggle next to it, then click **Confirm** in the confirmation dialog.
+
+> [!IMPORTANT]
+> A model cannot be deprecated while any of its services is published. Unpublish every service linked to the model first. A deprecated model cannot be selected for new services.
 
 ## Key points
 
@@ -54,9 +57,12 @@ To activate a deprecated model, turn on the toggle and click **Confirm**.
 | The toggle is disabled | At least one service of the model is published. [Unpublish](../04-service-management/service-status.md) it first |
 | The model cannot be activated | The limit of active versions is reached. Deprecate another version first |
 
-## Next step
+## Outcome and next step
 
-See [Service status](../04-service-management/service-status.md), or return to [Model Management](README.md).
+| | |
+|---|---|
+| **Outcome** | Model Management shows the updated status of the model as **Deprecated** or **Active**. |
+| **Next** | Continue to [Service status](../04-service-management/service-status.md). |
 
 ---
 

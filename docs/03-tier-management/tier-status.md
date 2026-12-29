@@ -6,10 +6,10 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 
 | | |
 |---|---|
+| **Objective** | Deactivate, reactivate or delete a tier. |
 | **Role** | Adopter Admin |
 | **Navigation** | **Catalog > Tiers**, **Actions** column |
-| **Prerequisites** | The tier is not mapped to any service or assigned to any institution |
-| **Outcome** | The tier is deactivated or deleted |
+| **Prerequisites** | At least one tier exists. To deactivate a tier, all its mappings and assignments are removed. |
 
 ## Status definitions
 
@@ -39,13 +39,17 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 
 ## Procedure
 
-1. Unmap the tier from its services, and assign its institutions to another tier. The [edit screen](edit-a-tier.md) lists both.
-2. Click the **Deactivate** icon, then click **Deactivate** to confirm.
-3. If the tier is no longer required, click the **Delete** icon, then click **Delete** to confirm.
+1. Unmap the tier from every service it is linked to, and remove or change its assignment for every institution that uses it. The [edit screen](edit-a-tier.md) lists both.
+2. Click the **Deactivate** icon in the **Actions** column of the tier. In the confirmation dialog, click **Deactivate**. The tier status changes to **Deactivated**.
+3. To delete the tier, click the **Delete** icon in its **Actions** column. In the confirmation dialog, click **Delete**.
+
+To reactivate a deactivated tier, click the **Activate** icon in its **Actions** column, then click **Activate** in the confirmation dialog. The tier status changes to **Active**.
+
+> [!IMPORTANT]
+> Before you deactivate a tier, remove all of its mappings. Deletion cannot be undone.
 
 ## Key points
 
-- Deletion is irreversible.
 - When a deactivated tier is activated, its quota usage for the current month is reset to zero.
 
 ## Troubleshooting
@@ -55,9 +59,12 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 | The tier cannot be deactivated | A service or an institution still uses the tier. Repeat step 1 |
 | The tier cannot be deleted | Only a deactivated tier can be deleted. Complete step 2 first |
 
-## Next step
+## Outcome and next step
 
-See [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) to assign an institution to another tier.
+| | |
+|---|---|
+| **Outcome** | The tier status is updated, or the tier is deleted, depending on the action taken. |
+| **Next** | Continue to [Service Management](../04-service-management/README.md). |
 
 ---
 

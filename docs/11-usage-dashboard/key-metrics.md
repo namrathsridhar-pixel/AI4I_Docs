@@ -6,8 +6,15 @@ Seven platform-wide indicators summarise adoption and growth. They are displayed
 
 | | |
 |---|---|
+| **Objective** | Review platform-wide institution and model indicators. |
 | **Role** | Adopter Admin, Usage Viewer |
 | **Navigation** | **Monitor > Usage**, **Platform Overview** |
+| **Prerequisites** | None. On a new deployment, the indicators show little or no data until institutions start using the platform. |
+
+## Procedure
+
+1. In the left navigation, under **Monitor**, click **Usage**.
+2. Start with **Platform Overview** to see the platform-wide institution and model indicators. Each card shows its own period, such as *In the last 30 days*.
 
 ## Screen reference
 
@@ -31,9 +38,12 @@ Seven platform-wide indicators summarise adoption and growth. They are displayed
 
 Each metric has a fixed period. The selected date range does not affect these values.
 
-## Next step
+## Outcome and next step
 
-Review usage by institution in the [Institutions](institutions.md) report.
+| | |
+|---|---|
+| **Outcome** | Platform-wide activity can be assessed in Platform Overview. |
+| **Next** | Continue to the [Institutions](institutions.md) report. |
 
 ---
 

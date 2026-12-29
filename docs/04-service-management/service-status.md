@@ -6,10 +6,10 @@ A service is either **Unpublished** or **Published**. Institutions can use a ser
 
 | | |
 |---|---|
+| **Objective** | Publish, unpublish or delete a service. |
 | **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Services**, **Actions** column |
-| **Prerequisites** | To publish a service, its model must be Active |
-| **Outcome** | The service is published, unpublished or deleted |
+| **Prerequisites** | At least one service exists. To publish a service, its model must be Active. |
 
 ## Status definitions
 
@@ -42,13 +42,16 @@ The following flow applies to the deletion of a service.
 
 ## Procedure
 
-1. Click the unpublish icon next to the service, then click **Confirm**.
-2. Click the delete icon and confirm.
+1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click the unpublish icon next to the service. In the confirmation dialog, click **Confirm** to unpublish the service.
+2. Click the delete icon next to the service and confirm.
+
+> [!IMPORTANT]
+> Unpublishing a service immediately stops access for institutions and their applications. They can use it again once it is published. Deletion cannot be undone.
 
 ## Key points
 
-- Unpublishing immediately ends access for every application that uses the service. A [service fallback](../06-applications/service-fallback.md) does not apply to an unpublished service.
-- Deletion is irreversible. The name and Service ID cannot be reused.
+- A [service fallback](../06-applications/service-fallback.md) does not apply to an unpublished service.
+- The name and Service ID of a deleted service cannot be reused.
 
 ## Troubleshooting
 
@@ -57,9 +60,12 @@ The following flow applies to the deletion of a service.
 | The service cannot be published | The model is Deprecated. [Activate the model](../02-model-management/model-status.md) first |
 | The service cannot be deleted | The service is Published. Unpublish it first (step 1) |
 
-## Next step
+## Outcome and next step
 
-See [Edit a service](edit-a-service.md) to update its configuration.
+| | |
+|---|---|
+| **Outcome** | Publishing makes the service available for access. Unpublishing stops access. A deleted service is removed permanently. |
+| **Next** | Continue to [Edit a service](edit-a-service.md) to update its configuration. |
 
 ---
 
