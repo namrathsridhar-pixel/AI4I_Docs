@@ -2,7 +2,7 @@
 
 # Subscribe to notifications
 
-An Institution Admin manages the optional alerts and notifications of the institution, and can add recipients.
+An Institution Admin manages the optional alerts and notifications of their own institution, and can add recipients from the same institution.
 
 | | |
 |---|---|

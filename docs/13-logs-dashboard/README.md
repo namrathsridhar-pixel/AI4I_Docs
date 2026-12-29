@@ -2,7 +2,7 @@
 
 # Logs Dashboard
 
-The Logs Dashboard lists the requests processed by each service, with the complete trace of each request. Use it to investigate failed or slow requests.
+The Logs Dashboard lists the API requests sent by the applications of **all institutions**, with the complete trace of each request. The Admin and Moderator see every institution. An Institution Admin sees only the requests of their own institution. Use it to investigate failed or slow requests.
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ The following overview shows the complete investigation. The steps are described
 
 | Page | Purpose |
 |---|---|
-| [View and filter logs](view-and-filter-logs.md) | Find a request |
+| [View and filter logs](view-and-filter-logs.md) | Find a request by time, institution, task type, status or keyword |
 | [View traces](view-traces.md) | Analyse the status and duration of each processing stage |
 
 ## Key points

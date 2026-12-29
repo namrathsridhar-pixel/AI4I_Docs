@@ -2,7 +2,7 @@
 
 # Configure alerts and notifications
 
-Define the scope, threshold values and recipients of each alert and notification. Metering and monitoring are configured on separate tabs.
+Define the scope, threshold values and recipients of each alert and notification. The settings apply to all institutions. Metering and monitoring are configured on separate tabs.
 
 | | |
 |---|---|

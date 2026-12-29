@@ -2,7 +2,7 @@
 
 # Usage Dashboard
 
-The Usage Dashboard reports platform usage, request performance and budget consumption. It is the landing page for the Admin, Institution Admins and Usage Viewers.
+The Usage Dashboard reports usage, request performance, budgets and spend **across all institutions and their applications**. The Admin and Usage Viewer see every institution. An Institution Admin sees only the applications and API keys of their own institution. For these three roles, it is the first page after sign-in.
 
 | | |
 |---|---|
@@ -30,11 +30,11 @@ Select a preset period, or click **Custom Range**, select a start and end date u
 
 | Page | Purpose |
 |---|---|
-| [Key metrics](key-metrics.md) | Assess platform adoption and growth |
-| [Institutions](institutions.md) | Review request volume and success rate by institution |
-| [Model](model.md) | Compare usage and performance across models and services |
-| [Budget](budget.md) | Track allocation, spending and budget risk |
-| [Applications](applications.md) | Review the activity and request health of applications |
+| [Key metrics](key-metrics.md) | Assess adoption and growth across all institutions and models |
+| [Institutions](institutions.md) | Compare request volume and success rate across institutions, and review the quota usage of one institution |
+| [Model](model.md) | Compare usage and success rate across models and their services |
+| [Budget](budget.md) | Track budgets, spend and budget risk by institution, application and API key |
+| [Applications](applications.md) | Review the activity and request health of applications across institutions |
 
 ## Drill-down paths
 

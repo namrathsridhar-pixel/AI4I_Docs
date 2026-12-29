@@ -2,7 +2,7 @@
 
 # Institutions
 
-The **Institution** tab reports request volume, success rate and quota usage.
+The **Institution** tab reports request volume and success rate across all institutions. For one institution, it also reports fallback requests and the monthly quota usage of each task type. An Institution Admin sees only their own institution.
 
 | | |
 |---|---|

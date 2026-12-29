@@ -2,7 +2,7 @@
 
 # View models
 
-The model list shows every registered model with its version, status, task type and provider.
+The model list shows every model registered on the platform, with its version, status, task type and provider.
 
 | | |
 |---|---|

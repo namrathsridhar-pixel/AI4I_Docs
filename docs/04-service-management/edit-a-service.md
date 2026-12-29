@@ -2,7 +2,7 @@
 
 # Edit a service
 
-A service can be edited while it is published. Institutions keep access during the update.
+A service can be edited while it is published. Institutions keep access during the update. A change applies to every institution that uses the service.
 
 | | |
 |---|---|

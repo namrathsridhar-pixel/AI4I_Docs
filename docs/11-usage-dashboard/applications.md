@@ -2,7 +2,7 @@
 
 # Applications
 
-The **Applications** tab reports the activity, request health and fallback usage of each application.
+The **Applications** tab reports the activity, request health and fallback usage of each application, across all institutions. An Institution Admin sees only the applications of their own institution.
 
 | | |
 |---|---|

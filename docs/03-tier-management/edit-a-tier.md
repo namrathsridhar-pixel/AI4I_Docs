@@ -2,7 +2,7 @@
 
 # Edit a tier
 
-An active tier can be edited. A quota change takes effect at the start of the next month, so that the capacity of the current month is unaffected.
+An active tier can be edited. A change applies to every institution assigned to the tier. A quota change takes effect at the start of the next month, so that the capacity of the current month is unaffected.
 
 | | |
 |---|---|

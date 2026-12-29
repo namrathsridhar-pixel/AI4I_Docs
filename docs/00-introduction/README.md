@@ -33,15 +33,15 @@ AI4I Orchestrate has two levels of access. The **adopter** governs the platform,
 |---|---|
 | **[Pricing](../04-service-management/create-a-service.md)** | A price for each service, per 1K or 1M units. LLM services have separate prices for input, cached input and output tokens |
 | **[Budgets](how-access-works.md)** | A spending limit at three levels: institution, application and API key. When a budget is exhausted, requests are blocked |
-| **[Usage Dashboard](../11-usage-dashboard/README.md)** | Requests, success rate, consumption and spend, reported by institution, model, application and API key |
+| **[Usage Dashboard](../11-usage-dashboard/README.md)** | Requests, success rate, consumption and spend across all institutions, with details for each institution, model, application and API key |
 
 ### Operational visibility
 
 | Capability | What the platform provides |
 |---|---|
 | **[Alerts and notifications](../12-alerts-and-notifications/README.md)** | Emails when a quota or budget reaches 70%, 80% or 90% (default values), when error rate or latency exceeds a threshold, and when a tier, budget or API key changes |
-| **[Logs and traces](../13-logs-dashboard/README.md)** | A searchable list of requests, with the status and duration of each processing stage |
-| **[Platform monitoring](../14-orchestrate-portal/platform-monitoring.md)** | Grafana dashboards for latency, error rate, payload size, and CPU, memory and disk usage |
+| **[Logs and traces](../13-logs-dashboard/README.md)** | A searchable list of the requests of all institutions, with the status and duration of each processing stage |
+| **[Platform monitoring](../14-orchestrate-portal/platform-monitoring.md)** | Grafana dashboards for the whole platform: latency, error rate, payload size, and CPU, memory and disk usage by service |
 | **[Audit log](../05-multi-tenancy/audit-logs.md)** | A record of each change to the status of an institution: who made it, when, and the reason |
 
 ## In this section

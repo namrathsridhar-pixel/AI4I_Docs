@@ -2,7 +2,7 @@
 
 # Model status
 
-A model is either **Active** or **Deprecated**. A deprecated model cannot be selected for new services.
+A model is either **Active** or **Deprecated**. A deprecated model cannot be selected for new services. The status applies to the whole platform, for all institutions.
 
 | | |
 |---|---|

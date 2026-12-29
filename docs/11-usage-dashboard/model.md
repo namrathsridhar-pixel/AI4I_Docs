@@ -2,7 +2,7 @@
 
 # Model
 
-The **Model** tab reports the usage and success rate of each model and service.
+The **Model** tab reports the usage and success rate of each model and service, across all institutions that use it. An Institution Admin sees only the usage of their own institution.
 
 | | |
 |---|---|

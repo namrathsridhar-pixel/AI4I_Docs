@@ -30,7 +30,7 @@ Complete the six steps in order. Select a step to open it.
 
 [Create an application](docs/06-applications/create-an-application.md) &nbsp;·&nbsp; [Create an API key](docs/07-api-key-management/create-an-api-key.md) &nbsp;·&nbsp; [Send a test request](docs/07-api-key-management/send-a-test-request.md) &nbsp;·&nbsp; [Service fallback](docs/06-applications/service-fallback.md)
 
-[![Step 6: Monitor and track. Monitor platform performance, and track budget and usage.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
+[![Step 6: Monitor and track. Track usage, budgets and requests across institutions and applications.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
 
 [Usage Dashboard](docs/11-usage-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Logs Dashboard](docs/13-logs-dashboard/README.md)
 
@@ -52,11 +52,11 @@ After setup, use these pages for day-to-day operations. To resolve an issue, see
 
 | Role | Responsibility | Recommended reading |
 |---|---|---|
-| **Executive or programme sponsor** | Consumption oversight and operational visibility | [Introduction](docs/00-introduction/README.md) → [How access works](docs/00-introduction/how-access-works.md) → [Usage Dashboard](docs/11-usage-dashboard/README.md) |
-| **Admin** | Governance and day-to-day operations of the platform | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
-| **Moderator** | Management of models and services | [Model Management](docs/02-model-management/README.md) → [Service Management](docs/04-service-management/README.md) → [Logs Dashboard](docs/13-logs-dashboard/README.md) |
+| **Executive or programme sponsor** | Oversight of consumption and operations across all institutions | [Introduction](docs/00-introduction/README.md) → [How access works](docs/00-introduction/how-access-works.md) → [Usage Dashboard](docs/11-usage-dashboard/README.md) |
+| **Admin** | Governance and day-to-day operations of the platform for all institutions | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
+| **Moderator** | Management of models and services, and review of request logs across all institutions | [Model Management](docs/02-model-management/README.md) → [Service Management](docs/04-service-management/README.md) → [Logs Dashboard](docs/13-logs-dashboard/README.md) |
 | **Institution Admin** | Management of the institution, its applications and API keys | [Account activation](docs/05-multi-tenancy/onboard-an-institution.md#procedure) → [Applications](docs/06-applications/README.md) → [API Key Management](docs/07-api-key-management/README.md) |
-| **Usage Viewer** | Tracking of usage and spend | [Usage Dashboard](docs/11-usage-dashboard/README.md) |
+| **Usage Viewer** | Tracking of usage and spend across all institutions | [Usage Dashboard](docs/11-usage-dashboard/README.md) |
 | **Application team** | Connection of an application to the models | [Send a test request](docs/07-api-key-management/send-a-test-request.md) → [AI/ML Model types](docs/09-ai-ml-model-types/README.md) → [Service fallback](docs/06-applications/service-fallback.md) |
 
 ## All sections
@@ -73,9 +73,9 @@ After setup, use these pages for day-to-day operations. To resolve an issue, see
 | 8 | [RBAC](docs/08-rbac/README.md) | Roles, responsibilities and permissions |
 | 9 | [AI/ML Model types](docs/09-ai-ml-model-types/README.md) | Supported task types and their units |
 | 10 | [Model Inferencing and Serving](docs/10-model-inferencing-and-serving/README.md) | API gateway, authentication and configuration |
-| 11 | [Usage Dashboard](docs/11-usage-dashboard/README.md) | Usage, budget and spend by institution, model and application |
-| 12 | [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) | Thresholds, recipients and email delivery |
-| 13 | [Logs Dashboard](docs/13-logs-dashboard/README.md) | Request logs and traces |
+| 11 | [Usage Dashboard](docs/11-usage-dashboard/README.md) | Usage, budgets and spend across institutions, models, applications and API keys |
+| 12 | [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) | Email alerts for quotas, budgets, API keys and service performance |
+| 13 | [Logs Dashboard](docs/13-logs-dashboard/README.md) | Request logs and traces across all institutions |
 | 14 | [Orchestrate Portal](docs/14-orchestrate-portal/README.md) | Sign-in, profile, playground, guides and monitoring |
 
 See the [full table of contents](SUMMARY.md) for every page, and [Documentation conventions](docs/00-introduction/documentation-conventions.md) for the flowchart legend and page structure.

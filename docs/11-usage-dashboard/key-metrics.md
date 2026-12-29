@@ -2,7 +2,7 @@
 
 # Key metrics
 
-Seven platform-wide indicators summarise adoption and growth. They are shown under **Platform Overview** at the top of the dashboard.
+Seven indicators summarise the adoption and growth of the platform across all institutions and models. They are shown under **Platform Overview** at the top of the dashboard.
 
 | | |
 |---|---|

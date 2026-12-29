@@ -2,7 +2,7 @@
 
 # View and filter logs
 
-The request list can be searched and filtered by time, institution, task type, status and keyword.
+The request list shows the requests of all institutions and can be searched and filtered by time, institution, task type, status and keyword. An Institution Admin sees only the requests of their own institution.
 
 | | |
 |---|---|

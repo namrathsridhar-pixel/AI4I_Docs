@@ -2,7 +2,7 @@
 
 # View traces
 
-A trace records the complete processing of a request. Each processing stage is a **span**.
+A trace records the complete processing of one request: which institution sent it, which model and service processed it, and how long each stage took. Each processing stage is a **span**.
 
 | | |
 |---|---|

@@ -2,7 +2,7 @@
 
 # Create an application
 
-Register an application so that it can receive API keys and a budget allocation.
+Register an application under an institution so that it can receive API keys and a percentage of the institution's budget.
 
 | | |
 |---|---|

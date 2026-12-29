@@ -2,7 +2,7 @@
 
 # Service registry
 
-The service registry lists every service on the platform, with its task type, tiers, status and price.
+The service registry lists every service on the platform, for all institutions, with its task type, tiers, status and price.
 
 | | |
 |---|---|

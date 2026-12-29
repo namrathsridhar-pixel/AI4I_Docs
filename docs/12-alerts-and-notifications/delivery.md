@@ -2,7 +2,7 @@
 
 # Email delivery rules
 
-AI4I Orchestrate checks each event and threshold before it sends an email, so that the same alert is not sent twice.
+AI4I Orchestrate checks the events and thresholds of each institution and each service before it sends an email, so that the same alert is not sent twice.
 
 ![How emails are sent: when an event occurs or a threshold is reached, AI4I Orchestrate confirms that the alert has not already been sent, identifies the recipients and sends the email.](../assets/flow-how-emails-are-sent.svg)
 

@@ -2,7 +2,7 @@
 
 # Budget
 
-The **Budget** tab reports allocated, spent and remaining amounts, and identifies institutions, applications and API keys at risk of exhausting their budget.
+The **Budget** tab reports allocated, spent and remaining amounts at three levels: institution, application and API key. It shows which of them are at risk of exhausting their budget. An Institution Admin sees only the applications and API keys of their own institution.
 
 | | |
 |---|---|

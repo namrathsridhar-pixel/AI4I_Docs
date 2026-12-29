@@ -2,7 +2,7 @@
 
 # Platform monitoring
 
-Two preconfigured Grafana dashboards report the health of the platform and its services: response time, error rate and resource utilisation.
+Two preconfigured Grafana dashboards report the health of the whole platform and each of its services, for the requests of all institutions: response time, error rate and resource utilisation. They are available to the Admin only.
 
 | | |
 |---|---|

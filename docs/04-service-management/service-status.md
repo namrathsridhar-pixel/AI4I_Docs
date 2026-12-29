@@ -2,7 +2,7 @@
 
 # Service status
 
-A service is either **Unpublished** or **Published**. Institutions can use a service only while it is published.
+A service is either **Unpublished** or **Published**. Institutions can use a service only while it is published and mapped to their tier. A status change applies to every institution that uses the service.
 
 | | |
 |---|---|
