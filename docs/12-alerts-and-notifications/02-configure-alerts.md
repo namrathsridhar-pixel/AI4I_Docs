@@ -40,7 +40,7 @@ Use these steps for both notifications and metering alerts.
 
 To clear the changes instead of saving them, click **Discard changes**. Submit the changes of one catalog before you leave the page. Each catalog has its own **Submit** button.
 
-## Field reference
+## Screen reference
 
 **Notifications Catalog**
 

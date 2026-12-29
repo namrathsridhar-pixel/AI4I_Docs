@@ -20,25 +20,27 @@ The **Institution** tab reports the number of requests, their success rate and t
 5. In **Request Volume & Health**, review how many requests were successful and how many failed over the period. Point to a bar to see its exact numbers.
 6. **Institution Admin:** Review the use of each quota in **Monthly Quota Utilisation**.
 
-## Adopter view
+## Screen reference
+
+### Adopter Admin and Usage Viewer
 
 ![The Institution tab in the Adopter view: total, successful and failed requests, average requests per second. Request Volume and Health shows successful and failed requests for each day. Usage Concentration ranks institutions by requests.](../assets/screen-usage-institution.svg)
 
 *Illustrative screen with sample data.*
 
-| # | Element | Definition |
+| # | Element | Description |
 |---|---|---|
 | 1 | Request metrics | Total, successful and failed requests, and average requests per second |
 | 2 | **Usage Concentration** | The 10 or 25 institutions with the highest request volume, and the percentage of all requests that each one sends |
 | 3 | **Request Volume & Health** | Successful and failed requests of all institutions over the selected period |
 
-## Institution view
+### Institution Admin
 
 ![The Overview tab for an Institution Admin: Request Activity, Request Outcomes with successful, failed and fallback requests, how requests were served, Request Volume and Health for each day, and monthly quota use for each task type.](../assets/screen-usage-my-institution.svg)
 
 *Illustrative screen with sample data.*
 
-| # | Element | Definition |
+| # | Element | Description |
 |---|---|---|
 | 1 | **Request Activity** | Total requests, and average requests per second |
 | 2 | **Request Outcomes** | Successful, failed and [fallback](../06-applications/03-service-fallback.md) requests, with their percentage of all requests |

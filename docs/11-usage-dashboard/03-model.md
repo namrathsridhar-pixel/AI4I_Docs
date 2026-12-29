@@ -27,7 +27,7 @@ The **Model** tab reports the usage and success rate of each model and service, 
 
 *Illustrative screen with sample data.*
 
-| # | Element | Definition |
+| # | Element | Description |
 |---|---|---|
 | 1 | Summary metrics | Overall success rate across all models, and the model with the highest request volume |
 | 2 | **Model Consumption** | The 5 or 10 models with the highest request volume |
@@ -38,7 +38,7 @@ An Institution Admin also sees two totals. **Total Models** counts all model ver
 
 ## Token breakdown
 
-The total of an LLM service is the sum of three types of tokens. Each token is counted in one type only. Each type has its [own price](../04-service-management/01-create-a-service.md#field-reference).
+The total of an LLM service is the sum of three types of tokens. Each token is counted in one type only. Each type has its [own price](../04-service-management/01-create-a-service.md#screen-reference).
 
 | Token type | Definition | Example |
 |---|---|---|

@@ -35,7 +35,7 @@ An institution requires a tier and a budget before its applications can use any 
 > [!NOTE]
 > Budget and quota are separate limits. Budget limits spend in currency. Quota limits usage in units for each model task type. A request can be blocked when either limit is reached, even if the other still has capacity.
 
-## Field reference
+## Screen reference
 
 ![The Assign Tier dialog with the tier, the budget, and the dates the budget is effective from and to.](../assets/screen-assign-tier.svg)
 

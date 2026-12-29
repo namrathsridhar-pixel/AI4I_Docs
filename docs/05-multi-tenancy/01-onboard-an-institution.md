@@ -37,7 +37,7 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 > [!IMPORTANT]
 > The institution must be activated before its applications can send any requests to models. If email is not configured for your deployment, the Adopter Admin activates the institution and shares the sign-in credentials with the Institution Admin directly.
 
-## Field reference
+## Screen reference
 
 ![The Create Institution panel with organisation, contact name, email, phone number and the agreement checkbox.](../assets/screen-create-institution.svg)
 

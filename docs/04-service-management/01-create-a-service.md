@@ -39,7 +39,7 @@ A service is a model hosted on a specific machine and made available through the
 > [!NOTE]
 > For a configuration where the numerical spend should equal the number of units consumed, set **Unit Size** and each applicable price to 1,000. For LLM services, set all three token prices to this value. The dashboard still reports spend in the selected currency.
 
-## Field reference
+## Screen reference
 
 ![The Create Service panel with the model, Service ID, endpoint, token, hardware, unit size, prices, currency and tiers.](../assets/screen-create-service.svg)
 

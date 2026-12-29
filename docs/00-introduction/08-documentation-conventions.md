@@ -15,7 +15,7 @@ Every task page follows the same structure, and every flowchart uses the same no
 | **Conditions** | What must be true for the task to succeed, and what happens if it is not |
 | **Process flow** | A flowchart of the task, including validation and exceptions |
 | **Procedure** | The numbered steps |
-| **Field reference** | Each field, whether it is required, and what it accepts |
+| **Screen reference** | A sample screen with numbered elements, and a table that explains each number. For a form, the table also shows which fields are required |
 | **Key points** | Rules and limits to remember |
 | **Troubleshooting** | Common issues and their resolution |
 | **Outcome and related task** | The result of the completed task, and another task that often follows it |

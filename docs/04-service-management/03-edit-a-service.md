@@ -33,7 +33,7 @@ A service can be edited while it is published. Institutions keep access during t
 > [!NOTE]
 > A price change applies from the moment it is saved. Earlier requests keep the old price, later requests use the new price, and past spend is never recalculated.
 
-## Field reference
+## Screen reference
 
 | Editable | Not editable |
 |---|---|

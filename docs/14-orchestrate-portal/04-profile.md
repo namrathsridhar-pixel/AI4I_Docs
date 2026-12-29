@@ -11,7 +11,7 @@ The profile contains the account details of a user, the password settings and th
 | **Navigation** | Menu in the top-right corner, **Profile** |
 | **Prerequisites** | The user is signed in. To delete an account: the user is not an Adopter Admin or Moderator, and is not the only active Institution Admin. |
 
-## Account details
+## Screen reference
 
 ![The Profile page, User Details tab, with name, username, email, phone number and timezone.](../assets/screen-profile.svg)
 

@@ -25,7 +25,7 @@ The **Applications** tab reports the activity, request health and fallback usage
 
 *Illustrative screen with sample data.*
 
-| # | Element | Definition |
+| # | Element | Description |
 |---|---|---|
 | 1 | Summary metrics | Existing applications, and applications with at least one request in the selected period |
 | 2 | **Applications with Requests** | Number of applications with at least one request, by hour, day or week |

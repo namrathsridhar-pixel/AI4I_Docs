@@ -27,7 +27,7 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 > [!NOTE]
 > If the same model (same name and version) runs on more than one machine, register it only once. Then create one service for each machine, each with the endpoint of that machine. See [Create a service](../04-service-management/01-create-a-service.md).
 
-## Field reference
+## Screen reference
 
 ![The Register Model panel: choose a format and download its sample, upload the JSON file, check the field requirements, review the model and register it.](../assets/screen-register-model.svg)
 

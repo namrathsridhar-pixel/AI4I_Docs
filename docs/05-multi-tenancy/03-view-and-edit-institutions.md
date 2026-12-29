@@ -9,7 +9,9 @@ The Adopter Admin has access to all institutions. An Institution Admin has view-
 | **Role** | Adopter Admin: all institutions. Institution Admin: own institution (view only) |
 | **Navigation** | Adopter Admin: **Manage > Institutions**<br/>Institution Admin: **Manage > Institution** |
 
-## Adopter Admin view
+## Screen reference
+
+### Adopter Admin
 
 ![Institution Management. A list of institutions with contact, email, status, tier, onboarding date and actions.](../assets/screen-institution-list.svg)
 
@@ -33,7 +35,7 @@ Select an institution to open its page:
 | **Users** | Add and [manage the users](05-institution-users.md) of the institution |
 | **Applications** | Create and manage its [applications](../06-applications/README.md), budgets and service fallbacks |
 
-## Institution Admin view
+### Institution Admin
 
 ![The My Institution tab shows the institution contact, tier, budget, budget period and monthly quotas. It is view only.](../assets/screen-my-institution.svg)
 

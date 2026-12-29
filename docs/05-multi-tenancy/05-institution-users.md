@@ -40,7 +40,7 @@ Add users to an institution and assign the role that each user requires.
 > [!NOTE]
 > If email is not configured for your deployment, the user does not receive an activation email. The Adopter Admin activates the account and shares the credentials directly.
 
-## Field reference
+## Screen reference
 
 ![The Add User panel with email, full name, role, phone number and the agreement checkbox.](../assets/screen-add-user.svg)
 

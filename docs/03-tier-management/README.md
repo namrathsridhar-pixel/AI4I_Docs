@@ -28,13 +28,13 @@ A tier is a named set of usage limits. Each institution is assigned one tier, wh
 | [Edit a tier](02-edit-a-tier.md) | Update the details, rate limit or quota |
 | [Tier status](03-tier-status.md) | Activate, deactivate or delete a tier |
 
-## Tier list
+## Screen reference
 
 ![Tier Management. A list of tiers with their status, task types, number of services and institutions, and actions.](../assets/screen-tier-list.svg)
 
 *Illustrative screen with sample data.*
 
-| # | Action | Description |
+| # | Element | Description |
 |---|---|---|
 | 1 | **Edit** | Updates the details, rate limit or quota |
 | 2 | **Deactivate** | Deactivates an active tier |

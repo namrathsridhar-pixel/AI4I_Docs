@@ -9,6 +9,8 @@ The Usage Dashboard reports usage, request performance, budgets and spend **acro
 | **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage** |
 
+## Screen reference
+
 ![Usage Dashboard for the Adopter Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
 
 *Illustrative screen with sample data.*

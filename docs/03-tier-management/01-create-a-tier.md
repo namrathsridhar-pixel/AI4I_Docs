@@ -24,7 +24,7 @@ Tiers allow the adopter to share its model capacity fairly. Each tier gives an i
 3. Click **Create Tier** to save the tier. The new tier appears in the list with **Inactive** status.
 4. Click the **Activate** icon in its **Actions** column. In the confirmation dialog, click **Activate**.
 
-## Field reference
+## Screen reference
 
 ![The Create Tier panel with tier name, description, rate limit per minute, and a quota for each model task type.](../assets/screen-create-tier.svg)
 

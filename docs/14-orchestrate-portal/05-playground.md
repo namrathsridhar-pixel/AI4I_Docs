@@ -37,7 +37,7 @@ The Playground allows users to explore and test available models in the browser.
 
 *Illustrative screen with sample data.*
 
-## Field reference
+## Screen reference
 
 The following example uses a large language model.
 

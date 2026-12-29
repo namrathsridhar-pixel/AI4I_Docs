@@ -32,7 +32,7 @@ An Institution Admin manages which optional notifications **and** alerts their i
 3. To add recipients, click **Add people** under **Also Notify In Your Org**, select the users, then click **Done**.
 4. Click **Submit**. Repeat the steps in the other catalog if required.
 
-## Field reference
+## Screen reference
 
 **Notifications Catalog**
 

@@ -23,7 +23,7 @@ The total allocation to applications cannot exceed 100% of the institution's bud
 | [Edit an application](02-edit-an-application.md) | Update the details or budget allocation |
 | [Service fallback](03-service-fallback.md) | Maintain availability when a service is unavailable |
 
-## Application list
+## Screen reference
 
 ![The Applications tab shows how many applications there are, how much of the budget is allocated and available, and a list of applications with actions.](../assets/screen-applications.svg)
 
@@ -37,7 +37,7 @@ The total allocation to applications cannot exceed 100% of the institution's bud
 | **Active API keys** | Keys that are not revoked and not expired |
 | **Bulk Update Budgets** | Changes the budgets of several applications |
 
-| # | Action | Description |
+| # | Element | Description |
 |---|---|---|
 | 1 | Edit icon | Updates the name, description or domain |
 | 2 | **Edit budget** icon | Updates the budget allocation |

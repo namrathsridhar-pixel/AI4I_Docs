@@ -52,7 +52,7 @@ The new key keeps the application, budget, permissions and expiry date of the pr
 > [!IMPORTANT]
 > Update your applications to use the new key before the grace period ends. **Revoke API Key** stops both the old and the new key immediately. To stop only the old key, use **Revoke old key**.
 
-## Field reference
+## Screen reference
 
 ![Two dialogs. Rotate: choose a grace period of 1, 3, 7 or 14 days. API Key Rotated: copy the new key, which is shown once.](../assets/screen-rotate-key.svg)
 

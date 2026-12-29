@@ -26,7 +26,7 @@ Revoking a key stops it immediately and permanently. The unused budget of the ke
 > [!IMPORTANT]
 > Revoking a key is permanent. A revoked key cannot be reactivated. If the application still needs access, create a new key and update the application to use it.
 
-## Field reference
+## Screen reference
 
 ![The Revoke dialog shows the total allocated, already consumed and unused budget before you confirm.](../assets/screen-revoke-key.svg)
 

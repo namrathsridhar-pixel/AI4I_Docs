@@ -73,6 +73,8 @@ To reactivate the institution, open its **Actions** dropdown and click **Activat
 > [!IMPORTANT]
 > **Deactivating** an institution revokes its API keys. If the institution is reactivated later, its Institution Admin must create new keys before its applications can access models again.
 
+## Screen reference
+
 ![Two dialogs. Suspend institution: API keys become Inactive and return to Active on reactivation. The reason is required. Deactivate institution: API keys are Revoked and new ones must be created. The reason is required.](../assets/screen-institution-status.svg)
 
 *Illustrative screen with sample data.*

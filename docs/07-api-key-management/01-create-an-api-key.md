@@ -44,7 +44,7 @@ An API key is the credential that an application uses to authenticate its reques
 > [!NOTE]
 > Use a **Key Name** that identifies its purpose, such as Web App or Mobile App for two keys under one application. Each key belongs to the application selected when it is created and cannot be reassigned to another application.
 
-## Field reference
+## Screen reference
 
 ![The Create API Key panel with key name, application, permissions, budget allocation and expiry in days.](../assets/screen-create-api-key.svg)
 

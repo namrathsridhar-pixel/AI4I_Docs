@@ -29,7 +29,7 @@ An API key is a credential that an application uses to authenticate its requests
 | [Rotate an API key](04-rotate-an-api-key.md) | Replace a key without downtime |
 | [Revoke an API key](05-revoke-an-api-key.md) | Stop a key permanently |
 
-## API key list
+## Screen reference
 
 ![API Key Management shows how many keys there are, how much budget they hold, a search box, filters, and a list of keys with status, expiry and actions.](../assets/screen-api-keys.svg)
 

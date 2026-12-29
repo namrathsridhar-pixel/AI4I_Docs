@@ -37,7 +37,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 > [!NOTE]
 > The application and expiry of a key cannot be changed. Create a new key instead.
 
-## Field reference
+## Screen reference
 
 | To change | Open with | Save with | Requirement |
 |---|---|---|---|

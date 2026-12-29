@@ -55,7 +55,7 @@ No change is required in the application. It continues to call the primary servi
 > [!NOTE]
 > If the fallback service uses a different model from the primary service, the dialog shows “Different model. Output may differ when used.” Select a fallback whose output is acceptable for the application. With the same model, the output stays consistent.
 
-## Field reference
+## Screen reference
 
 ![The Service fallbacks dialog shows the tier and one fallback with its primary and fallback service.](../assets/screen-service-fallbacks.svg)
 

@@ -32,7 +32,7 @@ The budget allocation of an application is a percentage of the institution's bud
 
 To view the details of an application, click the application in the list. The details show its name, description, domain, status, budget allocation, number of active API keys and service fallbacks. To change the fallbacks from there, click **Edit fallbacks**. To update the name, description or domain, click the edit icon, make the change, then click **Save Changes**. The name must stay unique within the institution. To update the budgets of several applications, click **Bulk Update Budgets**, enter the new percentages, then click **Save All Changes**.
 
-## Field reference
+## Screen reference
 
 ![The Edit Budget dialog shows allocated, consumed and remaining amounts, the allowed range, and a field for the new percentage.](../assets/screen-edit-budget.svg)
 

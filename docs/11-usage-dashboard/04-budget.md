@@ -34,7 +34,7 @@ The **Budget** tab reports allocated, spent and remaining amounts at three level
 
 *Illustrative screen with sample data.*
 
-| # | Element | Definition | Date range applies |
+| # | Element | Description | Date range applies |
 |---|---|---|---|
 | 1 | **Budget Overview** | Allocated, spent and remaining amounts | No |
 | 2 | **Budget Risk** | Count of institutions, applications or API keys by budget status. **View in table** filters the table | No |

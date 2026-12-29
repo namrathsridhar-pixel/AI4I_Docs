@@ -36,7 +36,7 @@ Create an application under an institution so that it can receive API keys and a
 > [!NOTE]
 > Budget allocation is optional and is a percentage of the institution's budget. If it is blank, no separate spending ceiling applies to the application, and the institution's budget still applies. The allocation can be set or changed later.
 
-## Field reference
+## Screen reference
 
 ![The Create Application panel with application name, description, domain and budget allocation.](../assets/screen-create-application.svg)
 

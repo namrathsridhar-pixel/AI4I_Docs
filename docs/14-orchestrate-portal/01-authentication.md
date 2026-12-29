@@ -27,7 +27,7 @@ Users sign in with an email address and password, or with Google single sign-on 
 > [!NOTE]
 > The Usage Dashboard is the default home page of the Adopter Admin, Institution Admin and Usage Viewer. On a new deployment, it shows little or no data until institutions start using AI4I Orchestrate.
 
-## Field reference
+## Screen reference
 
 ![The sign-in page with email, password, Sign In, Sign in with Google and Guest options, and a link to sign up.](../assets/screen-sign-in.svg)
 

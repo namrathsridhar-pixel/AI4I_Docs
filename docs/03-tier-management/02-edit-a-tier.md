@@ -47,7 +47,7 @@ To change the **Tier Name**, **Description** or **Rate Limit (per minute)**, upd
 > [!IMPORTANT]
 > Make all other changes to the tier first, and schedule quota changes last. **Save Changes** sets the scheduled quotas back to the current values. After **Confirm Schedule**, close the form with **Cancel**, click the name of the tier and check **Upcoming changes**.
 
-## Field reference
+## Screen reference
 
 ![The Schedule quota change dialog shows the current quota and asks for the new limit.](../assets/screen-schedule-quota.svg)
 
