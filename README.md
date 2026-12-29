@@ -32,9 +32,9 @@ The six steps show how AI4I Orchestrate is set up and used, in order. Select a s
 
 [Create an application](docs/06-applications/create-an-application.md) &nbsp;·&nbsp; [Create an API key](docs/07-api-key-management/create-an-api-key.md) &nbsp;·&nbsp; [Send a test request](docs/07-api-key-management/send-a-test-request.md) &nbsp;·&nbsp; [Service fallback](docs/06-applications/service-fallback.md)
 
-[![Step 6: Monitor and track. Track usage, budgets and requests across institutions.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
+[![Step 6: Meter and monitor. Track requests, spend and service health, and receive email alerts.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
 
-[Usage Dashboard](docs/11-usage-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Logs Dashboard](docs/13-logs-dashboard/README.md)
+[Usage Dashboard](docs/11-usage-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Logs Dashboard](docs/13-logs-dashboard/README.md) &nbsp;·&nbsp; [Platform monitoring](docs/14-orchestrate-portal/platform-monitoring.md)
 
 ## Manage and maintain
 
