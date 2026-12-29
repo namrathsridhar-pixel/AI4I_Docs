@@ -17,10 +17,10 @@ A service makes a model available to institutions. It connects the model to its 
 
 | Page | Purpose |
 |---|---|
-| [Create a service](create-a-service.md) | Offer a model to institutions at a defined price |
-| [Service registry](service-registry.md) | Find a service and review its configuration |
-| [Service status](service-status.md) | Publish, unpublish or delete a service |
-| [Edit a service](edit-a-service.md) | Update the endpoint, price or tiers |
+| [Create a service](01-create-a-service.md) | Offer a model to institutions at a defined price |
+| [Service registry](02-service-registry.md) | Find a service and review its configuration |
+| [Edit a service](03-edit-a-service.md) | Update the endpoint, price or tiers |
+| [Service status](04-service-status.md) | Publish, unpublish or delete a service |
 
 ## Key points
 
@@ -29,4 +29,4 @@ A service makes a model available to institutions. It connects the model to its 
 
 ---
 
-← [Tier status](../03-tier-management/tier-status.md) &nbsp;|&nbsp; [Create a service](create-a-service.md) →
+← [Tier status](../03-tier-management/03-tier-status.md) &nbsp;|&nbsp; [Create a service](01-create-a-service.md) →

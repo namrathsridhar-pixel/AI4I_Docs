@@ -32,11 +32,11 @@ Request and spending figures show the change from the previous period of the sam
 
 | Page | Purpose |
 |---|---|
-| [Key metrics](key-metrics.md) | Assess adoption and growth across all institutions and models |
-| [Institutions](institutions.md) | Compare request volume and success rate across institutions, and review the quota usage of one institution |
-| [Model](model.md) | Compare usage and success rate across models and their services |
-| [Budget](budget.md) | Track budgets, spend and budget risk by institution, application and API key |
-| [Applications](applications.md) | Review the activity and request health of applications across institutions |
+| [Key metrics](01-key-metrics.md) | Assess adoption and growth across all institutions and models |
+| [Institutions](02-institutions.md) | Compare request volume and success rate across institutions, and review the quota usage of one institution |
+| [Model](03-model.md) | Compare usage and success rate across models and their services |
+| [Budget](04-budget.md) | Track budgets, spend and budget risk by institution, application and API key |
+| [Applications](05-applications.md) | Review the activity and request health of applications across institutions |
 
 ## Drill-down paths
 
@@ -46,10 +46,10 @@ Each tab starts with a summary. From there, open more detail in two steps.
 
 | Tab | Start | Next level | Most detailed level |
 |---|---|---|---|
-| **[Institution](institutions.md)** | Request volume, success rate and **Request Volume & Health** of all institutions | Select an institution in the **Institution** filter to see its own requests, success rate and **Request Volume & Health** | Institution Admin only: how requests were served, and the quota used this month for each task type |
-| **[Model](model.md)** | Request volume of each model | The table lists every service of a model, with its requests, success rate and units consumed | Click the arrow (›) of an LLM row to see its **input**, **cached input** and **output** tokens |
-| **[Budget](budget.md)** | Allocated, spent and remaining budget of each institution | Click an institution to see the budgets of its applications | Click an application to see the budgets of its API keys |
-| **[Applications](applications.md)** | Requests and request health of each application | Click an application to see its total, successful and fallback requests | The same page lists its API keys, with the requests and budget status of each |
+| **[Institution](02-institutions.md)** | Request volume, success rate and **Request Volume & Health** of all institutions | Select an institution in the **Institution** filter to see its own requests, success rate and **Request Volume & Health** | Institution Admin only: how requests were served, and the quota used this month for each task type |
+| **[Model](03-model.md)** | Request volume of each model | The table lists every service of a model, with its requests, success rate and units consumed | Click the arrow (›) of an LLM row to see its **input**, **cached input** and **output** tokens |
+| **[Budget](04-budget.md)** | Allocated, spent and remaining budget of each institution | Click an institution to see the budgets of its applications | Click an application to see the budgets of its API keys |
+| **[Applications](05-applications.md)** | Requests and request health of each application | Click an application to see its total, successful and fallback requests | The same page lists its API keys, with the requests and budget status of each |
 
 An Institution Admin starts with their own institution. On the **Budget** tab, the first level is the list of applications.
 
@@ -67,4 +67,4 @@ Every active Usage Viewer receives a report by email, with a PDF attached. It co
 
 ---
 
-← [Model Inferencing and Serving](../10-model-inferencing-and-serving/README.md) &nbsp;|&nbsp; [Key metrics](key-metrics.md) →
+← [Model Inferencing and Serving](../10-model-inferencing-and-serving/README.md) &nbsp;|&nbsp; [Key metrics](01-key-metrics.md) →

@@ -51,8 +51,8 @@ LLM and speech services are also available in the OpenAI API format. An existing
 
 ## Related task
 
-[Register a model](../02-model-management/register-a-model.md), or test a service in the [Playground](../14-orchestrate-portal/playground.md).
+[Register a model](../02-model-management/01-register-a-model.md), or test a service in the [Playground](../14-orchestrate-portal/05-playground.md).
 
 ---
 
-← [Resource-level access control](../08-rbac/resource-access.md) &nbsp;|&nbsp; [Model Inferencing and Serving](../10-model-inferencing-and-serving/README.md) →
+← [Resource-level access control](../08-rbac/04-resource-access.md) &nbsp;|&nbsp; [Model Inferencing and Serving](../10-model-inferencing-and-serving/README.md) →

@@ -10,4 +10,4 @@ This section is in preparation. It will cover the following topics.
 
 ---
 
-← [Documentation conventions](../00-introduction/documentation-conventions.md) &nbsp;|&nbsp; [Model Management](../02-model-management/README.md) →
+← [Documentation conventions](../00-introduction/08-documentation-conventions.md) &nbsp;|&nbsp; [Model Management](../02-model-management/README.md) →

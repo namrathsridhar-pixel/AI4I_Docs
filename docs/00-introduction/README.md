@@ -26,26 +26,26 @@ It has two levels of access. The **adopter** governs AI4I Orchestrate: it regist
 |---|---|
 | **1. Register AI models** | [Models](../02-model-management/README.md) &nbsp;·&nbsp; [Services](../04-service-management/README.md) |
 | **2. Onboard institutions** | [Multi Tenancy](../05-multi-tenancy/README.md) &nbsp;·&nbsp; [Applications](../06-applications/README.md) |
-| **3. Allocate budget** | [Tiers](../03-tier-management/README.md) &nbsp;·&nbsp; [Budget](../05-multi-tenancy/assign-tier-and-budget.md) |
-| **4. Discover models** | [Playground](../14-orchestrate-portal/playground.md) |
+| **3. Allocate budget** | [Tiers](../03-tier-management/README.md) &nbsp;·&nbsp; [Budget](../05-multi-tenancy/02-assign-tier-and-budget.md) |
+| **4. Discover models** | [Playground](../14-orchestrate-portal/05-playground.md) |
 | **5. Authenticate** | [API keys](../07-api-key-management/README.md) &nbsp;·&nbsp; [Roles](../08-rbac/README.md) |
-| **6. Route** | [How access works](how-access-works.md) &nbsp;·&nbsp; [Service fallback](../06-applications/service-fallback.md) |
+| **6. Route** | [How access works](01-how-access-works.md) &nbsp;·&nbsp; [Service fallback](../06-applications/03-service-fallback.md) |
 | **7. Meter** | [Usage Dashboard](../11-usage-dashboard/README.md) |
-| **8. Monitor** | [Logs](../13-logs-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](../12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Platform monitoring](../14-orchestrate-portal/platform-monitoring.md) |
+| **8. Monitor** | [Logs](../13-logs-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](../12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Platform monitoring](../14-orchestrate-portal/07-platform-monitoring.md) |
 
 ## In this section
 
 | Page | Purpose |
 |---|---|
-| [How access works](how-access-works.md) | Understand the access model and the limits that apply to each request |
-| [Roles and navigation](roles-and-menu.md) | Identify each role and its menu |
-| [Readiness checklist](before-you-begin.md) | Confirm the prerequisites before setup |
-| [End-to-end setup](end-to-end-setup.md) | Follow the full sequence, from model registration to the first request |
-| [Dependencies](dependencies.md) | See what each component requires, and the effect of a change |
-| [Key terms](key-terms.md) | Look up the definition of a term |
-| [Troubleshooting](troubleshooting.md) | Find an issue and its resolution |
-| [Documentation conventions](documentation-conventions.md) | Interpret the flowcharts, screens and page structure |
+| [How access works](01-how-access-works.md) | Understand the access model and the limits that apply to each request |
+| [Roles and navigation](02-roles-and-menu.md) | Identify each role and its menu |
+| [Readiness checklist](03-before-you-begin.md) | Confirm the prerequisites before setup |
+| [End-to-end setup](04-end-to-end-setup.md) | Follow the full sequence, from model registration to the first request |
+| [Dependencies](05-dependencies.md) | See what each component requires, and the effect of a change |
+| [Key terms](06-key-terms.md) | Look up the definition of a term |
+| [Troubleshooting](07-troubleshooting.md) | Find an issue and its resolution |
+| [Documentation conventions](08-documentation-conventions.md) | Interpret the flowcharts, screens and page structure |
 
 ---
 
-[How access works](how-access-works.md) →
+[How access works](01-how-access-works.md) →

@@ -17,15 +17,15 @@ The model registry contains every AI model available in AI4I Orchestrate. A mode
 
 | Page | Purpose |
 |---|---|
-| [Register a model](register-a-model.md) | Add a model to the registry |
-| [View models](view-models.md) | Find a model and review its details |
-| [Model versioning](model-versioning.md) | Release a new version without downtime |
-| [Model status](model-status.md) | Deprecate or activate a model |
+| [Register a model](01-register-a-model.md) | Add a model to the registry |
+| [View models](02-view-models.md) | Find a model and review its details |
+| [Model versioning](03-model-versioning.md) | Release a new version without downtime |
+| [Model status](04-model-status.md) | Deprecate or activate a model |
 
 ## Key points
 
-Registering a model does not make it available to institutions. A [service](../04-service-management/create-a-service.md) must be created and published for the model.
+Registering a model does not make it available to institutions. A [service](../04-service-management/01-create-a-service.md) must be created and published for the model.
 
 ---
 
-← [Model Hosting](../01-model-hosting/README.md) &nbsp;|&nbsp; [Register a model](register-a-model.md) →
+← [Model Hosting](../01-model-hosting/README.md) &nbsp;|&nbsp; [Register a model](01-register-a-model.md) →

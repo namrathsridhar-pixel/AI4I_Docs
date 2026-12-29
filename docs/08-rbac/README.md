@@ -15,10 +15,10 @@ Role-based access control (RBAC) defines what each user can see and do in the po
 
 | Page | Purpose |
 |---|---|
-| [Role management](role-management.md) | Understand each role and its responsibilities |
-| [Role and permission mapping](permission-mapping.md) | Review the permissions of each role |
-| [User and role assignment](assign-roles.md) | Assign or change the role of a user |
-| [Resource-level access control](resource-access.md) | Understand the validation of access to services, keys and data |
+| [Role management](01-role-management.md) | Understand each role and its responsibilities |
+| [Role and permission mapping](02-permission-mapping.md) | Review the permissions of each role |
+| [User and role assignment](03-assign-roles.md) | Assign or change the role of a user |
+| [Resource-level access control](04-resource-access.md) | Understand the validation of access to services, keys and data |
 
 ## Key points
 
@@ -26,4 +26,4 @@ Roles govern user access to the portal. API keys govern application access to se
 
 ---
 
-← [Revoke an API key](../07-api-key-management/revoke-an-api-key.md) &nbsp;|&nbsp; [Role management](role-management.md) →
+← [Revoke an API key](../07-api-key-management/05-revoke-an-api-key.md) &nbsp;|&nbsp; [Role management](01-role-management.md) →

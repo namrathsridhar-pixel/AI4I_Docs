@@ -23,11 +23,11 @@ An API key is a credential that an application uses to authenticate its requests
 
 | Page | Purpose |
 |---|---|
-| [Create an API key](create-an-api-key.md) | Give an application access to models |
-| [Send a test request](send-a-test-request.md) | Confirm that the key works, with sample requests and responses |
-| [Edit an API key](edit-an-api-key.md) | Update the name, permissions or budget |
-| [Rotate an API key](rotate-an-api-key.md) | Replace a key without downtime |
-| [Revoke an API key](revoke-an-api-key.md) | Stop a key permanently |
+| [Create an API key](01-create-an-api-key.md) | Give an application access to models |
+| [Send a test request](02-send-a-test-request.md) | Confirm that the key works, with sample requests and responses |
+| [Edit an API key](03-edit-an-api-key.md) | Update the name, permissions or budget |
+| [Rotate an API key](04-rotate-an-api-key.md) | Replace a key without downtime |
+| [Revoke an API key](05-revoke-an-api-key.md) | Stop a key permanently |
 
 ## API key list
 
@@ -55,4 +55,4 @@ Use a separate key for each part of an application, such as Web App and Mobile A
 
 ---
 
-← [Service fallback](../06-applications/service-fallback.md) &nbsp;|&nbsp; [Create an API key](create-an-api-key.md) →
+← [Service fallback](../06-applications/03-service-fallback.md) &nbsp;|&nbsp; [Create an API key](01-create-an-api-key.md) →

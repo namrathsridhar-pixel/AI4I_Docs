@@ -17,13 +17,13 @@ One AI4I Orchestrate instance serves multiple organisations. Each organisation i
 
 | Page | Purpose |
 |---|---|
-| [Onboard an institution](onboard-an-institution.md) | Create an institution and its first Institution Admin |
-| [View and edit institutions](view-and-edit-institutions.md) | Find an institution and update its details |
-| [Institution status](institution-status.md) | Suspend, deactivate or activate an institution |
-| [Institution users](institution-users.md) | Add users and manage their access |
-| [Isolation](isolation.md) | Understand the separation of data between institutions |
-| [Assign tier and budget](assign-tier-and-budget.md) | Define the limits and spending of an institution |
-| [Audit logs](audit-logs.md) | Review the history of institution status changes |
+| [Onboard an institution](01-onboard-an-institution.md) | Create an institution and its first Institution Admin |
+| [Assign tier and budget](02-assign-tier-and-budget.md) | Define the limits and spending of an institution |
+| [View and edit institutions](03-view-and-edit-institutions.md) | Find an institution and update its details |
+| [Institution status](04-institution-status.md) | Suspend, deactivate or activate an institution |
+| [Institution users](05-institution-users.md) | Add users and manage their access |
+| [Isolation](06-isolation.md) | Understand the separation of data between institutions |
+| [Audit logs](07-audit-logs.md) | Review the history of institution status changes |
 
 ## Key points
 
@@ -31,4 +31,4 @@ The adopter has its own organisation in AI4I Orchestrate, shown as *default orga
 
 ---
 
-← [Edit a service](../04-service-management/edit-a-service.md) &nbsp;|&nbsp; [Onboard an institution](onboard-an-institution.md) →
+← [Service status](../04-service-management/04-service-status.md) &nbsp;|&nbsp; [Onboard an institution](01-onboard-an-institution.md) →
