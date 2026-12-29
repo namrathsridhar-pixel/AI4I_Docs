@@ -47,7 +47,6 @@ LLM and speech services are also available in the OpenAI API format. An existing
 - The available task types are configured for each deployment.
 - The speech endpoints in the OpenAI format work only with services whose model server is OpenAI-compatible.
 - The list of LLM services can include services outside the tier of the institution. Requests to those services return `403`.
-- Pipelines, which combine several task types in one request, are not available in the current product.
 
 ## Related task
 

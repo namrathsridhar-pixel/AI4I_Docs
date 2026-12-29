@@ -44,7 +44,7 @@ Each requirement turns green when it is met.
 
 - The reset link can be used once and is valid for 30 minutes.
 - After a password change, the user's other sessions are signed out. An email confirms each password change. If you did not make the change, contact the Adopter Admin or Institution Admin immediately.
-- Accounts created through Google sign-in do not have a platform password.
+- Accounts created through Google sign-in do not have a password in AI4I Orchestrate.
 
 ## Troubleshooting
 

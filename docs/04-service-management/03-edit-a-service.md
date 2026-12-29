@@ -26,14 +26,14 @@ A service can be edited while it is published. Institutions keep access during t
 
 ## Procedure
 
-1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click the name of a service to see its configuration. To change its settings, click the edit icon next to it.
+1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click the name of a service to see its configuration. To change its settings, click the edit icon in its **Actions** column.
 2. In the edit form, update the **Endpoint**, **Authentication Token**, **Hardware Description**, pricing or **Tier** as needed. For LLM services, review the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for the selected **Unit Size**.
 3. Click **Save Changes**.
 
 > [!NOTE]
 > A price change applies from the moment it is saved. Earlier requests keep the old price, later requests use the new price, and past spend is never recalculated.
 
-## Screen reference
+## Editable settings
 
 | Editable | Not editable |
 |---|---|

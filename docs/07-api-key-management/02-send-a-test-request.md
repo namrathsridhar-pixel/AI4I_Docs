@@ -2,7 +2,7 @@
 
 # Send a test request
 
-A test request confirms that the API key, the tier, the budget and the service work together. Send it before the application is connected.
+A test request confirms that the API key, the tier, the budget and the service work together. Send it before users start to use the application.
 
 | | |
 |---|---|
@@ -16,7 +16,7 @@ A test request confirms that the API key, the tier, the budget and the service w
 1. Select the sample for the task type of the service. The key must have permission for that task type.
 2. Replace `https://platform.example.org` with the AI4I Orchestrate URL, `YOUR_API_KEY` with the API key and the Service ID with your own.
 3. Send the request and compare the response with the sample.
-4. Ask the Adopter Admin or Institution Admin to confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
+4. Confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
 
 > [!IMPORTANT]
 > Send the API key only over HTTPS and only from a server. Do not include it in a web page, a mobile application or a shared document.
@@ -143,7 +143,7 @@ A blocked request returns a status code and a message. For example, an invalid A
 | | |
 |---|---|
 | **Outcome** | The application receives a successful response, and the request is listed in the Logs Dashboard. |
-| **Related task** | Connect the application, then track its requests in the [Usage Dashboard](../11-usage-dashboard/README.md). |
+| **Related task** | Track the requests of the application in the [Usage Dashboard](../11-usage-dashboard/README.md). |
 
 ---
 

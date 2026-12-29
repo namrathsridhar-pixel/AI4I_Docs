@@ -14,7 +14,7 @@ Seven indicators summarise the adoption and growth of AI4I Orchestrate across al
 ## Procedure
 
 1. In the left navigation, under **Monitor**, click **Usage**.
-2. Start with **Platform Overview** to see AI4I Orchestrate-wide institution and model indicators. Each card shows its own period, such as *In the last 30 days*.
+2. Start with **Platform Overview** to see the institution and model indicators. Each card shows its own period, such as *In the last 30 days*.
 
 ## Screen reference
 
@@ -26,7 +26,7 @@ Seven indicators summarise the adoption and growth of AI4I Orchestrate across al
 
 | Metric | Definition | Period |
 |---|---|---|
-| **Total Institutions** | Institutions onboarded | Current |
+| **Total Institutions** | All onboarded institutions | Current |
 | **Active Institutions** | Institutions with at least one request | Last 30 days |
 | **New Institutions** | Institutions onboarded | Last 15 days |
 | **Budget-Exhausted Institutions** | Institutions that have spent 100% of their budget | Current |

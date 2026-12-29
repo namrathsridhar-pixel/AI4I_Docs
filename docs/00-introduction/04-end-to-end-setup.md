@@ -2,7 +2,7 @@
 
 # End-to-end setup
 
-This procedure covers the complete sequence from a new platform to the first request from an application. Complete the steps in order. Each step depends on the previous one.
+This procedure covers the complete sequence from a new deployment to the first request from an application. Complete the steps in order. Each step depends on the previous one.
 
 | | |
 |---|---|

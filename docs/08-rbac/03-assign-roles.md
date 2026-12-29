@@ -60,7 +60,7 @@ A role is assigned when a user is added by an administrator, and can be changed 
 
 | | |
 |---|---|
-| **Outcome** | The role of the user is updated and applies from the next sign-in. |
+| **Outcome** | The role of the user is updated. |
 | **Related task** | Continue to [Role and permission mapping](02-permission-mapping.md) to review the permissions of the role. |
 
 ---

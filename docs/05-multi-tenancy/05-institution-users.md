@@ -19,8 +19,8 @@ Add users to an institution and assign the role that each user requires.
 | The email address is not used by any other user in AI4I Orchestrate | An error is shown. Enter another email address |
 | To delete an Institution Admin or change their role: another Institution Admin is active | The action is not allowed. Assign the role to another user first |
 | To change the role of an Institution Admin: the user is not the primary contact of the institution | The action is not allowed. The Adopter Admin must use **Change contact** first |
-| To suspend an Institution Admin: the user is not signed in with the same account | Institution Admins cannot suspend their own account |
-| To suspend or delete an Adopter Admin of the adopter organisation: another Adopter Admin is active | The action is not allowed. Assign the Adopter Admin role to another user first |
+| To suspend an Institution Admin: the account is not your own | The action is not allowed. Another Institution Admin or the Adopter Admin must do it |
+| To suspend or delete an Adopter Admin: another Adopter Admin is active | The action is not allowed. Assign the Adopter Admin role to another user first |
 
 ## Process flow
 
@@ -60,7 +60,7 @@ The username is created from the email address and can be changed later. When th
 
 The Adopter Admin adds users of the adopter organisation in the same way: open **Manage > Institutions**, select *default organisation* and open the **Users** tab. The available roles are Adopter Admin, Moderator, Usage Viewer and User. In this organisation, the **Registration Method** column and filter show whether a user signed up (**Self-registration**) or was added by the Adopter Admin (**Admin registration**).
 
-Adopter users can also [sign up](../14-orchestrate-portal/01-authentication.md#sign-up). They always have the **User** role, and it cannot be changed. If a person needs another role, the Adopter Admin adds them with **Add User**, using an email address that is not registered yet.
+Adopter users can also [sign up](../14-orchestrate-portal/01-authentication.md#sign-up). A user who signs up always has the **User** role, and it cannot be changed. If a person needs another role, the Adopter Admin adds them with **Add User**, using an email address that is not registered yet.
 
 ## Manage users
 
@@ -76,7 +76,7 @@ Adopter users can also [sign up](../14-orchestrate-portal/01-authentication.md#s
 | Suspend a user | Click the dropdown arrow in the **Actions** column of the user, then click **Suspend**. In the **Change user status** dialog, check that the new status is **Suspended** and confirm |
 | Restore a suspended user's access | Click the dropdown arrow in the **Actions** column of the user, then click **Activate**. In the **Change user status** dialog, check that the new status is **Active** and confirm |
 | Delete a user | Click the dropdown arrow in the **Actions** column of the user, then click the delete icon. In the **Delete user** dialog, click **Delete** |
-| Send a new activation link | Click the dropdown arrow next to a user in Pending Activation, then click **Resend setup link** |
+| Send a new activation link | Click the dropdown arrow in the **Actions** column of a user in Pending Activation, then click **Resend setup link** |
 
 ## Status transitions
 

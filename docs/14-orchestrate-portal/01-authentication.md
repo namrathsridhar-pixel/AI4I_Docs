@@ -19,7 +19,7 @@ Users sign in with an email address and password, or with Google single sign-on 
 
 ## Procedure
 
-1. Open the AI4I Orchestrate link. If the home page opens, click **Sign in** in the top-right corner. The implementation team shares it with the Adopter Admin, and the Adopter Admin shares it with each Institution Admin.
+1. Open the AI4I Orchestrate link. The implementation team shares it with the Adopter Admin, and the Adopter Admin shares it with each Institution Admin. If the home page opens, click **Sign in** in the top-right corner.
 2. Sign in with one of the following methods:
    - **Email and password:** enter the **Email** and **Password**, then click **Sign In**.
    - **Google:** click **Sign in with Google** and select the Google account with the same email address. This method is available if it is enabled for the deployment.

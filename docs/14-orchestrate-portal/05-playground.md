@@ -31,13 +31,13 @@ The Playground allows users to explore and test available models in the browser.
 2. Select an available service from the **LLM Service** dropdown. The service name and description appear below it. Then choose its options, such as the **Source Language** and **Target Language**.
 3. Enter the input for the selected service and run it. LLM and NMT services are tested with translation: enter the **Source Text** and click **Translate**. For other task types, see [Actions by task type](#actions-by-task-type). Review the output, the word counts and the response time. Use the copy icon to copy the output, or click **Clear Results** to clear it.
 
-## Task type selection
+## Screen reference
+
+The Playground opens with the available task types.
 
 ![The Playground home page, titled AI Accessibility Studio, with one card for each task type and a Try it now button.](../assets/screen-playground.svg)
 
 *Illustrative screen with sample data.*
-
-## Screen reference
 
 The following example uses a large language model.
 

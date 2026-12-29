@@ -36,18 +36,17 @@ The following tables define the permissions of each role. **All** refers to ever
 | Configure alerts and notifications | Yes | - | - | - | - |
 | Subscribe to optional alerts and notifications, and add recipients | - | - | - | Own | - |
 
-## Try It Now in the portal
+## Playground access
 
 | Role | Available services |
 |---|---|
 | **Adopter Admin, Moderator, Institution Admin, User** | All services in the [Playground](../14-orchestrate-portal/05-playground.md) |
-| **Usage Viewer** | Not available |
 | **Guest** | LLM, ASR, TTS and NMT, up to 10 requests per hour for each service |
 | **Anonymous user** | One service (LLM by default), up to 5 requests per hour |
 
 ## Key points
 
-Every user with a personal account can also delete their account, except the Adopter Admin and the Moderator. Every user with a personal account can manage their own [profile](../14-orchestrate-portal/04-profile.md) and [password](../14-orchestrate-portal/03-password-management.md).
+Every user with a personal account can manage their own [profile](../14-orchestrate-portal/04-profile.md) and [password](../14-orchestrate-portal/03-password-management.md). They can also delete their account, except the Adopter Admin and the Moderator.
 
 ## Related task
 

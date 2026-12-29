@@ -56,7 +56,7 @@ The following terms are used throughout this documentation.
 
 ## Key points
 
-- Quota protects the capacity of AI4I Orchestrate. It ensures that no single institution exhausts platform capacity.
+- Quota protects the capacity of AI4I Orchestrate. It ensures that no single institution uses all of it.
 - Quota limits total monthly usage. The rate limit controls how quickly requests are sent.
 - AI4I Orchestrate calculates spend only. Invoicing and payment collection happen outside AI4I Orchestrate.
 

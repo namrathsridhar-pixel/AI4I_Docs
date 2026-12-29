@@ -2,7 +2,7 @@
 
 # Model status
 
-A model is either **Active** or **Deprecated**. A deprecated model cannot be selected for new services. The status applies to the whole platform, for all institutions.
+A model is either **Active** or **Deprecated**. A deprecated model cannot be selected for new services. The status applies to all institutions.
 
 | | |
 |---|---|
@@ -48,7 +48,7 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 2. Click the **Deprecate model** toggle in the **Actions** column of the model.
 3. In the confirmation dialog, click **Confirm**.
 
-To reactivate a deprecated model, click the **Activate model** toggle next to it, then click **Confirm** in the confirmation dialog.
+To reactivate a deprecated model, click the **Activate model** toggle in its **Actions** column, then click **Confirm** in the confirmation dialog.
 
 > [!IMPORTANT]
 > A model cannot be deprecated while any of its services is published. Unpublish every service linked to the model first. A deprecated model cannot be selected for new services.

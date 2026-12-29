@@ -35,7 +35,7 @@ A tier can be edited in any status. A change applies to every institution assign
 
 ## Procedure
 
-1. In the left navigation, under **Catalog**, click **Tiers** to open Tier Management. To view the details of a tier, click its name. To change it, click the edit icon next to it.
+1. In the left navigation, under **Catalog**, click **Tiers** to open Tier Management. To view the details of a tier, click its name. To change it, click the edit icon in its **Actions** column.
 2. Click the **Schedule a change** icon next to the quota.
 3. Enter the new limit, then click **Confirm Schedule**. A quota change is scheduled, not applied immediately.
 
