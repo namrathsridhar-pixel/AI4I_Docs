@@ -41,7 +41,7 @@ Select a key to view its details: application, permissions, budget, status, **Cr
 
 ## Key points
 
-Use a separate key for each part of an application, such as Web App and Mobile App. Usage, budget and access can then be managed separately for each one.
+Use a separate key for each part of an application, such as Web App and Mobile App. Usage, budget and access can then be managed separately for each one. Additional keys do not increase the rate limit, which covers all keys of the institution.
 
 ---
 

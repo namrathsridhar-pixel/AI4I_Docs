@@ -24,7 +24,7 @@ AI4I Orchestrate has two levels of access. The **adopter** governs the platform,
 
 | Capability | What the platform provides |
 |---|---|
-| **[Tiers](../03-tier-management/README.md)** | A monthly quota for each task type, and a limit on requests per minute for each API key. Requests above a limit are blocked |
+| **[Tiers](../03-tier-management/README.md)** | A monthly quota for each task type, and a limit on requests per minute for each institution. Requests above a limit are blocked |
 | **[Service fallback](../06-applications/service-fallback.md)** | If a service is unavailable, requests are sent to a second service of the same task type. No change is required in the application |
 
 ### Consumption oversight

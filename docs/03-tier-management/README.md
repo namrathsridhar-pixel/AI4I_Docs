@@ -14,7 +14,7 @@ A tier is a named set of usage limits. Each institution is assigned one tier, wh
 | Limit | Definition | Reset |
 |---|---|---|
 | **Quota** | Maximum monthly usage for each task type | First day of each month |
-| **Rate limit** | Maximum number of requests per minute (RPM) | Every minute |
+| **Rate limit** | Maximum number of requests per minute (RPM), across all API keys of the institution | Every minute |
 
 ## Tier lifecycle
 

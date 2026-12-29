@@ -19,7 +19,7 @@ Six components define which models an institution can use, how much it can use a
 
 ## Usage limits
 
-![Three separate limits. Rate limit: requests per minute, set on the tier. Quota: units per month for each task type, set on the tier. Budget: amount in rupees, set on the institution.](../assets/pic-limits.svg)
+![Three separate limits. Rate limit: requests per minute across all API keys of the institution, set on the tier. Quota: units per month for each task type, set on the tier. Budget: amount in rupees, set on the institution.](../assets/pic-limits.svg)
 
 The three limits are independent. A request is blocked when any one of them is reached.
 
@@ -36,7 +36,7 @@ AI4I Orchestrate validates each API request in the following order.
 - A model can have multiple services, for example one for each machine on which it is hosted.
 - When the quota for a task type is exhausted, only requests for that task type are blocked. Other task types remain available.
 - When the institution's budget is exhausted, all requests are blocked until the budget is increased.
-- The rate limit is defined on the tier. It is counted separately for each API key and resets every minute.
+- The rate limit is defined on the tier. It applies to each institution as a whole: requests from all its API keys are counted together. The count resets every minute.
 
 ## Next step
 

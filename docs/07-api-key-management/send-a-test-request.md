@@ -129,7 +129,7 @@ A blocked request returns a status code and a message. For example, an invalid A
 | `404` | The service is not found | Check the Service ID, and that the service is published |
 | `429` | `BUDGET_EXHAUSTED` | Increase the budget of the key, the application or the institution |
 | `429` | `QUOTA_EXCEEDED` | Wait until the quota resets on the first day of the next month, or ask the Admin for a different tier |
-| `429` | The rate limit is reached | Wait one minute, then send fewer requests per minute |
+| `429` | The rate limit is reached | Wait one minute, then send fewer requests per minute. The limit covers all API keys of the institution, so requests from its other applications also count |
 | `502`, `503` | The service is unavailable | Send the request again later. Set a [service fallback](../06-applications/service-fallback.md) to reduce the effect |
 
 ## Key points

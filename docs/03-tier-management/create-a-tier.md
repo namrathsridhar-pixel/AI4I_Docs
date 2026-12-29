@@ -34,7 +34,7 @@ Tiers allow the adopter to share its model capacity fairly. Each tier gives an i
 |---|---|---|---|
 | 1 | **Tier Name** | Yes | 2-100 characters. Must be unique |
 | 2 | **Description** | No | Intended audience of the tier |
-| 3 | **Rate Limit (per minute)** | No | Maximum number of requests per minute (RPM). Whole number from 1 to 2,147,483,647 (about 2.1B). If empty, the platform default applies |
+| 3 | **Rate Limit (per minute)** | No | Maximum number of requests per minute (RPM) for each institution, across all its API keys. Whole number from 1 to 2,147,483,647 (about 2.1B). If empty, the platform default applies |
 | 4 | **Model Task Type** | Yes, at least one | Each task type can be added once |
 | 5 | **Unit** | Automatic | Determined by the task type, for example tokens for LLM |
 | 6 | **Limit** | Yes | Monthly quota. Whole number from 1 to 100,000,000,000 (100B) |
@@ -43,7 +43,7 @@ Tiers allow the adopter to share its model capacity fairly. Each tier gives an i
 ## Key points
 
 - Include a quota for every model task type that institutions on the tier will use. Task types cannot be added after the tier is created, and requests for a task type without a quota are blocked.
-- The rate limit is defined on the tier and covers all its task types. It is counted separately for each API key.
+- The rate limit is defined on the tier and covers all its task types. It applies to each institution, and requests from all its API keys are counted together. For example, with a limit of 100 and five API keys, the five keys can send 100 requests per minute in total.
 
 ## Troubleshooting
 

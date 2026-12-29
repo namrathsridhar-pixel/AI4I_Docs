@@ -26,7 +26,7 @@ Institutions share the platform, but not their data. No institution can see the 
 
 ## Key points
 
-Institutions on the same tier have the same quota and rate limit. Each institution has its own budget, and its usage is counted separately.
+Institutions on the same tier have the same quota and rate limit, but these are counted separately for each institution. The requests of one institution do not reduce the limits of another. Each institution also has its own budget.
 
 ## Next step
 
