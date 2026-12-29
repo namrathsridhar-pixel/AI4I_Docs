@@ -2,52 +2,73 @@
 
 # Playground
 
-The Playground lets you try any service in the browser, without writing code. Users without an admin role see it as **Explore**.
+Try a service in the browser without writing any code. In some menus the Playground is called **Explore**.
 
 | | |
 |---|---|
-| **Who** | Everyone except Usage Viewers |
+| **Who** | Adopter Admin, Moderator, Institution Admin, User, guest |
 | **Where** | **Playground**, or **Try > Explore** |
-| **Cost** | Free. It is not billed and does not appear in the Usage Dashboard |
+| **Before you start** | At least one service is published |
+| **Result** | You have seen how the service responds to your own input |
 
 ## Flow
 
-```mermaid
-flowchart TB
-  S([Open the Playground]) --> A[Choose a task type]
-  A --> B[Click Try it now]
-  B --> C[Select a service<br/>and its options]
-  C --> D[Enter text, audio<br/>or an image]
-  D --> E{Within the limits?}
-  E -->|No| F[Error shown]:::bad
-  F --> D
-  E -->|Yes| G[See the result and<br/>response time]:::ok
-  class S start
-  class A,B,C,D step
-  class E ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Try a service in the Playground: choose a task type, select a service, enter your input and run it.](../assets/flow-try-a-service.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Open the **Playground** and click **Try it now** on a task type.
+2. Select a service and its options, such as the source and target language.
+3. Enter your text, or add audio or an image, and run it.
+
+## The home page
+
+![The Playground home page, titled AI Accessibility Studio, with one card for each task type and a Try it now button.](../assets/screen-playground.svg)
+
+*Illustration with sample data.*
+
+## Fields
+
+An example with a large language model:
+
+![Trying an LLM service: select the service and languages, enter the source text, click Translate and see the result and response time.](../assets/screen-playground-llm.svg)
+
+*Illustration with sample data.*
+
+| # | On screen | What it does |
+|---|---|---|
+| 1 | **LLM Service** | Selects the service to try |
+| 2 | **Source Language** and **Target Language** | Set the languages |
+| 3 | **Source Text** | Takes your input. Then click **Translate** |
+| 4 | Result | Shows the output, the word count and the response time. You can copy it |
 
 ## Input limits
 
 | Input | Limit |
 |---|---|
 | **Text** | 512 characters |
-| **Audio** | MP3 or WAV, 1-60 seconds, up to 10 MB. Record in the browser or upload a file |
+| **Audio** | MP3 or WAV, 1-60 seconds, up to 10 MB. Record it or upload a file |
 | **Image** | JPEG or PNG, up to 10 MB. Upload a file or give a link |
 
-These limits apply to the Playground only.
+## Good to know
 
-## Saving results
+- The Playground is free. It does not use any budget and is not counted in the Usage Dashboard.
+- You can copy text results, and download speech results and transcripts.
+- These limits are for the Playground only. They do not apply to requests with an API key.
 
-- Copy the text from LLM, translation, ASR and OCR results.
-- Download the ASR transcript as a text file, or the TTS audio.
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| **Sign in required** | This service is for signed-in users. [Sign in](authentication.md) first |
+| No service is listed | No service of this type is published yet |
+| The input is refused | It is over a limit. Shorten the text, or use a smaller file |
+
+## Next
+
+To use the service in an application, [create an API key](../07-api-key-management/create-an-api-key.md).
 
 ---
 

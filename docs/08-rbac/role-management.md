@@ -2,55 +2,57 @@
 
 # Role management
 
-Orchestrate comes with six roles. They are built in: you assign them, but you do not create or change them.
+AI4I Orchestrate comes with ready-made roles. You assign them to people. You do not need to create or change them.
 
-| Role | Belongs to | In short |
-|---|---|---|
-| **Adopter Admin** | Adopter | Operates and governs the whole platform. Shown as **Admin** in the portal |
-| **Moderator** | Adopter | Looks after models and services |
-| **Usage Viewer** | Adopter | Follows usage and spending across all institutions |
-| **Institution Admin** | Institution | Runs one institution. Also called Tenant Admin |
-| **User** | Adopter or institution | Uses AI services in the portal |
-| **Guest** | - | Tries a limited set of services through a shared account |
-
-A visitor who has not signed in has no role. They can [try LLM](../14-orchestrate-portal/anonymous-access.md) for a quick first look.
-
-## Main responsibilities
+## Adopter roles
 
 **Adopter Admin**
-- Create institutions, and set their tier, budget and status.
-- Create tiers with quotas and rate limits.
-- Register models, and create and price services.
-- Manage users, roles, applications and API keys across all institutions.
-- Configure alerts and notifications.
-- Follow usage and logs for the whole platform.
+
+- Onboards institutions, and sets their tier, budget and status
+- Creates tiers, registers models, and creates and prices services
+- Manages users, applications and API keys for any institution
+- Configures alerts, and follows usage and logs for the whole platform
 
 **Moderator**
-- Register models and their versions, and deprecate old ones.
-- Edit, publish, unpublish and delete services, including their endpoints.
-- View logs for all institutions.
+
+- Registers models and their versions, and deprecates old ones
+- Edits, publishes, unpublishes and deletes services
+- Follows request logs for all institutions
 
 **Usage Viewer**
-- View the usage dashboard for all institutions.
+
+- Follows usage and spending for all institutions
+
+**User** (also called Adopter User)
+
+- Explores and tries the available services
+
+## Institution roles
 
 **Institution Admin**
-- Add and manage the institution's users and their roles.
-- Create applications and share the budget between them.
-- Create, rotate and revoke API keys.
-- Follow the institution's usage, quota, budget and logs.
-- Choose which optional notifications the institution receives.
 
-**User**
-- Sign in, manage their own profile and try AI services.
+- Manages the institution's users, applications and API keys
+- Shares the institution's budget between applications and keys
+- Follows the institution's usage, budget, quota and logs
+- Chooses which optional notifications the institution receives
 
-## Who belongs to the Default Institution?
+**User** (also called Institution User)
 
-The Default Institution is the adopter's own space on the platform. It holds:
+- Explores and tries the available services
 
-- Adopter Admins, Moderators and Usage Viewers
-- people who sign up by themselves
-- the guest account
-- any other user the Adopter Admin adds there.
+## Without a personal account
+
+- **Guest:** a shared account for trying some services.
+- **Visitor:** someone who has not signed in. A visitor can take a quick first look.
+
+## Good to know
+
+- Each user has one role at a time.
+- The first Adopter Admin account comes from your implementation team. The first Institution Admin is the contact named when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
+
+## Next
+
+See the [Role and permission mapping](permission-mapping.md).
 
 ---
 

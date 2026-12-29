@@ -2,84 +2,82 @@
 
 # Institution users
 
+Add the people who need the portal, and choose what each one can do.
+
 | | |
 |---|---|
 | **Who** | Institution Admin for their own institution. Adopter Admin for any |
-| **Where** | Open the institution, then the **Users** tab |
-| **Before you start** | The institution is Active |
+| **Where** | Institution Admin: **Manage > Institution > Users** tab<br/>Adopter Admin: **Manage > Institutions**, open the institution, **Users** tab |
+| **Before you start** | The institution is Active, and you have each person's name and email address |
+| **Result** | The person can sign in with the role you gave them |
 
-## Add a user
+## Flow
 
-```mermaid
-flowchart TB
-  S([Start]) --> A[Click Add User]
-  A --> B[Enter email, name<br/>and role]
-  B --> C{Valid and<br/>new email?}
-  C -->|No| D[Errors shown]:::bad
-  D --> B
-  C -->|Yes| E[User is<br/>Pending Activation]:::mute
-  E --> F[User sets a password<br/>from the email]
-  F --> G[User is Active]:::ok
-  class S start
-  class A,B,F step
-  class C ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Add a user: the Adopter Admin or Institution Admin enters the details, the new user receives an email, sets a password and becomes Active.](../assets/flow-add-a-user.svg)
 
-| Field | Required | Rule |
-|---|---|---|
-| **Email** | Yes | Must not belong to any existing user on the platform. Cannot be changed later |
-| **Full Name** | Yes | 2-80 characters |
-| **Role** | Yes | User or Institution Admin |
-| **Phone Number** | No | - |
-| **Terms and Privacy Policy** | Yes | Must be accepted |
+*Each column shows who acts. The blue numbers match the steps below.*
 
-The password link lasts 48 hours by default. Use **Resend setup link** if it expires.
+## Steps
 
-## Find and manage users
+1. Open the **Users** tab and click **Add User**.
+2. Enter the details, select the role and click **Add User**.
+3. The new user opens the email and sets a password.
 
-Search the list, or filter by status or role.
+## Fields
 
-| Action | Effect |
+![The Add User panel with email, full name, role, phone number and the agreement checkbox.](../assets/screen-add-user.svg)
+
+*Illustration with sample data.*
+
+| # | Field | Required | Rule |
+|---|---|---|---|
+| 1 | **Email** | Yes | Must not belong to any other user on the platform. Cannot be changed later |
+| 2 | **Full Name** | Yes | 2-80 characters |
+| 3 | **Role** | Yes | **User** to explore and try services, or **Institution Admin** to manage the institution |
+| 4 | **Phone Number** | No | With country code |
+| 5 | **Terms of Service and Privacy Policy** | Yes | Tick the box after the person has accepted them |
+
+## Add the adopter's own staff
+
+The Adopter Admin adds staff in the same way: open **Manage > Institutions**, then *default organisation*, then the **Users** tab. The roles there are Adopter Admin, Moderator, Usage Viewer and User. Staff who only need the User role can also [sign up](../14-orchestrate-portal/authentication.md#sign-up) by themselves.
+
+## Manage users
+
+![The Users tab. A list of users with email, name, role, status and actions.](../assets/screen-user-list.svg)
+
+*Illustration with sample data.*
+
+| Action | What it does |
 |---|---|
-| **Edit** | Change username, name, phone number or role |
-| **Suspend** | The user cannot sign in |
-| **Activate** | The user can sign in again |
-| **Delete** | Permanent. The email address can be used again for a new user |
+| Edit | Changes the username, full name, role or phone number |
+| **Suspend** | Stops the user from signing in |
+| **Activate** | Lets a suspended user sign in again |
+| **Delete** | Removes the user for good. The email address can be used again for a new user |
+| **Resend setup link** | Sends a new password link to a user who is Pending Activation |
 
-## User status transitions
+For **Suspend** and **Activate**, check the new status and click **Update**.
 
-```mermaid
-flowchart LR
-  N([Added]) --> P([Pending Activation]):::mute
-  P -->|Sets a password| A([Active]):::ok
-  A -->|Suspend| S([Suspended]):::warn
-  S -->|Activate| A
-  P -->|Delete| D([Deleted]):::bad
-  A -->|Delete| D
-  S -->|Delete| D
-  class N start
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+## Status changes
 
-## Safeguards
+![User status: an added user is Pending Activation, becomes Active after setting a password, can be suspended and activated again, and can be deleted at any time.](../assets/state-user.svg)
 
-- The last active Institution Admin cannot be deleted or given a lower role.
-- Institution Admins cannot suspend themselves.
-- The institution's main contact keeps the Institution Admin role until the contact is changed.
-- Suspending a user does not stop any API key. Keys belong to applications, not to people.
+## Good to know
+
+- The password link is valid for 48 hours, unless your deployment sets another time.
+- Suspending or deleting a user does not stop any API key. Keys belong to applications, not to people.
+- An institution always needs one active Institution Admin.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| The email is refused | It already belongs to another user. Use a different address |
+| You cannot suspend, delete or change the role of an Institution Admin | This person may be the last active Institution Admin. Give the role to someone else first. If this person is the institution's contact, ask the Adopter Admin to use **Change contact** first |
+| The user did not get an email | Use **Resend setup link**. If your deployment does not send emails, contact your Adopter Admin |
+
+## Next
+
+See [User and role assignment](../08-rbac/assign-roles.md) to change a role later.
 
 ---
 

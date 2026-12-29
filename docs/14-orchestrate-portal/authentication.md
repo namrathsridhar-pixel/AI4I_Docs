@@ -2,59 +2,74 @@
 
 # Authentication
 
+Sign in with your email and password, or with Google. If you do not have an account yet, you can sign up.
+
+| | |
+|---|---|
+| **Who** | Everyone |
+| **Where** | The portal link, shared by your Adopter Admin or implementation team |
+| **Before you start** | You have an account. If not, see [Sign up](#sign-up) |
+| **Result** | The page for your role opens |
+
 ## Flow
 
-```mermaid
-flowchart TB
-  S([Open the portal]) --> A{Do you have<br/>an account?}
-  A -->|No| B[Sign up]
-  B --> C[Open the link in the<br/>verification email]
-  C --> D{How do you<br/>sign in?}
-  A -->|Yes| D
-  A -->|Just looking| G[Sign in as Guest]
-  D -->|Email and password| E{Correct, and account<br/>and institution active?}
-  D -->|Google| E
-  E -->|No| F[Sign-in refused]:::bad
-  F --> D
-  E -->|Yes| H{Your role?}
-  G --> J
-  H -->|Adopter Admin, Institution Admin,<br/>Usage Viewer| I([Usage Dashboard]):::ok
-  H -->|Moderator, User| J([Home page with<br/>the available services]):::ok
-  class S start
-  class B,C,G step
-  class A,D,E,H ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Sign in with email and password or Google. If the details are correct and the account and institution are active, the page for your role opens.](../assets/flow-sign-in.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Open the portal link.
+2. Enter your email address and password.
+3. Click **Sign In**.
+
+## Fields
+
+![The sign-in page with email, password, Sign In, Sign in with Google and Guest options, and a link to sign up.](../assets/screen-sign-in.svg)
+
+*Illustration with sample data.*
+
+| # | On screen | What it does |
+|---|---|---|
+| 1 | **Email** and **Password** | Your sign-in details |
+| 2 | **Forgot Password?** | Sends you a link to [set a new password](password-management.md) |
+| 3 | **Sign in with Google** | Single sign-on (SSO) with your Google account, if your deployment has it turned on |
+| 4 | **Sign in as Guest** | Opens a [shared account](anonymous-access.md) with some services |
+| 5 | **Sign Up** | Creates a new account |
 
 ## Sign up
 
-Enter your full name, email and password, and accept the Terms of Service and Privacy Policy. Then open the link in the verification email. It is valid for 48 hours by default.
+![Sign up: enter your details, open the link in the verification email, and sign in. New accounts have the User role.](../assets/flow-sign-up.svg)
 
-New accounts have the **User** role. An Institution Admin does not sign up: their account comes from [institution onboarding](../05-multi-tenancy/onboard-an-institution.md).
+*Each column shows who acts. The blue numbers match the steps below.*
 
-## Sign in
+1. Open **Sign Up** and enter your full name, email address and password.
+2. Accept the Terms of Service and Privacy Policy and click **Sign Up**.
+3. Open the link in the verification email. It is valid for 48 hours, unless your deployment sets another time.
 
-| Method | Notes |
-|---|---|
-| **Email and password** | For every account with a password |
-| **Google** | If your deployment has it turned on. Uses your existing account when the email matches |
-| **Guest** | One shared account with limited access: LLM, ASR, TTS and NMT by default, up to 10 requests for each service per hour |
-
-## Sessions
-
-- A session ends after a set time, not because of inactivity.
-- Closing the browser ends the session.
-- You can be signed in on more than one device.
+A new account has the **User** role. People who belong to an institution do not sign up here. The Institution Admin's account is created when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md), and the Institution Admin [adds everyone else](../05-multi-tenancy/institution-users.md).
 
 ## Sign out
 
 Open the menu at the top right and click **Sign out**. This signs you out on all your devices.
+
+## Good to know
+
+- You can sign in on more than one device.
+- A session ends after a set time, or when you close the browser.
+- If your account uses the same email address as your Google account, both ways open the same account.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| Sign-in is refused | Check your details. If they are correct, your account or institution may be suspended. Contact your Adopter Admin or Institution Admin |
+| The email is already in use when you sign up | You already have an account. Sign in, or reset your password |
+| The verification link has expired | On the page that opens, click **Resend verification email** |
+
+## Next
+
+Take a first look in the [Playground](playground.md).
 
 ---
 

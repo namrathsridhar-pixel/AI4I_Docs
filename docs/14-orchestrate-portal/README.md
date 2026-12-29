@@ -2,45 +2,46 @@
 
 # Orchestrate Portal
 
-The portal is the single place where adopters, institutions and users set up, control, try and follow AI services.
+The portal is the one place to set up, control, try and follow AI services.
 
-![Four stages: onboard, control, explore, operate](../assets/portal-journey.svg)
+![Four stages in the portal: onboard and configure, access and control, explore and evaluate, integrate and operate.](../assets/pic-portal-journey.svg)
 
-## Onboard and configure
+## 1. Onboard and configure
 
-| Task | Section |
+| Task | Go to |
 |---|---|
 | Register models | [Model Management](../02-model-management/README.md) |
 | Set usage limits | [Tier Management](../03-tier-management/README.md) |
 | Publish priced services | [Service Management](../04-service-management/README.md) |
-| Onboard institutions, and assign tiers and budgets | [Multi Tenancy](../05-multi-tenancy/README.md) |
+| Onboard institutions, and assign their tier and budget | [Multi Tenancy](../05-multi-tenancy/README.md) |
 
-## Access and control
+## 2. Access and control
 
-| Task | Page |
+| Task | Go to |
 |---|---|
 | Sign up, sign in and sign out | [Authentication](authentication.md) |
-| Try LLM without an account | [Anonymous access](anonymous-access.md) |
+| Take a first look without an account | [Anonymous access](anonymous-access.md) |
 | Reset or change a password | [Password management](password-management.md) |
-| Update your details or delete your account | [Profile](profile.md) |
-| Manage users and roles | [RBAC](../08-rbac/README.md) |
-| Create applications and API keys | [Applications](../06-applications/README.md), [API Key Management](../07-api-key-management/README.md) |
+| Update your details, or delete your account | [Profile](profile.md) |
+| Manage people and their roles | [RBAC](../08-rbac/README.md) |
+| Give applications access | [Applications](../06-applications/README.md) and [API Key Management](../07-api-key-management/README.md) |
 
-## Explore and evaluate
+## 3. Explore and evaluate
 
-| Task | Page |
+| Task | Go to |
 |---|---|
-| Try a service before using it | [Playground](playground.md) |
+| Try a service in the browser | [Playground](playground.md) |
 
-## Integrate and operate
+## 4. Integrate and operate
 
-| Task | Section |
+| Task | Go to |
 |---|---|
 | Follow the built-in guides | [User guides](user-guides.md) |
 | Follow usage and spending | [Usage Dashboard](../11-usage-dashboard/README.md) |
 | Get told about limits and problems | [Alerts & Notifications](../12-alerts-and-notifications/README.md) |
-| Trace a request from start to finish | [Logs Dashboard](../13-logs-dashboard/README.md) |
+| Find out what happened to a request | [Logs Dashboard](../13-logs-dashboard/README.md) |
+| Check the platform's health | [Platform monitoring](platform-monitoring.md) |
 
 ---
 
-← [Logs Dashboard](../13-logs-dashboard/README.md) &nbsp;|&nbsp; [Authentication](authentication.md) →
+← [View traces](../13-logs-dashboard/view-traces.md) &nbsp;|&nbsp; [Authentication](authentication.md) →

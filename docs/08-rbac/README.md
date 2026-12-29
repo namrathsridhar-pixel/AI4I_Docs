@@ -2,20 +2,27 @@
 
 # RBAC
 
-Role-based access control decides who can see and do what. Every user has one role, and each role comes with a fixed set of permissions.
+Role-based access control (RBAC) decides who can see and do what. Every user has one role, and each role comes with a fixed set of permissions.
 
-## What do you want to know?
-
-| Question | Page |
+| | |
 |---|---|
-| What roles are there? | [Role management](role-management.md) |
-| What can each role do? | [Role and permission mapping](permission-mapping.md) |
-| How do I give someone a role? | [User and role assignment](assign-roles.md) |
-| How is access to models, services and keys limited? | [Resource-level access control](resource-access.md) |
+| **Who** | Adopter Admin for everyone. Institution Admin for their own institution |
+| **Where** | The institution's **Users** tab, or **Profile > Roles** for the Adopter Admin |
 
-## Roles by level
+![Roles by level. Adopter: Adopter Admin, Moderator, Usage Viewer and User. Institution: Institution Admin and User. Without a personal account: guest and visitor.](../assets/pic-role-levels.svg)
 
-![Adopter roles, institution roles, and people without a personal account](../assets/role-levels.svg)
+## In this section
+
+| Page | What it helps you do |
+|---|---|
+| [Role management](role-management.md) | Understand each role and its responsibilities |
+| [Role and permission mapping](permission-mapping.md) | See exactly what each role can do |
+| [User and role assignment](assign-roles.md) | Give someone a role, or change it |
+| [Resource-level access control](resource-access.md) | Understand how access to services, keys and data is checked |
+
+## Good to know
+
+Roles control what people do in the portal. API keys control what applications can call. The two are separate.
 
 ---
 

@@ -2,37 +2,51 @@
 
 # Profile
 
-Open the menu at the top right and click **Profile**.
+View and update your own details, or delete your account.
 
-| Action | Notes |
+| | |
 |---|---|
-| **View** | Your username, name, email, phone number and timezone |
-| **Edit** | Full name, phone number and timezone. Username and email cannot be changed |
-| **Change password** | See [Password management](password-management.md) |
-| **Delete account** | Removes your own account permanently |
+| **Who** | Everyone with a personal account |
+| **Where** | The menu at the top right, then **Profile** |
+| **Before you start** | You are signed in |
+| **Result** | Your details are up to date |
 
-## Delete your account
+## Your details
 
-```mermaid
-flowchart LR
-  S([Delete Account]) --> A{Are you the only<br/>Institution Admin?}
-  A -->|Yes| B[Make someone else<br/>an admin first]:::warn
-  A -->|No| C[Read and tick each<br/>confirmation]
-  C --> D[Account deleted]:::bad
-  class S start
-  class C step
-  class A ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![The Profile page, User Details tab, with name, username, email, phone number and timezone.](../assets/screen-profile.svg)
 
-- Adopter Admins and guests cannot delete their account here.
-- The email address can be used again for a new account.
+*Illustration with sample data.*
+
+Click **Edit** to change your full name, phone number or timezone. The timezone sets how dates and times are shown to you. Your username and email address cannot be changed.
+
+## Flow
+
+This is the flow to delete your own account.
+
+![Delete your account: open Profile, click Delete Account, tick each confirmation and confirm. The only Institution Admin must give the role to someone else first.](../assets/flow-delete-your-account.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Open **Profile > User Details** and click **Delete Account**.
+2. Read each confirmation and tick it.
+3. Click **Delete Account**.
+
+## Good to know
+
+- A deleted account cannot be restored. The email address can be used again for a new account.
+- An Adopter Admin account cannot be deleted from this page.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| You cannot delete your account | You are the only active Institution Admin. [Give someone else the role](../08-rbac/assign-roles.md) first |
+
+## Next
+
+To change your password, see [Password management](password-management.md).
 
 ---
 

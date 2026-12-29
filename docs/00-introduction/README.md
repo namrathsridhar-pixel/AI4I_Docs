@@ -2,31 +2,32 @@
 
 # Introduction
 
-AI4I Orchestrate is the control layer that lets a nation, state or organisation run AI as reliable, governed infrastructure. It sits between AI models and the applications that use them.
+AI4I Orchestrate is the control layer that lets a nation, state or organisation run AI as reliable and governed infrastructure. It sits between AI models and the applications that use them.
 
-An **adopter** hosts models and decides who can use them, how much, and at what price. **Institutions** use those models in their own applications, within the limits they are given. Usage, spending and every request can be tracked in one place.
+An **adopter** hosts AI models and sets the rules for using them. **Institutions** use those models in their own applications, within the limits they are given.
 
-![Orchestrate sits between applications and models](../assets/platform-overview.svg)
+![AI4I Orchestrate sits between applications and AI models. Applications send requests with an API key. AI4I Orchestrate checks access and limits, sends the request to the right model service, and records usage and spending.](../assets/pic-platform.svg)
 
 ## What it gives you
 
-| Need | How Orchestrate meets it |
+| You want to | AI4I Orchestrate gives you |
 |---|---|
-| Offer many models through one platform | Register models from different providers and publish them as priced services |
-| Share limited capacity fairly | Tiers set a monthly quota for each task type and a rate limit in requests per minute (RPM) |
-| Keep spending under control | Every institution, application and API key has a budget |
-| Keep institutions separate | Each institution sees only its own users, applications, keys, usage and logs |
-| Keep applications running | An application can switch to a fallback service when its main one is unavailable |
-| Know what happened | Usage dashboard, alerts, request logs and step-by-step traces |
+| Offer many models through one platform | A model registry and priced services |
+| Share limited capacity fairly | Tiers with a monthly quota and a rate limit |
+| Keep spending under control | A budget for every institution, with a share for each application and API key |
+| Keep institutions separate | Separate users, applications, keys, usage and logs for each institution |
+| Keep applications running | A fallback service when the main one is unavailable |
+| Know what is happening | Usage dashboard, alerts, request logs and traces |
 
-## Read next
+## In this section
 
-| Page | What it covers |
+| Page | What it helps you do |
 |---|---|
-| [How access works](how-access-works.md) | The six building blocks and how they connect |
-| [End-to-end setup](end-to-end-setup.md) | The full path, from first model to first request |
-| [Roles and menu](roles-and-menu.md) | Who does what, and where to find it in the portal |
-| [Key terms](key-terms.md) | Short definitions used across this documentation |
+| [How access works](how-access-works.md) | Understand the six building blocks and how they connect |
+| [Roles and menu](roles-and-menu.md) | See who does what, and where to find it |
+| [Before you begin](before-you-begin.md) | Collect everything you need before setup |
+| [End-to-end setup](end-to-end-setup.md) | Follow the full path from first model to first request |
+| [Key terms](key-terms.md) | Look up a word |
 
 ---
 

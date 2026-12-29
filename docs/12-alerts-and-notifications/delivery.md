@@ -2,48 +2,38 @@
 
 # How emails are sent
 
-## Flow
+Before it sends an email, AI4I Orchestrate checks three things: whether something happened, whether you were already told, and who should know.
 
-```mermaid
-flowchart TB
-  S([Something changes,<br/>or usage is checked]) --> A{Event happened or<br/>threshold reached?}
-  A -->|No| B([No email]):::mute
-  A -->|Yes| C{Already sent for<br/>this threshold?}
-  C -->|Yes| B2([No repeat email]):::mute
-  C -->|No| D[Find the recipients from<br/>scope and subscriptions]
-  D --> E{Anyone to send to?}
-  E -->|No| B3([No email]):::mute
-  E -->|Yes| F[Email sent using the<br/>standard template]:::ok
-  class S start
-  class D step
-  class A,C,E ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![How emails are sent: when an event happens or a threshold is reached, AI4I Orchestrate checks that it has not been sent already, finds the recipients and sends the email.](../assets/flow-how-emails-are-sent.svg)
 
-## When an alert can be sent again
+*Each column shows who acts.*
 
-| Alert | Sent once per threshold, until |
+## When an alert is sent again
+
+| Alert | Sent once for each threshold, until |
 |---|---|
-| **Quota** | The quota resets on the 1st of the month |
+| **Quota** | The quota starts again on the 1st of the month |
 | **Budget** | The budget or its dates change |
-| **Monitoring** | A higher threshold is crossed, or the value recovers and then crosses again at least 30 minutes later |
+| **Monitoring** | A higher threshold is reached, or the value recovers and goes over the level again at least 30 minutes later |
 
 ## How monitoring alerts are checked
 
-- Every minute, for each service separately.
-- Over the last 5 minutes of requests.
-- Only when the service had at least 20 requests in that time.
+| Setting | Value |
+|---|---|
+| How often | Every minute, for each service |
+| Period | The last 5 minutes of requests |
+| Smallest number of requests | 20 in that period |
 
-These are default settings and can be changed for your deployment.
+These values can be different in your deployment.
 
-> [!NOTE]
-> People whose account or institution is suspended or deactivated do not receive emails.
+## Good to know
+
+- Email is the only way messages are sent.
+- People whose account or institution is suspended or deactivated do not receive emails.
+
+## Next
+
+Go back to [Alerts & Notifications](README.md).
 
 ---
 

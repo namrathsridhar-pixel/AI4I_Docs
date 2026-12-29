@@ -2,61 +2,58 @@
 
 # Edit an application
 
+Change an application's details, or give it a larger or smaller share of the budget.
+
 | | |
 |---|---|
 | **Who** | Institution Admin, Adopter Admin |
-| **Where** | **Applications** tab, in the **Actions** column |
+| **Where** | The institution's **Applications** tab, in the **Actions** column |
+| **Before you start** | The application exists |
+| **Result** | The change applies at once. Its API keys keep working |
 
 ## Flow
 
-```mermaid
-flowchart TB
-  S([Open the Applications tab]) --> A{What do you<br/>want to change?}
-  A -->|Details| B[Edit name, description<br/>or domain]
-  A -->|One budget| C[Edit budget:<br/>enter a new %]
-  A -->|Several budgets| D[Bulk Update Budgets:<br/>edit the rows you need]
-  A -->|Backup service| E[Service fallbacks:<br/>add, change or remove]
-  B --> V{Valid?}
-  C --> V
-  D --> V
-  E --> V
-  V -->|Yes| Z[Changes saved]:::ok
-  V -->|No| X[Error shown.<br/>Correct it and try again]:::bad
-  class S start
-  class B,C,D,E step
-  class A,V ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Edit an application budget: click Edit budget, review the current figures, enter a new percentage within the allowed range and save.](../assets/flow-edit-an-application-budget.svg)
 
-| Change | What is checked |
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Click the **Edit budget** icon next to the application.
+2. Review what is allocated, consumed and remaining.
+3. Enter the new percentage within the **Allowed range** and click **Save Changes**.
+
+To change the name, description or domain, click the edit icon. To change several budgets at once, click **Bulk Update Budgets**.
+
+## Fields
+
+![The Edit Budget dialog shows allocated, consumed and remaining amounts, the allowed range, and a field for the new percentage.](../assets/screen-edit-budget.svg)
+
+*Illustration with sample data.*
+
+| # | On screen | What it means |
+|---|---|---|
+| 1 | **Allocated** | The application's current share |
+| 2 | **Consumed** | What it has already spent |
+| 3 | **Remaining (Institution)** | What the institution has not allocated yet |
+| 4 | **Allowed range** | The lowest and highest values you can enter |
+| 5 | **New allocation** | The new percentage. The amount beside it updates as you type |
+
+## Good to know
+
+- The lowest value is what the application has already spent, or what its API keys already hold, whichever is higher.
+- In **Bulk Update Budgets**, only the rows you change are saved.
+
+## If something goes wrong
+
+| What you see | What to do |
 |---|---|
-| Details | The name is unique in the institution |
-| Budget | The value is within the allowed range |
-| Service fallbacks | Both services are selected and [allowed](service-fallback.md) |
+| The new percentage is too low | Reduce the budgets of its API keys first, or enter a higher value |
+| The new percentage is too high | The institution does not have that much left. Reduce another application first, or ask the Adopter Admin for more budget |
 
-## Edit the budget
+## Next
 
-The screen shows four figures before you change anything:
-
-| Figure | Meaning |
-|---|---|
-| **Allocated** | The application's current share |
-| **Consumed** | What it has already spent |
-| **Remaining (Institution)** | What the institution has not yet allocated |
-| **Allowed Range** | The lowest and highest values you can enter |
-
-An application's budget cannot go below:
-
-- what it has already spent, or
-- what has already been given to its API keys.
-
-To change several applications at once, use **Bulk Update Budgets**. Only the rows you change are saved.
+[Change the budget of its API keys](../07-api-key-management/edit-an-api-key.md) if needed.
 
 ---
 

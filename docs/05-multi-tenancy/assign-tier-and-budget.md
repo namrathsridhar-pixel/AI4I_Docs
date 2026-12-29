@@ -2,74 +2,66 @@
 
 # Assign tier and budget
 
-An institution needs a tier and a budget before its applications can use any service.
+An institution needs a tier and a budget before its applications can use any service. You set both in one step.
 
 | | |
 |---|---|
 | **Who** | Adopter Admin |
 | **Where** | **Manage > Institutions**, then **Assign Tier** in the **Actions** column |
-| **Before you start** | At least one active tier, with a published service mapped to it |
+| **Before you start** | At least one active tier has a published service |
+| **Result** | The institution's limits and budget apply at once |
 
 ## Flow
 
-```mermaid
-flowchart TB
-  S([Start]) --> A{Does the institution<br/>have a tier?}
-  A -->|No| B[Click Assign Tier]
-  B --> C[Select a tier, budget<br/>and dates]
-  C --> D[Click Assign]
-  D --> E[Tier and budget apply]:::ok
-  A -->|Yes| F[Click Manage Tier]
-  F --> G{What do you<br/>want to change?}
-  G -->|Tier| H[Select another<br/>active tier]
-  G -->|Budget| I[Top up the budget]
-  G -->|Dates| J[Extend the end date]
-  H --> K[New limits apply now]:::ok
-  I --> K2[New budget applies now]:::ok
-  J --> K3[Budget period extended]:::ok
-  class S start
-  class B,C,D,F,H,I,J step
-  class A,G ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Assign a tier and budget: click Assign Tier, select the tier, enter the budget and dates, and click Assign.](../assets/flow-assign-a-tier-and-budget.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Find the institution and click the **Assign Tier** icon.
+2. Select the tier, enter the budget and set its dates.
+3. Click **Assign**.
 
 ## Fields
 
-| Field | Rule |
-|---|---|
-| **Tier** | One active tier |
-| **Budget** | An amount in rupees |
-| **Budget Effective From** | First day the budget can be used. Cannot be changed later |
-| **Budget Effective To** | Last day the budget can be used. Can be moved later |
+![The Assign Tier dialog with the tier, the budget, and the dates the budget is effective from and to.](../assets/screen-assign-tier.svg)
 
-## Budget or quota?
+*Illustration with sample data.*
 
-| | Budget | Quota |
+| # | Field | Required | Rule |
+|---|---|---|---|
+| 1 | **Tier** | Yes | One active tier |
+| 2 | **Budget** | Yes | The total for the whole period, in rupees. More than 0 |
+| 3 | **Budget Effective From** | Yes | Today or later. Cannot be changed after you assign it |
+| 4 | **Budget Effective To** | Yes | At least one day after the start. Can be moved later |
+
+## Change it later
+
+Click **Manage Tier** next to the institution.
+
+| To change | Do this | Applies |
 |---|---|---|
-| **Limits** | Money spent | Units used, for each task type |
-| **Set on** | Each institution | The tier |
-| **Resets** | No. It is used up over the budget period | On the 1st of each month |
-| **When it runs out** | All requests are blocked | Only that task type is blocked |
+| Tier | Select another active tier | At once. The budget and the amount already spent stay the same |
+| Budget | Enter the amount to add | At once. A budget can be increased, not reduced |
+| End date | Select a later date | At once |
 
-## Changing the tier
+## Good to know
 
-- The new tier's quota and rate limit apply immediately.
-- The budget and the amount already spent do not change.
-- Usage is counted separately for each tier. A new tier starts from zero. If the institution returns to an earlier tier in the same month, it continues from what it had already used there.
+- A budget does not start again each month. It runs until its end date.
+- Quota use is counted for each tier. After a move, the institution starts from zero on the new tier. If it returns to the old tier in the same month, the earlier count continues.
 
-## Changing the budget
+## If something goes wrong
 
-- A budget can be increased with a **top-up**.
-- If the budget period has ended, requests are refused until the end date is extended.
+| What you see | What to do |
+|---|---|
+| The tier is not listed | It is not Active. [Activate it](../03-tier-management/tier-status.md) first |
+| **Budget expired** is shown | The end date has passed, and requests are refused. Extend the end date first, then add budget if needed |
+| Applications still cannot call a service | Check that the tier includes a published service |
 
-> [!TIP]
-> Turn on [budget and quota alerts](../12-alerts-and-notifications/configure-alerts.md) so institutions know before they run out.
+## Next
+
+The Institution Admin can now [create an application](../06-applications/create-an-application.md).
 
 ---
 

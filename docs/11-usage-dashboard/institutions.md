@@ -2,40 +2,54 @@
 
 # Institutions
 
-Shows request volume and how many requests succeeded. The tab is called **Institution** for Adopter Admins and **Overview** for Institution Admins.
+This tab shows how many requests were made and how many succeeded.
 
-## Adopter view
-
-| Card or chart | What it shows |
+| | |
 |---|---|
-| **Total Requests** | All requests in the period |
-| **Successful Requests**, **Failed Requests** | How many worked and how many did not |
-| **Average Requests per Second** | Average load over the period |
-| **Usage Concentration** | The Top 10 or Top 25 institutions by requests |
-| **Request Volume & Health** | Successful and failed requests over time |
+| **Who** | Adopter Admin and Usage Viewer for all institutions. Institution Admin for their own |
+| **Where** | **Monitor > Usage > Institution** tab |
 
-Choose one institution in the filter to see only its usage.
+## What the adopter sees
 
-## Institution view
+![The Institution tab in the Adopter view: total, successful and failed requests, average requests per second, and Usage Concentration ranking institutions by requests.](../assets/screen-usage-institution.svg)
 
-| Group | What it shows |
-|---|---|
-| **Request Activity** | Total Requests, Average Requests/sec |
-| **Request Outcomes** | Successful, Failed and Fallback Requests |
-| **How requests were served** | Whether each request was handled by the primary model or after a fallback |
-| **Monthly Quota Utilisation** | Quota, used and remaining, for each task type |
-| **Request Volume & Health** | Successful and failed requests over time |
+*Illustration with sample data.*
 
-### Quota status
+| # | On screen | What it means |
+|---|---|---|
+| 1 | Request cards | Total, successful and failed requests, and the average per second |
+| 2 | **Usage Concentration** | The 10 or 25 institutions with the most requests |
+
+**Request Volume & Health** below shows successful and failed requests over time. Select one institution in the filter to see only its use.
+
+## What an institution sees
+
+![The Usage Dashboard for an Institution Admin: total, successful, failed and fallback requests, average requests per second, and monthly quota use for each task type.](../assets/screen-usage-my-institution.svg)
+
+*Illustration with sample data.*
+
+| # | On screen | What it means |
+|---|---|---|
+| 1 | Fallback cards | Requests sent to a [fallback service](../06-applications/service-fallback.md), and whether they succeeded |
+| 2 | **Monthly Quota Utilisation** | How much of each quota is used this month |
+
+**Quota status**
 
 | Status | Quota used |
 |---|---|
-| **Not used yet** | 0% |
 | **Within Limit** | Below 80% |
-| **Nearing Exhaustion** | 80% or more |
+| **Nearing Exhaustion** | 80% to below 100% |
 | **Exhausted** | 100% |
 
-A banner appears at the top when any task type reaches 80%. It names the task type and the date the quota resets.
+## Good to know
+
+- For an institution, this tab can also be named **Overview**.
+- Fallback requests are part of the total. They are not added to it.
+- The quota follows the calendar month. The date range does not change it.
+
+## Next
+
+Open the [Model](model.md) tab to see which models are used.
 
 ---
 

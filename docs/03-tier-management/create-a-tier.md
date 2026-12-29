@@ -2,59 +2,59 @@
 
 # Create a tier
 
+You set the tier's limits, then activate it. Only an active tier can be used for services and institutions.
+
 | | |
 |---|---|
 | **Who** | Adopter Admin |
 | **Where** | **Catalog > Tiers > Create Tier** |
-| **Before you start** | Decide the monthly quota for each task type, and the rate limit |
+| **Before you start** | You know the rate limit, and the monthly quota for each task type |
+| **Result** | The tier is **Active** and ready to use |
 
 ## Flow
 
-```mermaid
-flowchart TB
-  S([Start]) --> A[Open Catalog › Tiers]
-  A --> B[Click Create Tier]
-  B --> C[Enter name, rate limit<br/>and quotas]
-  C --> D{Valid?}
-  D -->|No| E[Errors shown next<br/>to each field]:::bad
-  E --> C
-  D -->|Yes| F[Tier created as Inactive]:::mute
-  F --> G{Activate now?}
-  G -->|No| H([Stays Inactive.<br/>Cannot be used yet])
-  G -->|Yes| I[Click Activate and confirm]
-  I --> J[Tier is Active]:::ok
-  J --> K([Ready to map to services<br/>and assign to institutions])
-  class S,H,K start
-  class A,B,C,I step
-  class D,G ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Create a tier: open Create Tier, enter the name, rate limit and quotas, create it, then activate it.](../assets/flow-create-a-tier.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Open **Catalog > Tiers** and click **Create Tier**.
+2. Enter the name, the rate limit and a quota for each task type.
+3. Click **Create Tier**. The tier appears in the list as **Inactive**.
+4. Click the **Activate** icon next to the tier, then click **Activate** to confirm.
 
 ## Fields
 
-| Field | Required | Rule |
-|---|---|---|
-| **Tier Name** | Yes | 2-100 characters. Must be unique |
-| **Description** | No | Who the tier is for |
-| **Rate Limit (per minute)** | No | Requests per minute (RPM) for institutions on this tier, counted separately for each of their API keys. Leave blank to use the platform default |
-| **Model Task Type** | Yes, at least one | Each task type can be added once |
-| **Unit** | Filled in | Set by the task type, for example tokens for LLM |
-| **Limit** | Yes | Monthly quota. A whole number from 1 to 100,000,000,000 |
+![The Create Tier panel with tier name, description, rate limit per minute, and a quota for each model task type.](../assets/screen-create-tier.svg)
 
-Click **Add Quota** to cover another task type.
+*Illustration with sample data.*
 
-> [!IMPORTANT]
-> Add every task type the tier will need before you create it. New task types cannot be added later.
+| # | Field | Required | Rule |
+|---|---|---|---|
+| 1 | **Tier Name** | Yes | 2-100 characters. Must be unique |
+| 2 | **Description** | No | Who the tier is for |
+| 3 | **Rate Limit (per minute)** | No | The most requests allowed per minute (RPM). Leave it empty to use the platform default |
+| 4 | **Model Task Type** | Yes, at least one | Each task type can be added once |
+| 5 | **Unit** | Filled in | Depends on the task type, for example tokens for LLM |
+| 6 | **Limit** | Yes | The monthly quota. A whole number from 1 to 100,000,000,000 |
+| 7 | **Add Quota** | - | Adds a row for another task type |
+
+## Good to know
+
+- Add every task type the tier will need. You cannot add a new one after the tier is created.
+- The rate limit is set on the tier and covers all its task types. Each API key has its own count, so one key's traffic does not use up another key's allowance.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| An error on **Tier Name** | Another tier already has this name. Choose a different one |
+| The tier cannot be selected for a service or an institution | It is still Inactive. Activate it (step 4) |
 
 ## Next
 
-Activate the tier, then [create a service](../04-service-management/create-a-service.md) and map it to this tier.
+[Create a service](../04-service-management/create-a-service.md) and select this tier.
 
 ---
 

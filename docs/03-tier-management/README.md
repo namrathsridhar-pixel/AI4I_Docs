@@ -2,35 +2,49 @@
 
 # Tier Management
 
-A tier is a named set of usage limits. You create a few tiers and assign one to each institution, instead of setting limits one institution at a time.
+A tier is a named set of usage limits. You create a few tiers and assign one to each institution, so you do not have to set limits one institution at a time.
 
 | | |
 |---|---|
 | **Who** | Adopter Admin |
 | **Where** | **Catalog > Tiers** |
 
-## What a tier controls
+![Tier status: a new tier is Inactive. Activate makes it Active. It can be deactivated when nothing uses it, then activated again or deleted.](../assets/state-tier.svg)
 
-| Limit | What it sets | Resets |
+## In this section
+
+| Page | What it helps you do |
+|---|---|
+| [Create a tier](create-a-tier.md) | Set a quota and a rate limit, and make the tier available |
+| [Edit a tier](edit-a-tier.md) | Change its details, rate limit or quota |
+| [Tier status](tier-status.md) | Activate, deactivate or delete a tier |
+
+## What a tier sets
+
+| Limit | What it means | Starts again |
 |---|---|---|
-| **Quota** | How much of each model task type an institution can use in a month | On the 1st of every month |
+| **Quota** | How much an institution can use of each task type in a month | On the 1st of every month |
 | **Rate limit** | How many requests are allowed per minute (RPM) | Every minute |
 
-Every institution on the tier gets the same quota and rate limit.
+## The tier list
 
-When the quota for one task type runs out, only that task type is blocked. The others keep working.
+![Tier Management. A list of tiers with their status, task types, number of services and institutions, and actions.](../assets/screen-tier-list.svg)
 
-## What do you want to do?
+*Illustration with sample data.*
 
-| Task | Page |
-|---|---|
-| Set up a new tier and make it available | [Create a tier](create-a-tier.md) |
-| Change its details, rate limit or quota | [Edit a tier](edit-a-tier.md) |
-| Pause, bring back or delete a tier | [Tier status](tier-status.md) |
+| # | On screen | What it does |
+|---|---|---|
+| 1 | Edit | Changes the tier's details, rate limit or quota |
+| 2 | Deactivate | Takes an active tier out of use |
+| 3 | Activate | Makes the tier available |
+| 4 | Delete | Removes a deactivated tier for good |
 
-## Find a tier
+Search by name, or filter by task type or status. Click a tier's name to see its limits.
 
-Search by tier name, or filter by task type or status. The list shows each tier's task types and how many services and institutions use it. Click a tier's name to see its limits.
+## Good to know
+
+- Every institution on a tier gets the same quota and rate limit.
+- When the quota for one task type runs out, only that task type stops. The others keep working.
 
 ---
 

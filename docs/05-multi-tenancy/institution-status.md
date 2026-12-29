@@ -2,78 +2,69 @@
 
 # Institution status
 
+The status of an institution decides whether its people can sign in and whether its API keys work.
+
 | | |
 |---|---|
 | **Who** | Adopter Admin |
 | **Where** | **Manage > Institutions**, in the **Actions** column |
+| **Before you start** | You know the reason for the change |
+| **Result** | Access stops, or starts again |
 
-## What each status means
+## Status meaning
 
 | Status | People | API keys |
 |---|---|---|
-| **Pending Activation** | The contact has not set a password yet | None |
-| **Active** | Can sign in | Work normally |
-| **Suspended** | Cannot sign in | **Paused.** They work again when the institution is activated |
-| **Deactivated** | Cannot sign in | **Revoked permanently.** New keys are needed after activation |
+| **Pending Activation** | The contact has not set a password yet | None yet |
+| **Active** | Can sign in | Work |
+| **Suspended** | Cannot sign in | **Paused.** They work again after activation |
+| **Deactivated** | Cannot sign in | **Revoked for good.** New keys are needed after activation |
 
-## Status transitions
+## Status changes
 
-```mermaid
-flowchart LR
-  P([Pending Activation]):::mute -->|Contact sets a password| A([Active]):::ok
-  P -->|Deactivate| D([Deactivated]):::bad
-  A -->|Suspend| S([Suspended]):::warn
-  S -->|Activate| A
-  A -->|Deactivate| D
-  S -->|Deactivate| D
-  D -->|Activate| A
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Institution status. A new institution is Pending Activation. It becomes Active when its contact sets a password. An active institution can be suspended or deactivated. A suspended or deactivated institution can be activated again.](../assets/state-institution.svg)
 
-## Suspend or deactivate?
+| From | To | When |
+|---|---|---|
+| New | Pending Activation | The institution is created |
+| Pending Activation | Active | The contact sets a password. If your deployment does not send emails, see [Onboard an institution](onboard-an-institution.md#good-to-know) |
+| Active | Suspended | You suspend it |
+| Active, Suspended or Pending Activation | Deactivated | You deactivate it |
+| Suspended or Deactivated | Active | You activate it |
 
-```mermaid
-flowchart TB
-  S([You need to stop access]) --> A{Is it temporary?}
-  A -->|Yes| B[Suspend]:::warn
-  A -->|No| C[Deactivate]:::bad
-  B --> B1[API keys pause]
-  C --> C1[API keys are revoked<br/>for good]
-  B1 --> B2([On activation, keys<br/>work again])
-  C1 --> C2([On activation, create<br/>new keys])
-  class S,B2,C2 start
-  class A ask
-  class B1,C1 mute
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+## Flow
 
-## Give a reason
+![Stop access for an institution. If it is temporary, suspend it: keys pause and work again on activation. If it is permanent, deactivate it: keys are revoked and new ones are needed after activation.](../assets/flow-change-institution-status.svg)
 
-Every status change needs a reason. It is saved in the [audit log](audit-logs.md).
+*Each column shows who acts. The blue numbers match the steps below.*
 
-| Action | Reasons offered by default |
+## Steps
+
+1. Find the institution and open the menu in its **Actions** column.
+2. Click **Suspend** to stop access for a time, or **Deactivate** to end it. Give the reason and confirm.
+
+To bring the institution back, click **Activate** in the same menu and confirm.
+
+![Two dialogs. Suspend institution: API keys become Inactive and return to Active on reactivation. Deactivate institution: API keys are Revoked and new ones must be created.](../assets/screen-institution-status.svg)
+
+*Illustration with sample data.*
+
+## Good to know
+
+- Each change is saved in the [audit log](audit-logs.md) with its reason.
+- New sign-ins stop at once. A portal session that is already open can last up to 60 minutes.
+- Activating an institution does not activate users who were suspended one by one.
+
+## If something goes wrong
+
+| What you see | What to do |
 |---|---|
-| **Suspend** | Security concern under investigation; suspected policy violation, under review; agreement renewal pending; requested by the institution; other |
-| **Deactivate** | Agreement or engagement ended; confirmed policy violation; institution closed or merged; requested by the institution; other |
-| **Activate** | Written by the Adopter Admin |
+| The confirm button is disabled | Select a reason first |
+| Applications still fail after activation | If the institution was deactivated, its old keys are gone. [Create new keys](../07-api-key-management/create-an-api-key.md) |
 
-> [!NOTE]
-> When an institution is suspended or deactivated, new sign-ins are refused at once. A portal session that is already open can last up to 60 minutes.
+## Next
 
-> [!NOTE]
-> Activating an institution does not restore users who were suspended individually. They stay suspended.
+See the record in [Audit logs](audit-logs.md).
 
 ---
 

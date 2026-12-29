@@ -2,69 +2,62 @@
 
 # Service status
 
+A service is **Unpublished** or **Published**. Institutions can use it only while it is published.
+
 | | |
 |---|---|
 | **Who** | Adopter Admin, Moderator |
 | **Where** | **Catalog > Services**, in the **Actions** column |
+| **Before you start** | To publish a service, its model must be Active |
+| **Result** | Institutions can use the service, or access stops |
 
 ## Status meaning
 
-| Status | Can institutions call it? |
+| Status | Can institutions use it? |
 |---|---|
 | **Unpublished** | No. Every new service starts here |
 | **Published** | Yes, if their tier includes it |
-| **Deleted** | No. Removed permanently |
+| **Deleted** | No. It is removed for good |
 
-## Status transitions
+## Status changes
 
-```mermaid
-flowchart LR
-  N([New service]) --> U([Unpublished]):::mute
-  U -->|Publish:<br/>its model is Active| P([Published]):::ok
-  P -->|Unpublish| U
-  U -->|Delete| D([Deleted]):::bad
-  class N start
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Service status: a new service is Unpublished. Publish makes it available. Unpublish stops it. Only an unpublished service can be deleted.](../assets/state-service.svg)
 
-| Action | Condition | Effect |
+| From | To | When |
 |---|---|---|
-| **Publish** | The model is Active | Institutions on its tiers can call it |
-| **Unpublish** | None | Calls are refused from the next request |
-| **Delete** | The service is Unpublished | Permanent. Its name and Service ID cannot be used again |
+| New | Unpublished | The service is created |
+| Unpublished | Published | You publish it, and its model is Active |
+| Published | Unpublished | You unpublish it. New requests are refused at once |
+| Unpublished | Deleted | You delete it |
 
-Every action asks for confirmation.
+## Flow
 
-## Delete a service
+This is the flow to delete a service. To publish or unpublish, click the icon and then **Confirm**.
 
-```mermaid
-flowchart TB
-  S([Start]) --> A[Click Delete and confirm]
-  A --> B{Is it published?}
-  B -->|Yes| C[Refused.<br/>Unpublish it first]:::warn
-  C --> D[Unpublish and confirm]
-  D --> A
-  B -->|No| E[Service deleted]:::bad
-  class S start
-  class A,D step
-  class B ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Delete a service: unpublish it first, then delete it. Deletion is permanent.](../assets/flow-delete-a-service.svg)
 
-> [!IMPORTANT]
-> Unpublishing stops access at once for every application that uses the service. If an application has a [service fallback](../06-applications/service-fallback.md), the fallback does **not** take over for an unpublished service.
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Click the unpublish icon next to the service, then click **Confirm**.
+2. Click the delete icon and confirm.
+
+## Good to know
+
+- Unpublishing stops access at once for every application that uses the service. A [service fallback](../06-applications/service-fallback.md) does not take over for an unpublished service.
+- Deleting cannot be undone. The name and Service ID cannot be used again.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| The service cannot be published | Its model is Deprecated. [Activate the model](../02-model-management/model-status.md) first |
+| The service cannot be deleted | It is still published. Unpublish it first (step 1) |
+
+## Next
+
+[Edit a service](edit-a-service.md) if you only need to change its settings.
 
 ---
 

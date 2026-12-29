@@ -2,57 +2,68 @@
 
 # Edit a tier
 
+You can change a tier while institutions are using it. A quota change waits until the start of the next month, so nobody loses capacity in the middle of a month.
+
 | | |
 |---|---|
 | **Who** | Adopter Admin |
 | **Where** | **Catalog > Tiers**, then the edit icon |
+| **Before you start** | The tier exists |
+| **Result** | The new quota applies on the 1st of next month |
 
-## What changes, and when
+## When a change applies
 
-| Change | Takes effect |
+| Change | Applies |
 |---|---|
-| Name or description | Immediately |
-| Rate limit | Immediately. Clear the field to return to the platform default |
+| Name or description | At once |
+| Rate limit | At once. Clear the field to return to the platform default |
 | Quota | On the **1st of next month** |
-| Task types | Cannot be added after the tier is created |
 
-## Schedule a quota change
+## Flow
 
-```mermaid
-flowchart TB
-  S([Start]) --> A[Open the tier for editing]
-  A --> B[Click Schedule a change<br/>next to the quota]
-  B --> C[Enter the new limit]
-  C --> D[Click Confirm Schedule]
-  D --> E[Change is pending.<br/>Current quota still applies]:::mute
-  E --> F{Changed your mind<br/>before the 1st?}
-  F -->|Set another value| C
-  F -->|Cancel it| G([Current quota stays])
-  F -->|No| H[New quota applies on the 1st]:::ok
-  class S,G start
-  class A,B,C,D step
-  class F ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Change a quota: open the tier for editing, click Schedule a change, enter the new limit and confirm. The current quota applies until the 1st of next month.](../assets/flow-change-a-quota.svg)
 
-- If you schedule more than one change, the last value applies.
-- Changing one task type does not affect the others.
-- Institutions on the tier are told about the change by [email](../12-alerts-and-notifications/alert-catalogue.md).
+*Each column shows who acts. The blue numbers match the steps below.*
 
-**Example.** A tier allows 1,000,000 translation characters a month. On the 10th, the Adopter Admin schedules 500,000. Institutions keep the full 1,000,000 until the end of the month. On the 1st, their usage resets and the new limit of 500,000 applies.
+## Steps
 
-## Move services and institutions to another tier
+1. Click the edit icon next to the tier.
+2. Click **Schedule a change** next to the quota.
+3. Enter the new limit and click **Confirm Schedule**.
 
-The edit screen also lists the services mapped to the tier and the institutions assigned to it.
+To change the name, description or rate limit, update the field and click **Save Changes**.
 
-- Use **Reassign Tier** to move a service.
-- Use **Change Tier** to move an institution.
+## Fields
+
+![The Schedule quota change dialog shows the current quota and asks for the new limit.](../assets/screen-schedule-quota.svg)
+
+*Illustration with sample data.*
+
+## Example
+
+The Standard tier allows 1,000,000 translation characters a month. On 10 January, the Adopter Admin schedules 1,500,000.
+
+| Date | Quota that applies |
+|---|---|
+| 10 to 31 January | 1,000,000 |
+| From 1 February | 1,500,000 |
+
+## Good to know
+
+- You can schedule another value or cancel the change at any time before the 1st. The last value counts.
+- Institutions on the tier can be told about the change by [email](../12-alerts-and-notifications/alert-catalogue.md).
+- The edit screen also lists the services and institutions that use the tier. Use **Reassign Tier** to move a service, and **Change Tier** to move an institution.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| The quota field cannot be edited | This is expected. Use **Schedule a change** instead |
+| You need another task type | It cannot be added to this tier. Create a new tier that includes it |
+
+## Next
+
+See [Tier status](tier-status.md) to take a tier out of use.
 
 ---
 

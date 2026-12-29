@@ -2,74 +2,62 @@
 
 # Tier status
 
+A tier must be **Active** before it can be used. Deactivate a tier when you no longer want to offer it.
+
 | | |
 |---|---|
 | **Who** | Adopter Admin |
 | **Where** | **Catalog > Tiers**, in the **Actions** column |
+| **Before you start** | No service and no institution uses the tier |
+| **Result** | The tier is out of use, or deleted |
 
 ## Status meaning
 
-| Status | Can be mapped or assigned? | What it means |
+| Status | Can it be used? | What it means |
 |---|---|---|
-| **Inactive** | No | Created but not yet made available |
-| **Active** | Yes | In use, or ready to use |
-| **Deactivated** | No | Taken out of use. Can be activated again or deleted |
-| **Deleted** | No | Removed permanently |
+| **Inactive** | No | Created, but not activated yet |
+| **Active** | Yes | Available for services and institutions |
+| **Deactivated** | No | Taken out of use. It can be activated again or deleted |
+| **Deleted** | No | Removed for good |
 
-## Status transitions
+## Status changes
 
-```mermaid
-flowchart LR
-  N([New tier]) --> I([Inactive]):::mute
-  I -->|Activate| A([Active]):::ok
-  A -->|Deactivate:<br/>nothing uses it| D([Deactivated]):::warn
-  D -->|Activate| A
-  D -->|Delete| X([Deleted]):::bad
-  class N start
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Tier status: a new tier is Inactive. Activate makes it Active. It can be deactivated when nothing uses it, then activated again or deleted.](../assets/state-tier.svg)
 
-Every change asks for confirmation.
+| From | To | When |
+|---|---|---|
+| New | Inactive | The tier is created |
+| Inactive or Deactivated | Active | You click **Activate** |
+| Active | Deactivated | No service and no institution uses it |
+| Deactivated | Deleted | You click **Delete** |
 
-## Deactivate a tier
+## Flow
 
-A tier can be deactivated only when no service and no institution uses it.
+![Deactivate a tier: click Deactivate and confirm. If a service or an institution uses it, move them to another tier first.](../assets/flow-deactivate-a-tier.svg)
 
-```mermaid
-flowchart TB
-  S([Start]) --> A[Click Deactivate]
-  A --> B{Used by a service<br/>or an institution?}
-  B -->|Yes| C[Cannot deactivate]:::warn
-  C --> D[Move its services and<br/>institutions to another tier]
-  D --> A
-  B -->|No| E[Confirm]
-  E --> F[Tier is Deactivated]:::warn
-  F --> G{What next?}
-  G -->|Bring it back| H[Activate]:::ok
-  G -->|Remove it| I[Delete permanently]:::bad
-  class S start
-  class A,D,E step
-  class B,G ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+*Each column shows who acts. The blue numbers match the steps below.*
 
-> [!NOTE]
-> Activating a deactivated tier sets its quota usage for the current month back to zero.
+## Steps
 
-> [!IMPORTANT]
-> Only a deactivated tier can be deleted, and deletion cannot be undone.
+1. Remove the tier from its services, and move its institutions to another tier. The [edit screen](edit-a-tier.md) lists them.
+2. Click the **Deactivate** icon, then click **Deactivate** to confirm.
+3. If you no longer need the tier, click the **Delete** icon, then click **Delete** to confirm.
+
+## Good to know
+
+- Deleting a tier cannot be undone.
+- When you activate a deactivated tier, its quota use for the current month starts again from zero.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| The tier cannot be deactivated | A service or an institution still uses it. Repeat step 1 |
+| The tier cannot be deleted | It is not Deactivated yet. Deactivate it first |
+
+## Next
+
+Go to [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) to move an institution to another tier.
 
 ---
 

@@ -2,48 +2,61 @@
 
 # Password management
 
+Reset a password you forgot, or change the one you have.
+
+| | |
+|---|---|
+| **Who** | Everyone with an email and password account |
+| **Where** | **Forgot Password?** on the sign-in page |
+| **Before you start** | You can open your email |
+| **Result** | You can sign in with the new password |
+
+## Flow
+
+![Reset a forgotten password: request a link, open it and save a new password. The link must be used within 30 minutes.](../assets/flow-reset-a-password.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Click **Forgot Password?** on the sign-in page and enter your email address.
+2. Open the link in the email.
+3. Enter a new password twice and save it.
+
 ## Password rules
 
-8-64 characters, with at least one uppercase letter, one lowercase letter, one number and one special character. No spaces.
+| Rule | Value |
+|---|---|
+| Length | 8-64 characters |
+| Must have | One uppercase letter, one lowercase letter, one number and one special character |
+| Not allowed | Spaces |
 
-## Forgot your password
-
-```mermaid
-flowchart TB
-  S([Forgot Password]) --> A[Enter your email]
-  A --> B[Open the link<br/>in the email]
-  B --> C{Link valid?}
-  C -->|No| D[Request a new link]:::warn
-  D --> A
-  C -->|Yes| E[Set a new password]
-  E --> F([Sign in]):::ok
-  class S start
-  class A,B,E step
-  class C ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
-
-- The link is valid for 30 minutes and works once.
-- For security, the portal shows the same message whether or not the email has an account.
-- Setting a new password signs you out on all devices.
+Each rule turns green on screen when your password meets it.
 
 ## Change your password
 
 1. Open the menu at the top right and click **Profile**.
 2. Open the **Change Password** tab.
-3. Enter your current password and the new one, then confirm it.
+3. Enter your current password, then the new one twice.
 4. Click **Update Password**.
 
-The new password must be different from the current one. Your other sessions are signed out.
+## Good to know
 
-> [!NOTE]
-> Accounts created with Google have no Orchestrate password, so there is nothing to reset or change here. The guest account's password cannot be changed.
+- The reset link works once and is valid for 30 minutes.
+- A new password signs you out on your other devices.
+- If you sign in only with Google, you have no password to reset here.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| The link has expired | Repeat step 1 to get a new one |
+| No email arrives | Check the address and your spam folder. The portal shows the same message even if no account uses that address |
+| The new password is refused | It does not meet one of the rules. When you change a password, it must also be different from the current one |
+
+## Next
+
+[Sign in](authentication.md) with the new password.
 
 ---
 

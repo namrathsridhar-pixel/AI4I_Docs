@@ -2,27 +2,36 @@
 
 # View models
 
+Use the model list to find a model and check its version, status and details.
+
 | | |
 |---|---|
 | **Who** | Adopter Admin, Moderator, Institution Admin (view only) |
 | **Where** | **Catalog > Models** |
 
-## Find a model
+## On screen
 
-- **Search** by model name.
-- **Filter** by status or task type.
-- Click a model to see its full details.
+![Model Management. A list of models with search, filters, columns and actions.](../assets/screen-model-list.svg)
 
-## Columns
+*Illustration with sample data.*
 
-| Always shown | Turn on under **Columns** |
-|---|---|
-| Model Name, Version, Task Type, Provider Name, Actions | Status, Created At, No. of Services |
+| # | On screen | What it does |
+|---|---|---|
+| 1 | **Search** | Finds a model by name |
+| 2 | **Status** and **Task type** | Narrow the list |
+| 3 | **Columns** | Chooses which columns are shown |
+| 4 | **Actions** | Deprecates or activates a model. **NA** means the model has no service yet |
 
-Each version of a model has its own row.
+Click a model to see its full details.
 
-> [!TIP]
-> Status is hidden by default. Turn it on to see at a glance which models are Active or Deprecated.
+## Good to know
+
+- Each version of a model has its own row.
+- If you do not see the status, turn it on under **Columns**.
+
+## Next
+
+[Release a new version](model-versioning.md) or [change a model's status](model-status.md).
 
 ---
 

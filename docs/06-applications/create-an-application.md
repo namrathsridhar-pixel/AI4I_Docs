@@ -2,55 +2,52 @@
 
 # Create an application
 
+Add an application so that it can have its own API keys and its own share of the budget.
+
 | | |
 |---|---|
 | **Who** | Institution Admin, Adopter Admin |
-| **Where** | **Applications** tab > **Create Application** |
+| **Where** | The institution's **Applications** tab |
+| **Before you start** | The institution has a tier and a budget |
+| **Result** | The application is ready for its first API key |
 
 ## Flow
 
-```mermaid
-flowchart TB
-  S([Start]) --> A[Click Create Application]
-  A --> B[Enter the name and,<br/>if needed, a budget %]
-  B --> C{Name is unique in<br/>the institution?}
-  C -->|No| D[Name error]:::bad
-  D --> B
-  C -->|Yes| E{Budget % entered?}
-  E -->|Yes| F{All applications<br/>at 100% or less?}
-  F -->|No| G[Allocation error]:::bad
-  G --> B
-  F -->|Yes| H[Application created]:::ok
-  E -->|No| I[No API key can be created<br/>until a budget is set]:::warn
-  I --> H
-  H --> J{Set up a<br/>service fallback?}
-  J -->|Skip for now| K([Done])
-  J -->|Configure fallbacks| L[Choose a primary and<br/>a fallback service]
-  L --> M[Fallback saved]:::ok
-  M --> K
-  class S,K start
-  class A,B,L step
-  class C,E,F,J ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Create an application: enter its name and, if needed, a share of the budget. AI4I Orchestrate checks both and creates it.](../assets/flow-create-an-application.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Open the **Applications** tab and click **Create Application**.
+2. Enter the name. Add a description, a domain and a budget share if you want.
+3. Click **Create Application**.
+4. Set up [service fallbacks](service-fallback.md), or skip this for now.
 
 ## Fields
 
-| Field | Required | Rule |
-|---|---|---|
-| **Application Name** | Yes | Up to 255 characters. Unique in the institution |
-| **Description** | No | Up to 500 characters |
-| **Domain** | No | For example, citizen-services.gov.in |
-| **Budget Allocation** | No | A percentage of the institution's budget |
+![The Create Application panel with application name, description, domain and budget allocation.](../assets/screen-create-application.svg)
 
-> [!IMPORTANT]
-> You can create an application without a budget and add one later. But you cannot create an API key for it until it has one.
+*Illustration with sample data.*
+
+| # | Field | Required | Rule |
+|---|---|---|---|
+| 1 | **Application name** | Yes | Up to 255 characters. Must be unique in the institution |
+| 2 | **Description** | No | Up to 500 characters |
+| 3 | **Domain** | No | For example, citizen-services.gov.in. Helps you search later |
+| 4 | **Budget allocation** | No | A percentage of the institution's budget |
+
+## Good to know
+
+- If you leave the budget empty, the portal shows **No ceiling**. The institution's budget still applies.
+- An application needs a budget share before you can create an API key for it. You can add the share later.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| The name is refused | Another application in the institution already has it. Capital letters make no difference |
+| The budget is refused | It is more than what the institution has left. Enter a smaller percentage, or reduce another application first |
 
 ## Next
 

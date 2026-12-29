@@ -2,71 +2,61 @@
 
 # Model status
 
-A model is either **Active** or **Deprecated**.
+A model is either **Active** or **Deprecated**. Deprecate a model when you no longer want to offer it.
 
 | | |
 |---|---|
 | **Who** | Adopter Admin, Moderator |
-| **Where** | **Catalog > Models**, using the switch in the **Actions** column |
+| **Where** | **Catalog > Models**, in the **Actions** column |
+| **Before you start** | All services of the model are unpublished |
+| **Result** | The model can no longer be used for new services |
 
 ## Status meaning
 
 | Status | What it means |
 |---|---|
-| **Active** | Services can be created for the model and published |
-| **Deprecated** | No new services can be created for the model, and its existing services cannot be published |
+| **Active** | You can create services for the model and publish them |
+| **Deprecated** | You cannot create or publish services for the model |
 
-## Status transitions
+## Status changes
 
-```mermaid
-flowchart LR
-  N([New model]) -->|Registration accepted| A([Active]):::ok
-  A -->|Deprecate| D([Deprecated]):::mute
-  D -->|Activate| A
-  class N start
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Model status: a registered model is Active. It can be deprecated when none of its services is published, and activated again.](../assets/state-model.svg)
 
-| From | To | Condition |
+| From | To | When |
 |---|---|---|
-| New | Active | Registration is accepted |
+| New | Active | The model is registered |
 | Active | Deprecated | None of its services is published |
-| Deprecated | Active | Fewer than 5 versions of the model are active (default limit) |
+| Deprecated | Active | Fewer than 5 versions of the model are active |
 
-## Deprecate a model
+## Flow
 
-```mermaid
-flowchart TB
-  S([Start]) --> A[Find the model in the list]
-  A --> B{Any published<br/>service?}
-  B -->|Yes| C[Switch is disabled.<br/>Unpublish its services first]:::warn
-  C --> A
-  B -->|No| D[Turn off the switch]
-  D --> E{Confirm?}
-  E -->|No| F([No change])
-  E -->|Yes| G[Model is Deprecated]:::mute
-  class S,F start
-  class A,D step
-  class B,E ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Deprecate a model: find it, make sure none of its services is published, turn off its switch and confirm.](../assets/flow-deprecate-a-model.svg)
 
-To bring a model back, turn the switch on and confirm. Its services stay unpublished until you publish them again.
+*Each column shows who acts. The blue numbers match the steps below.*
 
-> [!NOTE]
-> A model with no services shows **NA** instead of a switch. It cannot be deprecated until it has at least one service.
+## Steps
+
+1. Find the model in **Catalog > Models**.
+2. Turn off the switch in the **Actions** column.
+3. Click **Confirm**.
+
+To bring a model back, turn the switch on and click **Confirm**.
+
+## Good to know
+
+- After you activate a model, its services stay unpublished until you publish them again.
+- A model that has no service shows **NA** instead of a switch. It is not available to anyone, so there is nothing to stop.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| The switch is disabled | A service of this model is still published. [Unpublish](../04-service-management/service-status.md) it first |
+| The model cannot be activated | Too many versions are active. Deprecate another version first |
+
+## Next
+
+Go to [Service status](../04-service-management/service-status.md), or back to [Model Management](README.md).
 
 ---
 

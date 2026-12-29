@@ -2,64 +2,45 @@
 
 # Usage Dashboard
 
-The Usage Dashboard shows how much the platform is used, how well requests are served and how budgets are being spent.
+The Usage Dashboard shows how much the platform is used, how well requests succeed and how budgets are spent. It is the first page that opens for the Adopter Admin, Institution Admins and Usage Viewers.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: their own |
+| **Who** | Adopter Admin and Usage Viewer for all institutions. Institution Admin for their own |
 | **Where** | **Monitor > Usage** |
 
-## Two views
+![Usage Dashboard for the Adopter Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
 
-**Adopter Admin and Usage Viewer**
+*Illustration with sample data.*
 
-![Layout of the usage dashboard for the Adopter Admin](../assets/usage-dashboard-adopter.svg)
+| # | On screen | What it does |
+|---|---|---|
+| 1 | **Platform Overview** | Shows the platform at a glance. For the Adopter Admin and Usage Viewer |
+| 2 | Date range | Sets the period: Today, Yesterday, Last 7 Days, Last 30 Days or Custom Range |
+| 3 | **Institution** | Shows one institution, or all. For the Adopter Admin and Usage Viewer |
+| 4 | Tabs | Open the detailed views |
 
-**Institution Admin**
+## In this section
 
-![Layout of the usage dashboard for the Institution Admin](../assets/usage-dashboard-institution.svg)
-
-*Sample layouts. Your portal shows live figures.*
-
-## What each part answers
-
-| Part | Question it answers | Adopter view | Institution view |
-|---|---|---|---|
-| [Key metrics](key-metrics.md) | How is the platform growing? | Yes | - |
-| [Institutions](institutions.md) | Who is using it, and are requests succeeding? | **Institution** tab | **Overview** tab |
-| [Model](model.md) | Which models are used most? | Yes | Yes |
-| [Budget](budget.md) | Who is spending, and who is close to the limit? | Yes | Yes |
-| [Applications](applications.md) | Which applications are active and healthy? | Yes | Yes |
+| Page | The question it answers |
+|---|---|
+| [Key metrics](key-metrics.md) | How is the platform growing? |
+| [Institutions](institutions.md) | Who is using it, and are requests succeeding? |
+| [Model](model.md) | Which models are used most, and how well do they work? |
+| [Budget](budget.md) | Who is spending, and who is close to the limit? |
+| [Applications](applications.md) | Which applications are active and healthy? |
 
 ## Drill down
 
-```mermaid
-flowchart LR
-  A[Budget tab]:::step --> B[Institution] --> C[Application] --> D[API keys]
-  E[Model tab]:::step --> F[Model] --> G[Services and tokens]
-  H[Applications tab]:::step --> I[Application] --> J[Request performance<br/>and API keys]
-  class B,C,D,F,G,I,J mute
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+Click a name in a table to go one level deeper.
 
-## Filters
+![How to drill down. Budget: institutions, one institution, one application, its API keys. Model: models, one model, its services and tokens. Applications: applications, one application, its API keys.](../assets/drill-usage.svg)
 
-| Filter | Options |
-|---|---|
-| **Date range** | Today (default), Yesterday, Last 7 Days, Last 30 Days, Custom Range |
-| **Institution** | All institutions, or one. Adopter view only |
+## Good to know
 
-## What is counted
-
-- Requests made with an API key are counted.
-- Trying a service in the Playground is free and is not counted.
-- Requests refused before they reach a service, for example because of an invalid key or a used-up budget, are not counted.
+- Requests made with an API key are counted. Trying a service in the Playground is free and is not counted.
+- Requests refused before they reach a service are not counted, for example when a key is invalid or a budget is used up.
+- On a new platform, the dashboard stays empty until applications start sending requests.
 
 ---
 

@@ -2,81 +2,75 @@
 
 # Register a model
 
-You register a model by uploading a JSON file that describes it.
+You register a model by filling in a sample file and uploading it. AI4I Orchestrate checks the file and adds the model to the registry.
 
 | | |
 |---|---|
 | **Who** | Adopter Admin, Moderator |
 | **Where** | **Catalog > Models > Create Model** |
-| **Before you start** | The model is hosted, and you know its name, version, task type and license |
+| **Before you start** | The model is hosted and running |
+| **Result** | The model is in the registry as **Active** |
 
 ## Flow
 
-```mermaid
-flowchart TB
-  S([Start]) --> A[Open Catalog › Models]
-  A --> B[Click Create Model]
-  B --> C{Which kind<br/>of model?}
-  C -->|Speech, text or image| D[Download the NLP sample JSON]
-  C -->|Large language model| E[Download the LLM sample JSON]
-  D --> F[Fill in the model details]
-  E --> F
-  F --> G[Upload the file]
-  G --> H{File valid?}
-  H -->|No| I[Errors shown.<br/>Correct the file]:::bad
-  I --> G
-  H -->|Yes| J[Review and click Create Model]
-  J --> K{Accepted?}
-  K -->|No| L[Name and version already<br/>exist, or too many<br/>active versions]:::bad
-  L --> F
-  K -->|Yes| M[Model registered as Active]:::ok
-  M --> N([Next: create a service])
-  class S,N start
-  class A,B,D,E,F,G,J step
-  class C,H,K ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+![Register a model: open Create Model, download the sample file, fill it in and upload it, review it and create the model. AI4I Orchestrate checks the file, then the name and version.](../assets/flow-register-a-model.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
 
 ## Steps
 
 1. Open **Catalog > Models** and click **Create Model**.
-2. Choose the format and download its **Sample JSON**.
-3. Fill in your model's details in the file.
-4. Upload the file. If anything is wrong, the portal lists what to correct.
-5. Review the details, then click **Create Model**.
+2. Under **Upload Model Definition**, click **Sample JSON** for your kind of model.
+3. Fill in the model's details in the file and save it. Then click **Browse** and select the file.
+4. Check the details under **Review Model**, then click **Create Model**.
 
-The model appears in the list as **Active**.
+## Fields
 
-## Two formats
+![The Create Model panel: choose a format and download its sample, upload the JSON file, check the field requirements, review the model and create it.](../assets/screen-create-model.svg)
 
-| Format | Use it for | Specification | Served by |
-|---|---|---|---|
-| **NLP** | Translation, speech, OCR, entity recognition, language detection, diarization, transliteration | ULCA model specification | NVIDIA Triton |
-| **LLM** | Large language models | OpenAI specification | vLLM or another OpenAI-compatible server |
+*Illustration with sample data.*
 
-## Required details
+| # | On screen | What it does |
+|---|---|---|
+| 1 | **Upload Model Definition** | Gives you a sample file. Use **NLP** for translation, speech, OCR and similar models. Use **LLM** for large language models |
+| 2 | **Upload JSON File** | Takes your completed file. Only JSON files are accepted |
+| 3 | **Field requirements** | Lists the required fields and their rules |
+| 4 | **Review Model** | Shows the details that will be saved |
+
+**The two formats**
+
+| | NLP | LLM |
+|---|---|---|
+| **Specification** | ULCA | OpenAI |
+| **Served by** | NVIDIA Triton | vLLM, or another OpenAI-compatible server |
+
+**What the file must contain**
 
 | Detail | Rule |
 |---|---|
-| Name | 5-100 characters, no spaces |
-| Version | 1-20 characters. The name and version together must be new |
+| Name | 5-100 characters. Letters, numbers, hyphens and slashes, no spaces |
+| Version | 1-20 characters, for example v1 or v2.0 |
 | Description | 25-1000 characters |
 | Task type | One of the [supported types](../09-ai-ml-model-types/README.md) |
-| Domain | One or more from the list, such as General, Education or Healthcare |
-| License | From the list of supported licenses |
-| Training dataset | A description of the data used |
-| Submitter | The name of the person or organisation |
+| Domain, license, training data, submitter | As shown in the sample file |
+| Languages | Needed for translation and transliteration. Optional for others |
 
-Supported languages are optional. The sample file shows every field your format needs, including the ones specific to NLP or LLM models.
+## Good to know
 
-> [!IMPORTANT]
-> Check the details before you submit. A registered model cannot be edited in the portal. To correct one, register it again with a new version.
+- A registered model cannot be edited. To correct it, register it again with a new version.
+- If the same model runs on several machines, register it once. Then create one service for each machine.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| Errors after you upload the file | Open **Field requirements**, correct the file and upload it again |
+| The same name and version already exist | Use a new version |
+| Too many active versions | [Deprecate](model-status.md) an old version first. The usual limit is 5 active versions of one model |
+
+## Next
+
+[Create a tier](../03-tier-management/create-a-tier.md) if you do not have one yet, then [create a service](../04-service-management/create-a-service.md) for the model.
 
 ---
 

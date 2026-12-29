@@ -2,28 +2,43 @@
 
 # Service registry
 
-The service registry lists every service on the platform.
+The service registry lists every service on the platform, with its status and price.
 
 | | |
 |---|---|
 | **Who** | Adopter Admin, Moderator |
 | **Where** | **Catalog > Services** |
 
-![Layout of the service registry](../assets/service-registry.svg)
+## On screen
 
-## Find a service
+![Services Management, the service registry. A list of services with their task type, tiers, status, availability and actions.](../assets/screen-service-list.svg)
 
-- **Search** by service name.
-- **Filter** by status or task type.
-- Click a service to see its full configuration.
+*Illustration with sample data.*
 
-## Columns
+| # | On screen | What it does |
+|---|---|---|
+| 1 | **Search** | Finds a service by name |
+| 2 | **Status** and **Task Type** | Narrow the list |
+| 3 | **Columns** | Chooses which columns are shown, such as status, availability, Service ID, prices and publish date |
+| 4 | **Actions** | Edit, publish or unpublish, and delete |
 
-| Always shown | Turn on under **Columns** |
+Click a service to see its full configuration.
+
+## Availability
+
+| Shows | Meaning |
 |---|---|
-| Service Name, Task Type, Model Name, Tier, Actions | Status, Availability, Created At, Service ID, Input Price, Cached Input Price, Output Price, Published On |
+| **Online** | The model's endpoint is responding |
+| **Offline** | The model's endpoint is not responding |
+| A dash | Your deployment does not monitor this endpoint |
 
-**Availability** shows whether the model's endpoint is **Online** or **Offline**. It shows a dash when your deployment does not monitor that endpoint. Availability is for information only and does not stop requests.
+## Good to know
+
+Availability is for information. It does not publish or unpublish a service.
+
+## Next
+
+[Change a service's status](service-status.md) or [edit a service](edit-a-service.md).
 
 ---
 

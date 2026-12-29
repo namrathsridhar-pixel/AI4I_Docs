@@ -2,54 +2,44 @@
 
 # How access works
 
-Most rules in Orchestrate follow from one chain. Each step sets a limit for the step after it.
+Six building blocks decide who can use which model, how much and at what price. Each one sets a limit for the next.
 
-![The access chain from model to API key](../assets/access-chain.svg)
+![The six building blocks in order: model, tier and service are set by the Adopter Admin; the institution gets a tier and budget; the application and API key are created by the Institution Admin.](../assets/pic-access-chain.svg)
 
-| Step | What it is | What it controls |
+## The building blocks
+
+| Block | What it is | What it controls |
 |---|---|---|
-| **Model** | A hosted AI model registered on the platform | What can be offered |
-| **Tier** | A named set of usage limits | Monthly quota per task type, and the rate limit in requests per minute (RPM) |
-| **Service** | A model connected to its endpoint, with a price and one or more tiers | What can be called, and what it costs |
+| **Model** | An AI model registered on the platform | What can be offered |
+| **Tier** | A named set of usage limits | The monthly quota for each task type, and the rate limit |
+| **Service** | A model connected to the endpoint where it runs | The price, and which tiers can use it |
 | **Institution** | An organisation with one tier and one budget | Which services it can use, and its total spend |
 | **Application** | A solution built by the institution | Its share of the institution's budget |
-| **API key** | The credential an application uses | Its share of the application's budget, and the task types it can call |
+| **API key** | The credential an application sends with each request | Its share of the application's budget, and the task types it can call |
 
-## When can an API key call a service?
+## Three limits that work together
 
-All of these must be true:
+![Three separate limits. Rate limit: requests per minute, set on the tier. Quota: units per month for each task type, set on the tier. Budget: money, set on the institution.](../assets/pic-limits.svg)
 
-1. The service is **published**.
-2. The service is mapped to the **institution's tier**.
-3. The key has **permission** for the service's task type.
-4. The institution's budget period is current, and there is **budget** left.
-5. There is **quota** left this month for that task type.
+A request is refused as soon as any one of them is reached, even if the others still have room.
 
-```mermaid
-flowchart TB
-  A([Request with an API key]) --> B{Key active?}
-  B -->|No| X1[Refused]:::bad
-  B -->|Yes| C{Permission for<br/>the task type?}
-  C -->|No| X2[Refused]:::bad
-  C -->|Yes| D{Budget and<br/>quota left?}
-  D -->|No| X3[Refused]:::bad
-  D -->|Yes| E{Service published and<br/>in the tier?}
-  E -->|No| X4[Refused]:::bad
-  E -->|Yes| F([Service responds]):::ok
-  class A start
-  class B,C,D,E ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
+## What is checked on each request
 
-> [!NOTE]
-> Budget and quota are independent. Budget limits money and does not reset each month. Quota limits usage and resets on the 1st of each month.
+![What AI4I Orchestrate checks on each request, in order: the API key, the permission for the task type, the tier and budget period, the rate limit, budget and quota, and the service. If any check fails the request is refused with an error code.](../assets/flow-request-check.svg)
+
+*Each column shows who acts.*
+
+## Good to know
+
+- One model can have several services, for example one for each machine it runs on.
+- When the quota for one task type runs out, only that task type stops. The others keep working.
+- When the budget runs out, every request stops until the budget is increased.
+- The rate limit is set on the tier. Each API key has its own count, which starts again every minute. When it is reached, wait until the next minute and send the request again.
+
+## Next
+
+Continue with [Roles and menu](roles-and-menu.md), or go straight to [End-to-end setup](end-to-end-setup.md).
 
 ---
 
-← [Introduction](README.md) &nbsp;|&nbsp; [End-to-end setup](end-to-end-setup.md) →
+← [Introduction](README.md) &nbsp;|&nbsp; [Roles and menu](roles-and-menu.md) →

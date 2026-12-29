@@ -2,11 +2,11 @@
 
 # Alerts & Notifications
 
-Orchestrate sends emails when something changes or when a limit is getting close.
+AI4I Orchestrate sends emails when something changes or when a limit is close.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin configures. Institution Admin subscribes |
+| **Who** | Adopter Admin configures them. Institution Admin subscribes |
 | **Where** | **Govern > Alerts & Notifications** |
 
 ## Three kinds of message
@@ -14,20 +14,21 @@ Orchestrate sends emails when something changes or when a limit is getting close
 | Kind | Sent when | Example |
 |---|---|---|
 | **Notification** | Something happens | A tier is assigned |
-| **Metering alert** | Usage reaches a set percentage | 80% of the budget is spent |
-| **Monitoring alert** | Service performance crosses a limit | Too many requests are failing |
+| **Metering alert** | Use reaches a set percentage | 80% of the budget is spent |
+| **Monitoring alert** | A service performs worse than a set level | Too many requests are failing |
 
-## What do you want to do?
+## In this section
 
-| Task | Page |
+| Page | What it helps you do |
 |---|---|
-| See every message the platform can send | [Alert and notification catalogue](alert-catalogue.md) |
-| Choose thresholds, recipients and scope | [Configure](configure-alerts.md) |
-| Choose what your institution receives | [Subscribe](subscribe.md) |
-| Understand when emails are sent and repeated | [How emails are sent](delivery.md) |
+| [Alert and notification catalogue](alert-catalogue.md) | See every message the platform can send |
+| [Configure](configure-alerts.md) | Set thresholds, recipients and scope |
+| [Subscribe](subscribe.md) | Choose what your institution receives |
+| [How emails are sent](delivery.md) | Understand when an email is sent, and when it is repeated |
 
-> [!IMPORTANT]
-> Every alert threshold is **off** by default. No metering or monitoring alert is sent until the Adopter Admin turns at least one on.
+## Good to know
+
+Every alert threshold is **off** at first. No alert is sent until the Adopter Admin turns one on.
 
 ---
 

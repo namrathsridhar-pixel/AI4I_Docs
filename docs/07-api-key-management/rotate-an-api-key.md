@@ -2,60 +2,63 @@
 
 # Rotate an API key
 
-Rotating replaces a key with a new one. The old key keeps working for a grace period, so the application can switch without downtime.
-
-Rotate keys on a regular schedule, or if you think one has been exposed.
+Rotating replaces a key with a new one. The old key keeps working for a **grace period**, so the application can switch without stopping. Rotate keys on a regular schedule, or when you think one has been exposed.
 
 | | |
 |---|---|
 | **Who** | Institution Admin, Adopter Admin |
-| **Where** | **Manage > API Keys**, then the rotate icon |
+| **Where** | **Manage > API Keys**, then the **Rotate key** icon |
+| **Before you start** | The key is Active, and the application team is ready to switch |
+| **Result** | The application uses a new key, and the old one stops |
 
-## Flow
+## How it works
 
-```mermaid
-flowchart TB
-  S([Select an active key]) --> P{Is an earlier rotation<br/>still in its grace period?}
-  P -->|Yes| P1[Wait until it ends,<br/>or revoke the old key]:::warn
-  P -->|No| A[Choose a grace period]
-  A --> B[Click Rotate API Key]
-  B --> C[New key shown once.<br/>Copy and store it securely]
-  C --> D[Both keys work]:::ok
-  D --> E[Update the application<br/>to use the new key]
-  E --> F{Need more time,<br/>or finished early?}
-  F -->|More time| G[Extend grace period]
-  G --> E
-  F -->|Finished early| H[Revoke old key]
-  F -->|Neither| I[Grace period ends]
-  H --> J[Old key stops.<br/>New key keeps working]:::ok
-  I --> J
-  class S start
-  class A,B,C,E,G,H,I step
-  class P,F ask
-  classDef start fill:#ffffff,stroke:#111827,color:#111827
-  classDef step fill:#0B66E4,stroke:#0B4FB3,color:#ffffff
-  classDef ask fill:#FDEBA6,stroke:#A87C12,color:#111827
-  classDef ok fill:#2E9B4F,stroke:#1F7A3A,color:#ffffff
-  classDef warn fill:#B45309,stroke:#8A3F06,color:#ffffff
-  classDef bad fill:#CC2A26,stroke:#9B1F1C,color:#ffffff
-  classDef mute fill:#E5E7EB,stroke:#6B7280,color:#111827
-```
-
-## Grace period
-
-| | |
-|---|---|
-| **Options** | 1, 3, 7 or 14 days |
-| **Limit** | Cannot run past the key's own expiry date |
-| **To extend** | 24 hours, 48 hours, 7 days or a custom time |
-| **Reminders** | Institution Admins get an email 10, 5 and 1 days before the old key stops |
-
-## What stays the same
+![Key rotation timeline. Before rotation only the old key works. During the grace period both keys work. After it ends only the new key works.](../assets/pic-key-rotation.svg)
 
 The new key keeps the same application, budget, permissions and expiry date.
 
-> [!IMPORTANT]
-> Two actions sound alike. **Revoke old key** stops only the old key. **Revoke API key** stops both the old and the new key.
+## Flow
+
+![Rotate an API key. The Adopter Admin or Institution Admin chooses a grace period and gets a new key. The application team updates the application while both keys work. If more time is needed, the grace period is extended. When it ends, the old key stops.](../assets/flow-rotate-an-api-key.svg)
+
+*Each column shows who acts. The blue numbers match the steps below.*
+
+## Steps
+
+1. Click the **Rotate key** icon next to the key.
+2. Select a grace period and click **Rotate API Key**.
+3. Click **Copy**, store the new key safely, then click **I've saved the new key**.
+4. Update the application to use the new key before the grace period ends.
+
+## Fields
+
+![Two dialogs. Rotate: choose a grace period of 1, 3, 7 or 14 days. API Key Rotated: copy the new key, which is shown once.](../assets/screen-rotate-key.svg)
+
+*Illustration with sample data.*
+
+During the grace period, open the key's row in the list to see the new and the old key. These actions are then available:
+
+| Action | What it does |
+|---|---|
+| **Extend grace period** | Gives you 24 hours, 48 hours, 7 days or a time you choose |
+| **Revoke old key** | Stops only the old key, if you finish early |
+| **Revoke API key** | Stops **both** keys at once |
+
+## Good to know
+
+- The grace period cannot run past the key's own expiry date.
+- Institution Admins get a reminder by email 10, 5 and 1 days before the old key stops.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| The key cannot be rotated | It is already in a grace period. Wait until it ends, or revoke the old key |
+| The application fails after the grace period | It still uses the old key. Update it to use the new one |
+
+## Next
+
+Check that the application works with the new key in the [Logs Dashboard](../13-logs-dashboard/README.md).
 
 ---
 

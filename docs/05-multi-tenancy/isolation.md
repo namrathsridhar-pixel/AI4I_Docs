@@ -2,28 +2,35 @@
 
 # Isolation
 
-Institutions share the platform but not their data.
+Institutions share the same platform, but never each other's data.
 
-![What institutions share and what is kept separate](../assets/institution-isolation.svg)
+![Each institution has its own users, applications, API keys, budget, usage and logs. Models, services and tiers are shared across the platform.](../assets/pic-isolation.svg)
 
-| Kept separate for each institution | Shared across the platform |
+## What is separate and what is shared
+
+| Separate for each institution | Shared across the platform |
 |---|---|
 | Users | Models |
-| Applications | Services, for institutions whose tier includes them |
-| API keys | Tiers, which can be assigned to many institutions |
-| Budget and quota usage | |
+| Applications and API keys | Services, for institutions whose tier includes them |
+| Budget and quota use | Tiers, which can be assigned to many institutions |
 | Usage dashboard and logs | |
 
-## Who can see across institutions
+## Who sees what
 
-| Role | What they can see |
+| Role | Sees |
 |---|---|
-| Institution Admin | Their own institution only |
-| Moderator | Logs for all institutions |
-| Usage Viewer | The usage dashboard for all institutions |
-| Adopter Admin | Everything, for governance and support |
+| **Institution Admin** | Only their own institution |
+| **Moderator** | Request logs for all institutions |
+| **Usage Viewer** | Usage and spending for all institutions |
+| **Adopter Admin** | All institutions |
 
-An institution can call only the services mapped to its tier. Two institutions on the same tier have the same quota and rate limit, but each has its own budget and its own usage count.
+## Good to know
+
+Two institutions on the same tier have the same quota and rate limit. Each has its own budget, and its use is counted separately.
+
+## Next
+
+See how access is checked in [Resource-level access control](../08-rbac/resource-access.md).
 
 ---
 
