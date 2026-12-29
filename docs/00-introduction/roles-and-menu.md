@@ -11,7 +11,7 @@ AI4I Orchestrate has two levels of access. The adopter governs the platform, and
 | Role | Responsibility |
 |---|---|
 | **Adopter Admin** | Governs the platform for the adopter organisation. Registers models, creates tiers with quotas and rate limits, creates services and sets their pricing, publishes services, onboards institutions and assigns each a tier and budget, and manages day-to-day operations. Also monitors platform health, model performance, usage and budgets |
-| **Moderator** | Administers models and services for the adopter organisation, and reviews request logs across institutions |
+| **Moderator** | Manages models and services for the adopter organisation, and reviews request logs across institutions |
 | **Usage Viewer** | Reviews usage and spending across all institutions |
 | **Adopter User** | A member of the adopter organisation who can explore available models through the portal. The Adopter Admin adds the user, or users register themselves |
 | **Institution Admin** | The primary contact entered when an institution is onboarded. Creates applications and API keys for the institution, allocates its budget across applications and API keys, adds institution users, and tracks the institution's usage and spend |

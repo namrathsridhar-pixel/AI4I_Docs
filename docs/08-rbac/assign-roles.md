@@ -21,7 +21,7 @@ A role is assigned when a user is added and can be changed later.
 
 ## Process flow
 
-![Change a user role: edit the user, select the new role and save. The change is rejected if the institution would have no active Institution Admin.](../assets/flow-change-a-role.svg)
+![Change a user role: edit the user, select the new role and save. The change is not allowed if the institution would have no active Institution Admin.](../assets/flow-change-a-role.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -42,7 +42,7 @@ For users of the adopter organisation, the Adopter Admin can also open **Profile
 | # | Element | Description |
 |---|---|---|
 | 1 | **User** | Selects a user of the adopter organisation |
-| 2 | **Manage Roles** | Displays the available roles. Select a role and click **Save Changes** |
+| 2 | **Manage Roles** | Shows the available roles. Select a role and click **Save Changes** |
 
 ## Key points
 
@@ -53,7 +53,7 @@ For users of the adopter organisation, the Adopter Admin can also open **Profile
 
 | Issue | Resolution |
 |---|---|
-| The change is rejected | The institution would have no active Institution Admin. Assign the role to another user first |
+| The change is not allowed | The institution would have no active Institution Admin. Assign the role to another user first |
 | The user is not listed under **Profile > Roles** | The list contains only users of the adopter organisation. For other users, open the **Users** tab of their institution |
 
 ## Outcome and next step

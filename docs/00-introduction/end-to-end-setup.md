@@ -1,6 +1,6 @@
 [Home](../../README.md) › [Introduction](README.md) › End-to-end setup
 
-![Implementation path, step 2 of 6: Prepare the implementation.](../assets/strip-2.svg)
+![Implementation path, step 2 of 6: Plan and prepare.](../assets/strip-2.svg)
 
 # End-to-end setup
 
@@ -40,7 +40,7 @@ This procedure covers the complete sequence from a new platform to the first req
 
 | Issue | Resolution |
 |---|---|
-| **Create Service** is not displayed | Activate at least one tier (step 2) |
+| **Create Service** is not shown | Activate at least one tier (step 2) |
 | The institution remains in Pending Activation | The contact has not set a password. Resend the activation email (step 5). If email is not configured, see [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md#procedure) |
 | An API key cannot be created | Confirm that the institution has a tier and a current budget, and that the application has a budget allocation (steps 6 and 7) |
 

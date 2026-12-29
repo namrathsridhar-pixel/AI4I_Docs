@@ -30,7 +30,7 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 ## Key points
 
 - Each user has one role at a time.
-- The implementation team provides the first Adopter Admin account. The first Institution Admin is the contact specified when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
+- The implementation team provides the first Adopter Admin account. The first Institution Admin is the contact entered when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
 
 ## Next step
 

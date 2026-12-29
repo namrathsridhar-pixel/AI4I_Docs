@@ -14,7 +14,7 @@ The portal provides two illustrated onboarding guides, one for each administrato
 | State | Access |
 |---|---|
 | Not signed in | Links on the portal home page |
-| Signed in | **Onboarding guide** in the account menu at the top right |
+| Signed in | **Onboarding guide** in the menu in the top-right corner |
 
 ## Key points
 

@@ -7,7 +7,7 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 | | |
 |---|---|
 | **Objective** | Add an institution to the platform and activate its Institution Admin account. |
-| **Role** | Adopter Admin, followed by the institution contact |
+| **Role** | Adopter Admin, then the primary contact of the institution |
 | **Navigation** | **Manage > Institutions > Create Institution** |
 | **Prerequisites** | The name of the institution, and the name and email address of its primary contact, are available. A phone number is optional. |
 
@@ -19,9 +19,9 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 
 ## Procedure
 
-1. **Adopter Admin:** In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Click **Create Institution** to open the form. Enter the **Organisation**, **Contact Name** and **Email**, and add a **Phone Number** if available. Review the Terms of Service and Privacy Policy, select the agreement checkbox and click **Create Institution**. The institution appears in the list with **Pending Activation** status.
-2. **Institution contact:** Open the activation email from AI4I Orchestrate and click **Set Your Password**.
-3. **Institution contact:** Enter a password that meets the requirements shown. Enter it again in **Confirm Password**, then click **Set Password**. Once the password is set, click **Go to sign in**. A confirmation email includes the institution name and sign-in email address. Keep it for reference.
+1. **Adopter Admin:** In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Click **Create Institution** to open the form. Enter the institution name under **Organisation**, then the **Contact Name** and **Email**. Add a **Phone Number** if available. Review the Terms of Service and Privacy Policy, select the agreement checkbox and click **Create Institution**. The institution appears in the list with **Pending Activation** status.
+2. **Primary contact:** Open the activation email from AI4I Orchestrate and click **Set Your Password**.
+3. **Primary contact:** Enter a password that meets the requirements shown. Enter it again in **Confirm Password**, then click **Set Password**. Once the password is set, click **Go to sign in**. A confirmation email includes the institution name and sign-in email address. Keep it for reference.
 
 > [!NOTE]
 > The person entered as the contact becomes the default Institution Admin of the institution.
@@ -35,9 +35,9 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 
 *Illustrative screen with sample data.*
 
-| # | Field | Required | Validation rule |
+| # | Field | Required | Requirement |
 |---|---|---|---|
-| 1 | **Organisation** | Yes | 2-100 characters. Must be unique |
+| 1 | **Organisation** | Yes | The institution name. 2-100 characters. Must be unique |
 | 2 | **Contact Name** | Yes | 2-80 characters. The contact becomes the first Institution Admin |
 | 3 | **Email** | Yes | Must be unique across the platform |
 | 4 | **Phone Number** | No | Include the country code |
@@ -54,7 +54,7 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 |---|---|
 | The activation link has expired | Click **Resend verification email** next to the institution. The contact can also request a new link on the expired page. The previous link becomes invalid |
 | The email address is incorrect | While the institution is in Pending Activation, edit it and select **Correct email**. A new activation link is sent |
-| The email address is rejected | The address is registered to another user. Enter a different address |
+| An error is shown for the email address | The address is registered to another user. Enter a different address |
 
 ## Outcome and next step
 

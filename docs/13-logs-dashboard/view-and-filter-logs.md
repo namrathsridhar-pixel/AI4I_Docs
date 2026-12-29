@@ -28,7 +28,7 @@ The request list can be searched and filtered by time, institution, task type, s
 | # | Element | Description |
 |---|---|---|
 | 1 | Request totals | Total, successful and failed requests in the selected period |
-| 2 | **Search**, **Institution**, **Task Type**, **Status** | Filter the list. **Institution** is displayed to the Adopter Admin and Moderator |
+| 2 | **Search**, **Institution**, **Task Type**, **Status** | Filter the list. **Institution** is shown to the Adopter Admin and Moderator |
 | 3 | **Time range** | Last 1 hour, 24 hours, 7 days or 30 days, or a custom start and end time |
 | 4 | **Auto-refresh** | Loads new requests automatically |
 
@@ -36,7 +36,7 @@ The request list can be searched and filtered by time, institution, task type, s
 
 ## Columns
 
-| Displayed by default | Available under **Columns** |
+| Shown by default | Available under **Columns** |
 |---|---|
 | Status, Timestamp, Task Type, URL, Institution | Status Code, Error, Model, Latency, Application, End User, Metadata, Method |
 
@@ -44,7 +44,7 @@ The request list can be searched and filtered by time, institution, task type, s
 
 - The default time range is the last 30 minutes.
 - For chat requests, applications can send **end user** and **metadata** values. Both values are searchable.
-- A request that is not listed may have been rejected before it reached a service. Review the [response code](../08-rbac/resource-access.md#response-codes-for-rejected-requests) received by the application.
+- A request that is not listed may have been blocked before it reached a service. Review the [response code](../08-rbac/resource-access.md#response-codes-for-blocked-requests) received by the application.
 
 ## Outcome and next step
 

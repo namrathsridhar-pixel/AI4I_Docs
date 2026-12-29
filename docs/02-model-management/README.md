@@ -1,6 +1,6 @@
 [Home](../../README.md) › Model Management
 
-![Implementation path, step 3 of 6: Configure the AI service catalogue.](../assets/strip-3.svg)
+![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
 
 # Model Management
 
@@ -20,8 +20,8 @@ The model registry contains every AI model available on the platform. A model mu
 | Page | Purpose |
 |---|---|
 | [Register a model](register-a-model.md) | Add a model to the registry |
-| [View models](view-models.md) | Locate a model and review its details |
-| [Model versioning](model-versioning.md) | Release a new version without service interruption |
+| [View models](view-models.md) | Find a model and review its details |
+| [Model versioning](model-versioning.md) | Release a new version without downtime |
 | [Model status](model-status.md) | Deprecate or activate a model |
 
 ## Key points

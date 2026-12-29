@@ -1,6 +1,6 @@
 [Home](../../README.md) › AI/ML Model types
 
-![Implementation path, step 3 of 6: Configure the AI service catalogue.](../assets/strip-3.svg)
+![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
 
 # AI/ML Model types
 
@@ -51,7 +51,7 @@ LLM and speech services are also available in the OpenAI API format. An existing
 
 ## Next step
 
-[Register a model](../02-model-management/register-a-model.md), or evaluate a service in the [Playground](../14-orchestrate-portal/playground.md).
+[Register a model](../02-model-management/register-a-model.md), or test a service in the [Playground](../14-orchestrate-portal/playground.md).
 
 ---
 

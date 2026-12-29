@@ -44,8 +44,8 @@ Two preconfigured Grafana dashboards report the health of the platform and its s
 
 | Issue | Resolution |
 |---|---|
-| Sign-in is rejected | Grafana uses separate credentials. Contact the implementation team |
-| A dashboard displays no data | Select a longer time range. If no data is displayed, contact the implementation team |
+| An error is shown at sign-in | Grafana uses separate credentials. Contact the implementation team |
+| A dashboard shows no data | Select a longer time range. If no data is shown, contact the implementation team |
 
 ## Outcome and next step
 

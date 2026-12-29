@@ -1,6 +1,6 @@
 [Home](../../README.md) › [Introduction](README.md) › Readiness checklist
 
-![Implementation path, step 2 of 6: Prepare the implementation.](../assets/strip-2.svg)
+![Implementation path, step 2 of 6: Plan and prepare.](../assets/strip-2.svg)
 
 # Readiness checklist
 

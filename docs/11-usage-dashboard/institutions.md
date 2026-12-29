@@ -29,7 +29,7 @@ The **Institution** tab reports request volume, success rate and quota usage.
 | 1 | Request metrics | Total, successful and failed requests, and average requests per second |
 | 2 | **Usage Concentration** | The 10 or 25 institutions with the highest request volume |
 
-**Request Volume & Health** displays successful and failed requests over the selected period. To review one institution, select it in the **Institution** filter.
+**Request Volume & Health** shows successful and failed requests over the selected period. To review one institution, select it in the **Institution** filter.
 
 ## Institution view
 

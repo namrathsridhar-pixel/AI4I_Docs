@@ -32,7 +32,7 @@ An institution requires a tier and a budget before its applications can use any 
 
 *Illustrative screen with sample data.*
 
-| # | Field | Required | Validation rule |
+| # | Field | Required | Requirement |
 |---|---|---|---|
 | 1 | **Tier** | Yes | One active tier |
 | 2 | **Budget** | Yes | Total amount in rupees for the budget period. Must be greater than 0 |
@@ -59,7 +59,7 @@ Click **Manage Tier** next to the institution.
 | Issue | Resolution |
 |---|---|
 | The tier is not listed | The tier is not Active. [Activate it](../03-tier-management/tier-status.md) first |
-| **Budget expired** is displayed | The budget period has ended, and requests are rejected. Extend the end date, then increase the budget if required |
+| **Budget expired** is shown | The budget period has ended, and requests are blocked. Extend the end date, then increase the budget if required |
 | Applications cannot access a service | Confirm that the tier includes the published service |
 
 ## Outcome and next step

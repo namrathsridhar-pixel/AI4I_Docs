@@ -8,7 +8,7 @@ The profile contains the account details of a user, the password settings and th
 |---|---|
 | **Objective** | Update profile details, or delete an account. |
 | **Role** | All users with a personal account |
-| **Navigation** | Account menu at the top right, **Profile** |
+| **Navigation** | Menu in the top-right corner, **Profile** |
 | **Prerequisites** | The user is signed in. |
 
 ## Account details
@@ -17,7 +17,7 @@ The profile contains the account details of a user, the password settings and th
 
 *Illustrative screen with sample data.*
 
-Click **Edit** to update the full name, phone number or timezone. The timezone determines the display of dates and times. The username and email address cannot be changed.
+Click **Edit** to update the full name, phone number or timezone. The timezone determines the format of dates and times. The username and email address cannot be changed.
 
 ## Process flow
 

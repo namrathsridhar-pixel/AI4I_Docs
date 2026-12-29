@@ -1,6 +1,6 @@
 [Home](../../README.md) › Alerts & Notifications
 
-![Implementation path, step 6 of 6: Monitor and govern.](../assets/strip-6.svg)
+![Implementation path, step 6 of 6: Monitor and track.](../assets/strip-6.svg)
 
 # Alerts & Notifications
 

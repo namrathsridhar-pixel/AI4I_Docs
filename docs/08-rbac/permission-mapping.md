@@ -33,7 +33,7 @@ The following tables define the permissions of each role. **All** refers to ever
 | Configure alerts and notifications | Yes | - | - | - | - |
 | Subscribe to optional notifications | - | - | - | Own | - |
 
-## Service evaluation in the portal
+## Try It Now in the portal
 
 | Role | Available services |
 |---|---|

@@ -1,6 +1,6 @@
 [Home](../../README.md) › Applications
 
-![Implementation path, step 5 of 6: Enable applications.](../assets/strip-5.svg)
+![Implementation path, step 5 of 6: Onboard applications.](../assets/strip-5.svg)
 
 # Applications
 

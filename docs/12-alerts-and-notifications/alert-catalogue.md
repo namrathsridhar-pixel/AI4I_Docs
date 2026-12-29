@@ -35,7 +35,7 @@ The catalogue lists every alert and notification. The entries are predefined. Sc
 
 | Alert | Default thresholds | Metric |
 |---|---|---|
-| **4xx Error Rate** | 1%, 5%, 10% | Requests rejected because of a client error |
+| **4xx Error Rate** | 1%, 5%, 10% | Requests that failed because of an error in the request |
 | **5xx Error Rate** | 1%, 5%, 10% | Requests failed because of a platform or model error |
 | **P50 Latency** | 1s, 2s, 5s | Response time within which 50% of requests are completed |
 | **P95 Latency** | 2s, 5s, 10s | Response time within which 95% of requests are completed |

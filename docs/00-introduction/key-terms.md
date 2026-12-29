@@ -20,7 +20,7 @@ The following terms are used throughout this documentation.
 | **Application** | A solution built by an institution to use models through an API key. An institution can register one or more applications |
 | **API key** | A credential an institution creates for an application to authenticate its requests to models. Each key belongs to one application and receives an allocation from that application's budget |
 | **Key rotation** | Replacing an API key with a new one while keeping its application, budget, permissions and expiry. The old key keeps working for a selected grace period, so applications can switch over without downtime |
-| **Service fallback** | A secondary service set for an application. If the primary service is unavailable, requests from every API key of that application are sent to the fallback service |
+| **Service fallback** | A backup service set for an application. If the primary service is unavailable, requests from every API key of that application are sent to the fallback service |
 
 ## Models and services
 
@@ -29,7 +29,7 @@ The following terms are used throughout this documentation.
 | **Model** | An AI model hosted by the adopter and registered on the platform |
 | **Model task type** | The type of task a model performs, such as translation or speech recognition |
 | **Service** | A registered model hosted on a specific machine and made available through the endpoint of that machine, with its own pricing and the tiers allowed to use it. A model can have more than one service |
-| **Endpoint** | The network address at which a model is hosted |
+| **Endpoint** | The address where a model is hosted on a specific machine |
 
 ## Limits and pricing
 
@@ -54,7 +54,7 @@ The following terms are used throughout this documentation.
 
 - Quota is an infrastructure protection mechanism. It ensures that no single institution exhausts platform capacity.
 - Quota limits total monthly usage. The rate limit controls how quickly requests are sent.
-- AI4I Orchestrate calculates charges only. Invoicing and payment collection happen outside AI4I Orchestrate.
+- AI4I Orchestrate calculates spend only. Invoicing and payment collection happen outside AI4I Orchestrate.
 
 ## Next step
 

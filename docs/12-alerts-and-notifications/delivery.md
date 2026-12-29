@@ -2,7 +2,7 @@
 
 # Email delivery rules
 
-AI4I Orchestrate evaluates each event and threshold before it sends an email. This prevents duplicate messages.
+AI4I Orchestrate checks each event and threshold before it sends an email, so that the same alert is not sent twice.
 
 ![How emails are sent: when an event occurs or a threshold is reached, AI4I Orchestrate confirms that the alert has not already been sent, identifies the recipients and sends the email.](../assets/flow-how-emails-are-sent.svg)
 
@@ -18,12 +18,12 @@ An alert is sent once for each threshold. It is sent again only under the follow
 | **Budget** | The budget amount or its effective dates change |
 | **Monitoring** | A higher threshold is reached, or the metric recovers and exceeds the threshold again after at least 30 minutes |
 
-## Evaluation of monitoring alerts
+## How monitoring alerts are checked
 
 | Parameter | Default value |
 |---|---|
-| Evaluation frequency | Every minute, for each service |
-| Evaluation period | Last 5 minutes |
+| Frequency | Every minute, for each service |
+| Period | Last 5 minutes |
 | Minimum number of requests in the period | 20 |
 
 ## Key points

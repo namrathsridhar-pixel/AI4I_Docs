@@ -2,7 +2,7 @@
 
 # Anonymous access
 
-Prospective users can evaluate the platform before they create a personal account, either as a visitor or as a guest.
+Users can explore the platform before they create a personal account, either as a visitor or as a guest.
 
 | | |
 |---|---|

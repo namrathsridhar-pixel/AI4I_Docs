@@ -2,18 +2,18 @@
 
 # Playground
 
-The Playground enables users to evaluate AI services in the browser without development effort. For the User role, the menu item is **Explore**.
+The Playground allows users to explore and test available models in the browser. For the User role, the menu item is **Explore**.
 
 | | |
 |---|---|
-| **Objective** | Explore the available model task types and evaluate a service directly in the portal. |
+| **Objective** | Explore the available model task types and try a service directly in the portal. |
 | **Role** | Adopter Admin, Moderator, Institution Admin, User, Guest |
 | **Navigation** | **Playground**, or **Try > Explore** |
 | **Prerequisites** | At least one service is published. |
 
 ## Process flow
 
-![Evaluate a service in the Playground: select a task type and a service, provide the input and run it.](../assets/flow-try-a-service.svg)
+![Test a service in the Playground: select a task type and a service, provide the input and run it.](../assets/flow-try-a-service.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -39,10 +39,10 @@ The following example uses a large language model.
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **LLM Service** | Selects the service to evaluate |
+| 1 | **LLM Service** | Selects the service to test |
 | 2 | **Source Language** and **Target Language** | Define the languages |
 | 3 | **Source Text** | Accepts the input text. Click **Translate** to submit it |
-| 4 | Result | Displays the output, word count and response time |
+| 4 | Result | Shows the output, word count and response time |
 
 ## Input limits
 
@@ -54,7 +54,7 @@ The following example uses a large language model.
 
 ## Key points
 
-- Playground requests are free of charge. They do not consume budget and are excluded from the Usage Dashboard.
+- Playground requests do not use any budget and are not counted in the Usage Dashboard.
 - Text results can be copied. Speech output and transcripts can be downloaded.
 - These input limits apply to the Playground only, not to API requests.
 
@@ -62,15 +62,15 @@ The following example uses a large language model.
 
 | Issue | Resolution |
 |---|---|
-| **Sign in required** is displayed | The service requires a signed-in user. [Sign in](authentication.md) first |
+| **Sign in required** is shown | The service requires a signed-in user. [Sign in](authentication.md) first |
 | No service is listed | No service of this task type is published |
-| The input is rejected | The input exceeds a limit. Reduce the text length or file size |
+| An error is shown for the input | The input exceeds a limit. Reduce the text length or file size |
 
 ## Outcome and next step
 
 | | |
 |---|---|
-| **Outcome** | The output of the selected service is displayed and can be reviewed in the portal. |
+| **Outcome** | The output of the selected service is shown and can be reviewed in the portal. |
 | **Next** | To integrate the service into an application, continue to [Create an API key](../07-api-key-management/create-an-api-key.md). |
 
 ---

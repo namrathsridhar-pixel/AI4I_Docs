@@ -13,13 +13,13 @@ Key rotation replaces an API key with a new one, for example on a regular securi
 
 ## How it works
 
-![Key rotation timeline. Before rotation, only the old key is valid. During the grace period, both keys are valid. After the grace period, only the new key is valid.](../assets/pic-key-rotation.svg)
+![Key rotation timeline. Before rotation, only the old key works. During the grace period, both keys work. After the grace period, only the new key works.](../assets/pic-key-rotation.svg)
 
-The new key retains the application, budget, permissions and expiry date of the previous key.
+The new key keeps the application, budget, permissions and expiry date of the previous key.
 
 ## Process flow
 
-![Rotate an API key. The Adopter Admin or Institution Admin selects a grace period and receives a new key. The application team updates the application while both keys are valid. If required, the grace period is extended. When it ends, the old key expires.](../assets/flow-rotate-an-api-key.svg)
+![Rotate an API key. The Adopter Admin or Institution Admin selects a grace period and receives a new key. The application team updates the application while both keys work. If required, the grace period is extended. When it ends, the old key stops.](../assets/flow-rotate-an-api-key.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -27,7 +27,7 @@ The new key retains the application, budget, permissions and expiry date of the 
 
 1. In API Key Management, find the key and click the **Rotate key** icon in its **Actions** column.
 2. In the **Rotate** dialog, select a **Grace period**: 1 day, 3 days, 7 days or 14 days. The old key keeps working for this period, then it stops. Click **Rotate API Key**.
-3. Copy the new key and store it securely. It is displayed only once. The dialog also shows the date and time until which the old key keeps working. Click **I've saved the new key** to close the dialog.
+3. Copy the new key and store it securely. It is shown only once. The dialog also shows the date and time until which the old key keeps working. Click **I've saved the new key** to close the dialog.
 4. Update the application to use the new key before the grace period ends.
 
 > [!IMPORTANT]
@@ -39,13 +39,13 @@ The new key retains the application, budget, permissions and expiry date of the 
 
 *Illustrative screen with sample data.*
 
-During the grace period, expand the key in the list to display the new and the old key. The following actions are available:
+During the grace period, expand the key in the list to see the new and the old key. The following actions are available:
 
 | Action | Result |
 |---|---|
 | **Extend grace period** | Extends the validity of the old key by 24 hours, 48 hours, 7 days or a custom duration |
-| **Revoke old key** | Invalidates the old key only |
-| **Revoke API key** | Invalidates **both** keys immediately |
+| **Revoke old key** | Stops only the old key |
+| **Revoke API key** | Stops **both** the old and the new key immediately |
 
 ## Key points
 
@@ -57,7 +57,7 @@ During the grace period, expand the key in the list to display the new and the o
 | Issue | Resolution |
 |---|---|
 | The key cannot be rotated | A grace period is already in progress. Wait until it ends, or revoke the old key |
-| Requests are rejected after the grace period | The application still uses the old key. Update it with the new key |
+| Requests are blocked after the grace period | The application still uses the old key. Update it with the new key |
 
 ## Outcome and next step
 

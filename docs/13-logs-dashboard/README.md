@@ -1,6 +1,6 @@
 [Home](../../README.md) › Logs Dashboard
 
-![Implementation path, step 6 of 6: Monitor and govern.](../assets/strip-6.svg)
+![Implementation path, step 6 of 6: Monitor and track.](../assets/strip-6.svg)
 
 # Logs Dashboard
 
@@ -21,13 +21,13 @@ The Logs Dashboard lists the requests processed by each service, with the comple
 
 | Page | Purpose |
 |---|---|
-| [View and filter logs](view-and-filter-logs.md) | Locate a request |
+| [View and filter logs](view-and-filter-logs.md) | Find a request |
 | [View traces](view-traces.md) | Analyse the status and duration of each processing stage |
 
 ## Key points
 
 - The Usage Dashboard reports totals and trends. The Logs Dashboard reports individual requests.
-- Requests rejected before they reach a service are not listed, for example when the API key is invalid or the budget is exhausted. The application receives a [response code](../08-rbac/resource-access.md#response-codes-for-rejected-requests).
+- Requests blocked before they reach a service are not listed, for example when the API key is invalid or the budget is exhausted. The application receives a [response code](../08-rbac/resource-access.md#response-codes-for-blocked-requests).
 
 ---
 

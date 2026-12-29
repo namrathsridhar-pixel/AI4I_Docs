@@ -69,7 +69,7 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 | Issue | Resolution |
 |---|---|
 | Alerts are not received | Confirm that at least one threshold is enabled. For monitoring alerts, confirm that a recipient is also selected |
-| A threshold value is rejected | The value is a duplicate or outside the permitted range |
+| An error is shown for a threshold value | The value is a duplicate or outside the allowed range |
 
 ## Outcome and next step
 

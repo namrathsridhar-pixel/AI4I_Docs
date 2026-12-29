@@ -13,13 +13,13 @@ An Institution Admin manages the optional alerts and notifications of the instit
 
 ## Process flow
 
-![Subscribe: locate an item, subscribe if it is optional, add recipients and submit.](../assets/flow-subscribe.svg)
+![Subscribe: find an item, subscribe if it is optional, add recipients and submit.](../assets/flow-subscribe.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
-1. Open **Govern > Alerts & Notifications** and locate the item.
+1. Open **Govern > Alerts & Notifications** and find the item.
 2. If the item is optional, click **Subscribe** to receive it.
 3. Under **Also Notify In Your Org**, add recipients if required.
 4. Click **Submit**.
@@ -34,7 +34,7 @@ An Institution Admin manages the optional alerts and notifications of the instit
 |---|---|---|
 | 1 | **My emails** | Subscribes or unsubscribes. Mandatory items cannot be unsubscribed |
 | 2 | **Also Notify In Your Org** | Adds other active users of the institution as recipients |
-| 3 | **Threshold Values** | Displays the thresholds defined by the Adopter Admin |
+| 3 | **Threshold Values** | Shows the thresholds defined by the Adopter Admin |
 
 ## Key points
 

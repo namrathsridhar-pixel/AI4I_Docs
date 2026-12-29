@@ -17,9 +17,9 @@ The service registry lists every service on the platform, with its task type, ti
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **Search** | Locates a service by name |
+| 1 | **Search** | Finds a service by name |
 | 2 | **Status** and **Task Type** | Filter the list |
-| 3 | **Columns** | Selects the columns to display: status, availability, Service ID, prices, creation date and publication date |
+| 3 | **Columns** | Selects the columns to see: status, availability, Service ID, prices, creation date and publication date |
 | 4 | **Actions** | Edits, publishes, unpublishes or deletes a service |
 
 Select a service to view its complete configuration.

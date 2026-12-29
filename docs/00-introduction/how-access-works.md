@@ -2,7 +2,7 @@
 
 # How access works
 
-Six components determine which institution can use which model, in what quantity and at what price. Each component sets a limit for the next.
+Six components define which models an institution can use, how much it can use and at what price. Each component works within the limits of the one before it.
 
 ![The six building blocks in order: model, tier and service are configured by the Adopter Admin; the institution is assigned a tier and budget; the application and API key are created by the Institution Admin.](../assets/pic-access-chain.svg)
 
@@ -12,30 +12,30 @@ Six components determine which institution can use which model, in what quantity
 |---|---|---|
 | **Model** | An AI model registered on the platform | Model availability |
 | **Tier** | A named set of usage limits | Monthly quota for each task type, and rate limit |
-| **Service** | A registered model connected to its endpoint | Price, and the tiers permitted to use it |
+| **Service** | A registered model connected to its endpoint | Price, and the tiers allowed to use it |
 | **Institution** | An organisation with one tier and one budget | Accessible services and total spending |
 | **Application** | A solution built by the institution | Budget allocation within the institution |
-| **API key** | The credential an application sends with each request | Budget allocation within the application, and permitted task types |
+| **API key** | The credential an application sends with each request | Budget allocation within the application, and allowed task types |
 
 ## Usage limits
 
 ![Three separate limits. Rate limit: requests per minute, set on the tier. Quota: units per month for each task type, set on the tier. Budget: amount in rupees, set on the institution.](../assets/pic-limits.svg)
 
-The three limits are independent. A request is rejected when any one of them is reached.
+The three limits are independent. A request is blocked when any one of them is reached.
 
 ## Request validation
 
 AI4I Orchestrate validates each API request in the following order.
 
-![What AI4I Orchestrate checks on each request, in order: the API key, the permission for the task type, the tier and budget period, the rate limit, budget and quota, and the service. If any check fails, the request is rejected with an error code.](../assets/flow-request-check.svg)
+![What AI4I Orchestrate checks on each request, in order: the API key, the permission for the task type, the tier and budget period, the rate limit, budget and quota, and the service. If any check fails, the request is blocked with an error code.](../assets/flow-request-check.svg)
 
 *Each column identifies who performs the action.*
 
 ## Key points
 
 - A model can have multiple services, for example one for each machine on which it is hosted.
-- When the quota for a task type is exhausted, only requests for that task type are rejected. Other task types remain available.
-- When the institution's budget is exhausted, all requests are rejected until the budget is increased.
+- When the quota for a task type is exhausted, only requests for that task type are blocked. Other task types remain available.
+- When the institution's budget is exhausted, all requests are blocked until the budget is increased.
 - The rate limit is defined on the tier. It is counted separately for each API key and resets every minute.
 
 ## Next step

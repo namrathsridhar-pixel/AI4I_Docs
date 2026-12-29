@@ -13,7 +13,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 ## Process flow
 
-![Edit an API key: locate the key, select the required action, update the values and save. The key value does not change.](../assets/flow-edit-an-api-key.svg)
+![Edit an API key: find the key, select the required action, update the values and save. The key value does not change.](../assets/flow-edit-an-api-key.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -28,7 +28,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 ## Field reference
 
-| Setting | Action | Validation rule |
+| Setting | Action | Requirement |
 |---|---|---|
 | Name or permissions | **Update key** | At least one permission is required |
 | Budget of one key | **Edit budget** | Cannot be lower than the amount already spent |
@@ -53,7 +53,7 @@ Select the application and enter the new percentage under **Allocation** for eac
 | Issue | Resolution |
 |---|---|
 | The actions are disabled | The key is expired or revoked. Create a new key |
-| The budget is rejected | The value is outside the **Allowed range** displayed in the dialog |
+| An error is shown for the budget | The value is outside the **Allowed range** shown in the dialog |
 
 ## Outcome and next step
 

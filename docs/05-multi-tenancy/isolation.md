@@ -2,7 +2,7 @@
 
 # Isolation
 
-Institutions share the platform infrastructure. Their data is separated, and no institution can access the data of another.
+Institutions share the platform infrastructure, but not their data. No institution can see the data of another institution.
 
 ![Each institution has its own users, applications, API keys, budget, usage and logs. Models, services and tiers are shared across the platform.](../assets/pic-isolation.svg)
 

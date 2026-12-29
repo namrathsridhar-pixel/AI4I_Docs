@@ -2,18 +2,18 @@
 
 # Model versioning
 
-A new version is registered with the **same model name** and a **new version identifier**. Both versions can operate in parallel while applications migrate.
+A new version is registered with the **same model name** and a **new version identifier**. Both versions can be used while applications switch over.
 
 | | |
 |---|---|
-| **Objective** | Release a new version of a model, migrate applications to it and deprecate the earlier version. |
+| **Objective** | Release a new version of a model, switch applications to it and deprecate the earlier version. |
 | **Role** | Adopter Admin. A Moderator can register and deprecate versions |
 | **Navigation** | **Catalog > Models** and **Catalog > Services** |
 | **Prerequisites** | The new version is hosted and running on your infrastructure. |
 
 ## Process flow
 
-![Release a new version. The Adopter Admin registers it with the same name and publishes a service for it. The application team migrates to the new Service ID. When all applications have migrated, the Adopter Admin unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
+![Release a new version. The Adopter Admin registers it with the same name and publishes a service for it. The application team switches to the new Service ID. When all applications have switched, the Adopter Admin unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -21,8 +21,8 @@ A new version is registered with the **same model name** and a **new version ide
 
 1. [Register](register-a-model.md) the new version with the same model name.
 2. [Create and publish a service](../04-service-management/create-a-service.md) for the new version.
-3. Provide the new Service ID to the application teams for migration.
-4. When all applications have migrated, [unpublish](../04-service-management/service-status.md) the services of the earlier version.
+3. Share the new Service ID with the application teams, so that they can switch their applications.
+4. When all applications have switched, [unpublish](../04-service-management/service-status.md) the services of the earlier version.
 5. [Deprecate](model-status.md) the earlier version.
 
 ## Key points
@@ -34,7 +34,7 @@ A new version is registered with the **same model name** and a **new version ide
 
 | Issue | Resolution |
 |---|---|
-| The version is rejected | The version is already registered, or the limit of active versions is reached. Specify a new version, or deprecate an earlier one |
+| An error is shown for the version | The version is already registered, or the limit of active versions is reached. Enter a new version, or deprecate an earlier one |
 | It is unclear whether the earlier version is in use | Review the requests for its services in the [Model tab](../11-usage-dashboard/model.md) of the Usage Dashboard |
 
 ## Outcome and next step

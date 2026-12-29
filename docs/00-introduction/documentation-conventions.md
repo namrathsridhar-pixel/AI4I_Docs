@@ -14,7 +14,7 @@ Every page follows the same structure, and every flowchart uses the same notatio
 | **Prerequisites** | The conditions that must be met before the task starts |
 | **Process flow** | A flowchart of the task, including validation and exceptions |
 | **Procedure** | The numbered steps |
-| **Field reference** | Each field, whether it is required, and its validation rule |
+| **Field reference** | Each field, whether it is required, and what it accepts |
 | **Troubleshooting** | Common issues and their resolution |
 | **Outcome and Next** | The result of the completed task, and the page to continue with |
 
@@ -26,7 +26,7 @@ Each column identifies who performs the action. The numbers correspond to the st
 
 ## Colour coding
 
-![Implementation path, step 3 of 6: Configure the AI service catalogue.](../assets/strip-3.svg)
+![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
 
 Each step of the implementation path has its own colour. The flowcharts and screens of a section use the colour of its step. The strip at the top of a section shows the current step.
 

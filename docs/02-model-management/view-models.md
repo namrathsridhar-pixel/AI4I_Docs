@@ -2,7 +2,7 @@
 
 # View models
 
-The model list displays every registered model with its version, status, task type and provider.
+The model list shows every registered model with its version, status, task type and provider.
 
 | | |
 |---|---|
@@ -28,9 +28,9 @@ The model list displays every registered model with its version, status, task ty
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **Search** | Locates a model by name |
+| 1 | **Search** | Finds a model by name |
 | 2 | **Status** and **Task type** | Filter the list |
-| 3 | **Columns** | Selects the columns to display |
+| 3 | **Columns** | Selects the columns to see |
 | 4 | **Actions** | Deprecates or activates a model. **NA** indicates that the model has no service |
 
 Select a model to view its complete details.

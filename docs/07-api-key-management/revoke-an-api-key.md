@@ -2,7 +2,7 @@
 
 # Revoke an API key
 
-Revocation invalidates an API key immediately and permanently. Use it when access must be terminated without delay.
+Revoking a key stops it immediately and permanently. The unused budget of the key returns to the application.
 
 | | |
 |---|---|
@@ -13,7 +13,7 @@ Revocation invalidates an API key immediately and permanently. Use it when acces
 
 ## Process flow
 
-![Revoke an API key: click Revoke key, review its budget and confirm. The key is rejected immediately and the unused budget is returned to the application.](../assets/flow-revoke-an-api-key.svg)
+![Revoke an API key: click Revoke key, review its budget and confirm. The key immediately stops authenticating requests, and the unused budget returns to the application.](../assets/flow-revoke-an-api-key.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -42,7 +42,7 @@ Revocation invalidates an API key immediately and permanently. Use it when acces
 | Issue | Resolution |
 |---|---|
 | The application still requires access | [Create a new key](create-an-api-key.md) and update the application |
-| The key must be replaced without interruption | [Rotate the key](rotate-an-api-key.md) instead |
+| The key must be replaced without downtime | [Rotate the key](rotate-an-api-key.md) instead |
 
 ## Outcome and next step
 

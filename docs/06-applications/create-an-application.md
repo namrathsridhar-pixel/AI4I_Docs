@@ -33,7 +33,7 @@ Register an application so that it can receive API keys and a budget allocation.
 
 *Illustrative screen with sample data.*
 
-| # | Field | Required | Validation rule |
+| # | Field | Required | Requirement |
 |---|---|---|---|
 | 1 | **Application name** | Yes | Up to 255 characters. Must be unique within the institution. Not case-sensitive |
 | 2 | **Description** | No | Up to 500 characters |
@@ -49,8 +49,8 @@ Register an application so that it can receive API keys and a budget allocation.
 
 | Issue | Resolution |
 |---|---|
-| The application name is rejected | Another application in the institution uses this name. Enter a unique name |
-| The budget allocation is rejected | The value exceeds the unallocated budget of the institution. Enter a lower percentage, or reduce the allocation of another application |
+| An error is shown for the application name | Another application in the institution uses this name. Enter a unique name |
+| An error is shown for the budget allocation | The value exceeds the unallocated budget of the institution. Enter a lower percentage, or reduce the allocation of another application |
 
 ## Outcome and next step
 

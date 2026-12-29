@@ -1,10 +1,10 @@
 [Home](../../README.md) › API Key Management
 
-![Implementation path, step 5 of 6: Enable applications.](../assets/strip-5.svg)
+![Implementation path, step 5 of 6: Onboard applications.](../assets/strip-5.svg)
 
 # API Key Management
 
-An API key authenticates an application and authorises its access to AI services. Each key defines the permitted task types, the budget and the expiry.
+An API key is a credential that an application uses to authenticate its requests to models. Each key belongs to one application and has its own permissions, budget allocation and expiry.
 
 | | |
 |---|---|
@@ -19,16 +19,16 @@ An API key authenticates an application and authorises its access to AI services
 |---|---|
 | **Active** | The key can authenticate requests |
 | **Inactive** | The key has expired, or its institution is suspended |
-| **Revoked** | The key is permanently invalid |
+| **Revoked** | The key is permanently stopped and cannot be reactivated |
 
 ## In this section
 
 | Page | Purpose |
 |---|---|
-| [Create an API key](create-an-api-key.md) | Authorise an application to access AI services |
+| [Create an API key](create-an-api-key.md) | Give an application access to models |
 | [Edit an API key](edit-an-api-key.md) | Update the name, permissions or budget |
-| [Rotate an API key](rotate-an-api-key.md) | Replace a key without interrupting the application |
-| [Revoke an API key](revoke-an-api-key.md) | Permanently invalidate a key |
+| [Rotate an API key](rotate-an-api-key.md) | Replace a key without downtime |
+| [Revoke an API key](revoke-an-api-key.md) | Stop a key permanently |
 
 ## API key list
 
@@ -40,7 +40,7 @@ Search by key name, or filter by application, permission or status. Key values a
 
 ## Key points
 
-Create a separate key for each client of an application, for example the website and the mobile application. Usage, budget and access can then be controlled separately for each client.
+Use a separate key for each part of an application, such as Web App and Mobile App. Usage, budget and access can then be managed separately for each one.
 
 ---
 

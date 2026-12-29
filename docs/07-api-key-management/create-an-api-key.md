@@ -26,7 +26,7 @@ An API key is the credential that an application uses to authenticate its reques
 5. Click **Copy** and store the new API key securely before you close the panel.
 
 > [!IMPORTANT]
-> The full API key is displayed only once and cannot be retrieved later. If it is lost, [rotate the key](rotate-an-api-key.md) to issue a new one.
+> The full API key is shown only once and cannot be retrieved later. If it is lost, [rotate the key](rotate-an-api-key.md) to issue a new one.
 
 > [!NOTE]
 > Use a **Key Name** that identifies its purpose, such as Web App or Mobile App for two keys under one application. Each key belongs to the application selected when it is created and cannot be reassigned to another application.
@@ -37,11 +37,11 @@ An API key is the credential that an application uses to authenticate its reques
 
 *Illustrative screen with sample data.*
 
-| # | Field | Required | Validation rule |
+| # | Field | Required | Requirement |
 |---|---|---|---|
 | 1 | **Key Name** | Yes | Up to 100 characters. Use a name that identifies the purpose of the key |
 | 2 | **Application** | Yes | Cannot be changed after creation |
-| 3 | **Permissions** | Yes, at least one | Permitted task types, such as LLM or ASR |
+| 3 | **Permissions** | Yes, at least one | Allowed task types, such as LLM or ASR |
 | 4 | **Budget Allocation** | Yes | Percentage of the application's budget. Must be greater than 0% |
 | 5 | **Expiry (Days)** | Yes | 1-365 |
 
@@ -56,7 +56,7 @@ An API key is the credential that an application uses to authenticate its reques
 |---|---|
 | The application has no budget | [Allocate a budget](../06-applications/edit-an-application.md) to the application first |
 | The institution has no tier, or its budget period has ended | Request the [assignment or extension](../05-multi-tenancy/assign-tier-and-budget.md) from the Adopter Admin |
-| The budget allocation is rejected | The value exceeds the unallocated budget of the application. Enter a lower percentage |
+| An error is shown for the budget allocation | The value exceeds the unallocated budget of the application. Enter a lower percentage |
 | The key was not saved | [Rotate the key](rotate-an-api-key.md) to obtain a new one |
 
 ## Information for the application team

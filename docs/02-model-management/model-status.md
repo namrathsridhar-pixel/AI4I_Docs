@@ -2,7 +2,7 @@
 
 # Model status
 
-A model is either **Active** or **Deprecated**. Deprecate a model to withdraw it from use in new services.
+A model is either **Active** or **Deprecated**. A deprecated model cannot be selected for new services.
 
 | | |
 |---|---|
@@ -30,7 +30,7 @@ A model is either **Active** or **Deprecated**. Deprecate a model to withdraw it
 
 ## Process flow
 
-![Deprecate a model: locate it, confirm that none of its services is published, turn off its toggle and confirm.](../assets/flow-deprecate-a-model.svg)
+![Deprecate a model: find it, confirm that none of its services is published, turn off its toggle and confirm.](../assets/flow-deprecate-a-model.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -48,7 +48,7 @@ To reactivate a deprecated model, click the **Activate model** toggle next to it
 ## Key points
 
 - After activation, the services of the model remain unpublished until they are published again.
-- A model without services displays **NA** instead of a toggle. It is not available to institutions.
+- A model without services shows **NA** instead of a toggle. It is not available to institutions.
 
 ## Troubleshooting
 

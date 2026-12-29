@@ -34,7 +34,7 @@ The **Budget** tab reports allocated, spent and remaining amounts, and identifie
 | 3 | **Spending Activity** | Total spending, daily average and highest day | Yes |
 | 4 | **Budget Utilisation** | One row for each institution, application or API key | **Spend in Period** column only |
 
-Select an institution to display its applications, and an application to display its API keys. For an Institution Admin, the report starts at application level.
+Select an institution to see its applications, and an application to see its API keys. For an Institution Admin, the report starts at application level.
 
 ## Budget status
 
@@ -47,7 +47,7 @@ Select an institution to display its applications, and an application to display
 
 ## Key points
 
-- If spending exceeds the budget, **Overspent by** displays the excess amount.
+- If spending exceeds the budget, **Overspent by** shows the excess amount.
 - The 80% threshold is the default value.
 
 ## Outcome and next step

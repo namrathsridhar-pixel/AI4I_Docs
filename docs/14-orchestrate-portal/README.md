@@ -2,7 +2,7 @@
 
 # Orchestrate Portal
 
-The portal is the single interface for configuring, governing, evaluating and monitoring AI services on AI4I Orchestrate.
+The portal is where adopters and institutions set up, manage, test and monitor the use of AI models on AI4I Orchestrate.
 
 ![Four stages in the portal: onboard and configure, access and control, explore and evaluate, integrate and operate.](../assets/pic-portal-journey.svg)
 
@@ -20,7 +20,7 @@ The portal is the single interface for configuring, governing, evaluating and mo
 | Task | Reference |
 |---|---|
 | Sign up, sign in and sign out | [Authentication](authentication.md) |
-| Evaluate the platform without a personal account | [Anonymous access](anonymous-access.md) |
+| Explore the platform without a personal account | [Anonymous access](anonymous-access.md) |
 | Reset or change a password | [Password management](password-management.md) |
 | Update user details or delete an account | [Profile](profile.md) |
 | Manage users and roles | [RBAC](../08-rbac/README.md) |
@@ -30,7 +30,7 @@ The portal is the single interface for configuring, governing, evaluating and mo
 
 | Task | Reference |
 |---|---|
-| Evaluate a service in the browser | [Playground](playground.md) |
+| Test a service in the browser | [Playground](playground.md) |
 
 ## 4. Integrate and operate
 

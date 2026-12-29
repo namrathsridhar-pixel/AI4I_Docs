@@ -1,6 +1,6 @@
 [Home](../../README.md) › Usage Dashboard
 
-![Implementation path, step 6 of 6: Monitor and govern.](../assets/strip-6.svg)
+![Implementation path, step 6 of 6: Monitor and track.](../assets/strip-6.svg)
 
 # Usage Dashboard
 
@@ -17,9 +17,9 @@ The Usage Dashboard reports platform usage, request performance and budget consu
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **Platform Overview** | Platform-wide indicators. Displayed to the Adopter Admin and Usage Viewer |
+| 1 | **Platform Overview** | Platform-wide indicators. Shown to the Adopter Admin and Usage Viewer |
 | 2 | Date range | Reporting period: Today, Yesterday, Last 7 Days, Last 30 Days or Custom Range |
-| 3 | **Institution** | Filters the data by institution. Displayed to the Adopter Admin and Usage Viewer |
+| 3 | **Institution** | Filters the data by institution. Shown to the Adopter Admin and Usage Viewer |
 | 4 | Tabs | Detailed reports by institution, model, budget and application |
 
 ## In this section
@@ -41,8 +41,8 @@ Select a name in a table to open the next level of detail.
 ## Key points
 
 - Only requests authenticated with an API key are counted. Playground requests are excluded.
-- Requests rejected before they reach a service are excluded, for example when the API key is invalid or the budget is exhausted.
-- On a new platform, the dashboard displays no data until applications send requests.
+- Requests blocked before they reach a service are excluded, for example when the API key is invalid or the budget is exhausted.
+- On a new platform, the dashboard shows no data until applications send requests.
 
 ---
 

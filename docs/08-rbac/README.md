@@ -4,7 +4,7 @@
 
 # RBAC
 
-Role-based access control (RBAC) determines the pages, actions and data available to each user. Each user has one role, and each role has a predefined set of permissions.
+Role-based access control (RBAC) defines what each user can see and do in the portal. Each user has one role, and each role has a predefined set of permissions.
 
 | | |
 |---|---|

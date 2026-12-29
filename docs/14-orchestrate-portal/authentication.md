@@ -56,11 +56,11 @@ Institution users do not sign up. The Institution Admin account is created when 
 
 ## Sign out
 
-Open the account menu at the top right and click **Sign out**. This ends the user's sessions on all devices.
+Open the menu in the top-right corner and click **Sign out**. This ends the user's sessions on all devices.
 
 ## Key points
 
-- Concurrent sessions on multiple devices are permitted.
+- Concurrent sessions on multiple devices are allowed.
 - A session ends after a fixed duration, or when the browser is closed.
 - If a Google account uses the same email address as an existing account, both methods open the same account.
 
@@ -68,7 +68,7 @@ Open the account menu at the top right and click **Sign out**. This ends the use
 
 | Issue | Resolution |
 |---|---|
-| Sign-in is rejected | Verify the credentials. If they are correct, the account or institution may be suspended. Contact the Adopter Admin or Institution Admin |
+| An error is shown at sign-in | Verify the credentials. If they are correct, the account or institution may be suspended. Contact the Adopter Admin or Institution Admin |
 | The email address is already registered | Sign in with the existing account, or reset the password |
 | The verification link has expired | On the page that opens, click **Resend verification email** |
 

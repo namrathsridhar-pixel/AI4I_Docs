@@ -29,13 +29,13 @@ Users with an email and password account can reset a forgotten password or chang
 |---|---|
 | Length | 8-64 characters |
 | Mandatory characters | At least one uppercase letter, one lowercase letter, one number and one special character |
-| Not permitted | Spaces |
+| Not allowed | Spaces |
 
 Each requirement turns green when it is met.
 
 ## Change the current password
 
-1. Open the account menu at the top right and click **Profile**.
+1. Open the menu in the top-right corner and click **Profile**.
 2. Select the **Change Password** tab.
 3. Enter the current password, then enter and confirm the new password.
 4. Click **Update Password**.
@@ -51,8 +51,8 @@ Each requirement turns green when it is met.
 | Issue | Resolution |
 |---|---|
 | The reset link has expired | Repeat step 1 to request a new link |
-| The email is not received | Verify the address and check the spam folder. For security, the portal displays the same message for registered and unregistered addresses |
-| The new password is rejected | The password does not meet all requirements. When you change a password, it must also differ from the current one |
+| The email is not received | Verify the address and check the spam folder. For security, the portal shows the same message for registered and unregistered addresses |
+| An error is shown for the new password | The password does not meet all requirements. When you change a password, it must also differ from the current one |
 
 ## Outcome and next step
 

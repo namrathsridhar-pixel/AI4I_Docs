@@ -2,7 +2,7 @@
 
 # Edit a service
 
-A service can be edited while it is published. Institutions retain access during the update.
+A service can be edited while it is published. Institutions keep access during the update.
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@ A service can be edited while it is published. Institutions retain access during
 3. Click **Save Changes**.
 
 > [!NOTE]
-> A price change applies from the moment it is saved. Earlier requests keep the old price, later requests use the new price, and past charges are never recalculated.
+> A price change applies from the moment it is saved. Earlier requests keep the old price, later requests use the new price, and past spend is never recalculated.
 
 ## Field reference
 
@@ -36,13 +36,13 @@ A service can be edited while it is published. Institutions retain access during
 
 | Change | Effective |
 |---|---|
-| Price | Immediately. Earlier requests retain the previous price and are not recalculated |
+| Price | Immediately. Earlier requests keep the previous price and are not recalculated |
 | Tiers | From the next request. Institutions on an unmapped tier lose access |
 | Endpoint | From the next request, after verification |
 
 ## Key points
 
-If the authentication token field is left empty, the saved token is retained.
+If the authentication token field is left empty, the saved token is kept.
 
 ## Troubleshooting
 

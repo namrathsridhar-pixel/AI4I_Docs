@@ -36,7 +36,7 @@ To view the details of an application, click the application in the list. The de
 | 1 | **Allocated** | Current allocation of the application |
 | 2 | **Consumed** | Amount spent to date |
 | 3 | **Remaining (Institution)** | Unallocated budget of the institution |
-| 4 | **Allowed range** | Minimum and maximum permitted values |
+| 4 | **Allowed range** | Minimum and maximum allowed values |
 | 5 | **New allocation** | New percentage. The corresponding amount is calculated automatically |
 
 ## Key points

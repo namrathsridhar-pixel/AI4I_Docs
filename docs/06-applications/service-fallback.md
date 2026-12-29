@@ -33,7 +33,7 @@ No change is required in the application. It continues to call the primary servi
 4. Click **Save changes**. You can save only when every fallback has both a primary and a fallback service selected.
 
 > [!NOTE]
-> If the fallback service uses a different model from the primary service, the dialog displays “Different model. Output may differ when used.” Select a fallback whose output is acceptable for the application. With the same model, the output stays consistent.
+> If the fallback service uses a different model from the primary service, the dialog shows “Different model. Output may differ when used.” Select a fallback whose output is acceptable for the application. With the same model, the output stays consistent.
 
 ## Field reference
 
@@ -44,7 +44,7 @@ No change is required in the application. It continues to call the primary servi
 | # | Element | Description |
 |---|---|---|
 | 1 | **Primary service** | The service that the application calls |
-| 2 | **Fallback service** | The secondary service. Must be published, mapped to the same tier and of the same task type |
+| 2 | **Fallback service** | The backup service. Must be published, mapped to the same tier and of the same task type |
 | 3 | **Add fallback** | Adds a fallback for another primary service. **Remove** deletes a fallback |
 
 ## Fallback conditions

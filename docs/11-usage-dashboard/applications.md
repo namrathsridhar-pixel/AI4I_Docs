@@ -34,7 +34,7 @@ The **Applications** tab reports the activity, request health and fallback usage
 
 ## Application details
 
-Select an application to display the following reports.
+Select an application to see the following reports.
 
 | Report | Content |
 |---|---|

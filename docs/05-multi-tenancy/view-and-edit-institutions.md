@@ -17,7 +17,7 @@ The Adopter Admin has access to all institutions. An Institution Admin has view-
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **Search** | Locates an institution by name or ID |
+| 1 | **Search** | Finds an institution by name or ID |
 | 2 | **Status** and **Tier** | Filter the list, including institutions without a tier |
 | 3 | **Edit** | Updates the institution details |
 | 4 | **Assign Tier** or **Manage Tier** | Assigns or changes the [tier and budget](assign-tier-and-budget.md) |
@@ -31,7 +31,7 @@ Select an institution to open its **Overview**, **Users** and **Applications** t
 
 *Illustrative screen with sample data.*
 
-The **My Institution** tab displays the contact, tier, budget, rate limit and monthly quotas. To request a different tier or a larger budget, contact the Adopter Admin.
+The **My Institution** tab shows the contact, tier, budget, rate limit and monthly quotas. To request a different tier or a larger budget, contact the Adopter Admin.
 
 ## Editable details
 

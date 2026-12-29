@@ -20,7 +20,7 @@ One AI4I Orchestrate instance serves multiple organisations. Each organisation i
 | Page | Purpose |
 |---|---|
 | [Onboard an institution](onboard-an-institution.md) | Create an institution and its first Institution Admin |
-| [View and edit institutions](view-and-edit-institutions.md) | Locate an institution and update its details |
+| [View and edit institutions](view-and-edit-institutions.md) | Find an institution and update its details |
 | [Institution status](institution-status.md) | Suspend, deactivate or activate an institution |
 | [Institution users](institution-users.md) | Add users and manage their access |
 | [Isolation](isolation.md) | Understand the separation of data between institutions |
@@ -29,7 +29,7 @@ One AI4I Orchestrate instance serves multiple organisations. Each organisation i
 
 ## Key points
 
-The adopter has its own organisation on the platform, displayed as *default organisation*. It contains the adopter's users and self-registered users, and is always active.
+The adopter has its own organisation on the platform, shown as *default organisation*. It contains the adopter's users and self-registered users, and is always active.
 
 ---
 

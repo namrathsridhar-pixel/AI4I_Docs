@@ -1,10 +1,10 @@
 [Home](../../README.md) › Service Management
 
-![Implementation path, step 3 of 6: Configure the AI service catalogue.](../assets/strip-3.svg)
+![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
 
 # Service Management
 
-A service makes a registered model available to institutions. It connects the model to its endpoint, defines the price and specifies the permitted tiers.
+A service makes a registered model available to institutions. It connects the model to its endpoint, defines the price and specifies the allowed tiers.
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@ A service makes a registered model available to institutions. It connects the mo
 | Page | Purpose |
 |---|---|
 | [Create a service](create-a-service.md) | Offer a model to institutions at a defined price |
-| [Service registry](service-registry.md) | Locate a service and review its configuration |
+| [Service registry](service-registry.md) | Find a service and review its configuration |
 | [Service status](service-status.md) | Publish, unpublish or delete a service |
 | [Edit a service](edit-a-service.md) | Update the endpoint, price or tiers |
 

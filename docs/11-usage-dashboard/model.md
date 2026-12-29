@@ -37,8 +37,8 @@ An Institution Admin also sees **Total Models** and **Active Models**.
 
 ## Key points
 
-- Consumption is displayed in the native unit of the task type, such as tokens or characters.
-- Expand an LLM row to display input, cached input and output tokens.
+- Consumption is shown in the native unit of the task type, such as tokens or characters.
+- Expand an LLM row to see input, cached input and output tokens.
 - Use the **Task Type** filter to limit the table to specific task types.
 
 ## Outcome and next step

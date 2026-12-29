@@ -2,7 +2,7 @@
 
 # Tier status
 
-A tier must be **Active** before it can be mapped to a service or assigned to an institution. Deactivate a tier to withdraw it from use.
+A tier must be **Active** before it can be mapped to a service or assigned to an institution. A tier that is no longer offered can be deactivated and then deleted.
 
 | | |
 |---|---|
@@ -17,12 +17,12 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 |---|---|---|
 | **Inactive** | No | Created and not yet activated |
 | **Active** | Yes | Available for services and institutions |
-| **Deactivated** | No | Withdrawn from use. Can be activated again or deleted |
+| **Deactivated** | No | No longer in use. Can be activated again or deleted |
 | **Deleted** | No | Permanently removed |
 
 ## Status transitions
 
-![Tier status: a new tier is Inactive. Activate makes it Active. It can be deactivated when nothing uses it, then activated again or deleted.](../assets/state-tier.svg)
+![Tier status: a new tier is Inactive. Activate makes it Active. It can be deactivated when it is not mapped or assigned, then activated again or deleted.](../assets/state-tier.svg)
 
 | From | To | Condition |
 |---|---|---|

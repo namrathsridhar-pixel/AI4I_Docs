@@ -30,7 +30,7 @@ Tiers allow the adopter to share its infrastructure fairly. Each tier gives an i
 
 *Illustrative screen with sample data.*
 
-| # | Field | Required | Validation rule |
+| # | Field | Required | Requirement |
 |---|---|---|---|
 | 1 | **Tier Name** | Yes | 2-100 characters. Must be unique |
 | 2 | **Description** | No | Intended audience of the tier |
@@ -49,7 +49,7 @@ Tiers allow the adopter to share its infrastructure fairly. Each tier gives an i
 
 | Issue | Resolution |
 |---|---|
-| The tier name is rejected | Another tier uses this name. Enter a unique name |
+| An error is shown for the tier name | Another tier uses this name. Enter a unique name |
 | The tier is not available for services or institutions | The tier is Inactive. Activate it (step 4) |
 
 ## Outcome and next step

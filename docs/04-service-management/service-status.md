@@ -27,7 +27,7 @@ A service is either **Unpublished** or **Published**. Institutions can use a ser
 |---|---|---|
 | New | Unpublished | The service is created |
 | Unpublished | Published | The service is published, and its model is Active |
-| Published | Unpublished | The service is unpublished. New requests are rejected immediately |
+| Published | Unpublished | The service is unpublished. New requests are blocked immediately |
 | Unpublished | Deleted | The service is deleted |
 
 To publish or unpublish a service, click the corresponding icon in the **Actions** column, then click **Confirm**.

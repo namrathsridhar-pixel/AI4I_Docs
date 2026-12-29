@@ -21,7 +21,7 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 1. In the left navigation, under **Catalog**, click **Models** to open Model Management. Click **Create Model** to open the form.
 2. Under **Upload Model Definition**, find the template for the model type and click its **Sample JSON** button: the NLP template (ULCA spec) for NLP models, or the LLM template (OpenAI spec) for LLMs.
-3. Enter the required model information in the downloaded JSON file and save it. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. The platform checks the file against the required schema and displays an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
+3. Enter the required model information in the downloaded JSON file and save it. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. The platform checks the file against the required schema and shows an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
 4. Review the model details shown under **Review Model**, such as the model name, version and task type. Then click **Create Model**.
 
 > [!NOTE]
@@ -37,8 +37,8 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 |---|---|---|
 | 1 | **Upload Model Definition** | Provides the JSON template. Select **LLM** for large language models and **NLP** for all other task types |
 | 2 | **Upload JSON File** | Accepts the completed file. JSON format only |
-| 3 | **Field requirements** | Lists the required fields and their validation rules |
-| 4 | **Review Model** | Displays the validated details before submission |
+| 3 | **Field requirements** | Shows which fields are required |
+| 4 | **Review Model** | Shows the validated details before submission |
 
 **Model categories**
 
@@ -49,13 +49,13 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 **File contents**
 
-| Field | Validation rule |
+| Field | Requirement |
 |---|---|
-| Name | 5-100 characters. Letters, numbers, hyphens and forward slashes. Spaces are not permitted |
+| Name | 5-100 characters. Letters, numbers, hyphens and forward slashes. Spaces are not allowed |
 | Version | 1-20 characters, for example v1 or v2.0 |
 | Description | 25-1000 characters |
 | Task type | One of the [supported task types](../09-ai-ml-model-types/README.md) |
-| Domain, license, training data, submitter | Required. Permitted values are listed in the template |
+| Domain, license, training data, submitter | Required. Allowed values are listed in the template |
 | Languages | Required for translation and transliteration. Optional for other task types |
 
 ## Key points
@@ -66,8 +66,8 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 | Issue | Resolution |
 |---|---|
-| Validation errors are displayed after the upload | Review **Field requirements**, correct the file and upload it again |
-| The name and version are already registered | Specify a new version |
+| Validation errors are shown after the upload | Review **Field requirements**, correct the file and upload it again |
+| The name and version are already registered | Enter a new version |
 | The limit of active versions is reached | [Deprecate](model-status.md) an earlier version. The default limit is five active versions for each model |
 
 ## Outcome and next step
