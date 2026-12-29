@@ -55,7 +55,7 @@ This page lists the issues described in this documentation, grouped by section. 
 | The activation link has expired | [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md#troubleshooting) |
 | The email address is incorrect | [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md#troubleshooting) |
 | An error is shown for the email address | [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md#troubleshooting) |
-| The **Deactivate** or **Activate** button is disabled | [Institution status](../05-multi-tenancy/institution-status.md#troubleshooting) |
+| The **Suspend**, **Deactivate** or **Activate** button is disabled | [Institution status](../05-multi-tenancy/institution-status.md#troubleshooting) |
 | **Activate** is not available for a deactivated institution | [Institution status](../05-multi-tenancy/institution-status.md#troubleshooting) |
 | Applications cannot connect after activation | [Institution status](../05-multi-tenancy/institution-status.md#troubleshooting) |
 | An error is shown for the email address | [Institution users](../05-multi-tenancy/institution-users.md#troubleshooting) |

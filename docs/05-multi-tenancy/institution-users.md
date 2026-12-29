@@ -60,7 +60,7 @@ The username is created from the email address and can be changed later. When th
 
 The Admin adds users of the adopter organisation in the same way: open **Manage > Institutions**, select *default organisation* and open the **Users** tab. The available roles are Admin, Moderator, Usage Viewer and User. In this organisation, the **Registration Method** column and filter show whether a user signed up (**Self-registration**) or was added by the Admin (**Admin registration**).
 
-Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign-up). They are assigned the User role by default, and the Admin can [change it later](../08-rbac/assign-roles.md).
+Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign-up). They always have the **User** role, and it cannot be changed. If a person needs another role, the Admin adds them with **Add User**, using an email address that is not registered yet.
 
 ## Manage users
 

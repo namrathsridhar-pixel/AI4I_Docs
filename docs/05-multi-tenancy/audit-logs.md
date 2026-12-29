@@ -16,7 +16,7 @@ The audit log records changes to the status of every institution on the platform
 | Institution | Department of Agriculture |
 | Previous status | Active |
 | New status | Suspended |
-| Reason, if entered | Agreement renewal pending |
+| Reason | Agreement renewal pending |
 | Changed by | User ID of the person who made the change |
 | Date and time | 15 Jan 2027, 10:42 |
 

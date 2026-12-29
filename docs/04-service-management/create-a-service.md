@@ -16,7 +16,7 @@ A service is a registered model hosted on a specific machine and made available 
 | Condition | If it is not met |
 |---|---|
 | The model is **Active** | The model is not listed under **Model Name** |
-| At least one tier is **Active** | **Create Service** is not shown |
+| At least one tier is **Active** | **Create Service** is not shown. The Admin creates and activates a tier first. A Moderator can then create the service, but cannot create tiers |
 | The tier has a quota for the model task type of the service | Requests for this task type are blocked for institutions on the tier |
 | The platform can reach the endpoint and receives a valid response to its test request | An error is shown, and the service is not saved. By default, private and internal addresses are not accepted. If the models run on a private network, ask the implementation team to allow them |
 | The Service ID and the Service Name are unique, also among deleted services | An error is shown, and the service is not saved |
@@ -31,7 +31,7 @@ A service is a registered model hosted on a specific machine and made available 
 
 1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click **Create Service** to open the form.
 2. Select the **Task Type**, such as LLM or NMT, and the **Model Name**. The **Model ID** and **Model Submission Date** are filled in automatically. The list does not show versions, so check the **Model ID** if the model has more than one version.
-3. The **Service ID** starts with the model name, which is filled in automatically. Complete it with the machine name or other details that identify this service, then enter a **Service Description**. For task types other than LLM, also enter a **Service Name**. Enter the **Endpoint** where the model is hosted, for example `https://host.example/v1/completions`. The endpoint is required for every model task type, including NLP. If the endpoint requires authentication, also enter its **Authentication Token**. Otherwise, leave the token blank. Add a **Hardware Description**, such as NVIDIA: RTX 3090.
+3. The **Service ID** starts with the model name, which is filled in automatically. Complete it with the machine name or other details that identify this service, then enter a **Service Description**. For task types other than LLM, also enter a **Service Name**. Enter the **Endpoint** where the model is hosted. For LLM, enter only the address and port of the model server, for example `https://host.example:8000`, because the platform adds the path. For every other task type, enter the full URL, for example `https://host.example:8000/v2/models/sample/infer`. The endpoint is required for every model task type, including NLP. If the endpoint requires authentication, also enter its **Authentication Token**. Otherwise, leave the token blank. Add a **Hardware Description**, such as NVIDIA: RTX 3090.
 4. The **Unit Type** is filled in automatically for the selected task type, such as tokens for LLM or characters for NMT. Select the **Unit Size**. For LLM services, enter the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for that unit size. All three prices are required and can be zero. For other task types, enter the **Price per unit size**. The default **Currency** is INR. Under **Tier**, select at least one tier that should have access to the service. Select tiers that have a quota for this model task type.
 5. Click **Create Service**. The platform tests the endpoint before it saves the service.
 6. In Services Management, click the publish icon next to the new service, then click **Confirm** in the confirmation dialog.
@@ -51,7 +51,7 @@ A service is a registered model hosted on a specific machine and made available 
 | 2 | **Model Name** | Yes | Lists active models only. The Model ID and submission date are completed automatically |
 | 3 | **Service ID** | Yes | Prefilled with the model name. Complete it with the machine name or another identifier. 5-255 characters: letters, numbers, hyphens and forward slashes. Underscores are allowed except for LLM. For LLM, the maximum is 100 characters. Must be unique. Cannot be changed after creation |
 | 4 | **Service Description** | No | 25-1000 characters |
-| 5 | **Endpoint** | Yes | The endpoint where the model is hosted, for example `https://host.example/v1/completions`. Required for every model task type, including NLP |
+| 5 | **Endpoint** | Yes | Required for every task type. Starts with `http://` or `https://`.<br/>**LLM:** address and port only, for example `https://host.example:8000`. The platform adds `/v1/chat/completions`.<br/>**Other task types (NLP):** the full URL, for example `https://host.example:8000/v2/models/sample/infer` |
 | 6 | **Authentication Token** | No | Required only if the endpoint requires authentication. Otherwise, leave it blank |
 | 7 | **Hardware Description** | No | 5-100 characters, for example NVIDIA: RTX 3090 |
 | 8 | **Unit Type** | Automatic | Determined by the task type, for example tokens for LLM and characters for NMT |
@@ -81,7 +81,7 @@ A translation service is priced at ₹20 for each 1M characters.
 | Issue | Resolution |
 |---|---|
 | **Create Service** is not shown | No tier is active. The Admin [activates a tier](../03-tier-management/create-a-tier.md) first |
-| An error is shown for the endpoint | Check that the platform can reach the endpoint where the model is hosted. If the endpoint requires authentication, enter the token |
+| An error is shown for the endpoint | For LLM, enter only the address and port, without a path. Check that the platform can reach the endpoint where the model is hosted. If the endpoint requires authentication, enter the token |
 | An error is shown for the Service ID | The Service ID is already in use. The Service ID of a deleted service cannot be reused |
 | The model is not listed | The model is Deprecated, or belongs to another task type |
 

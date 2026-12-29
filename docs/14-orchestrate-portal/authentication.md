@@ -44,7 +44,7 @@ Users sign in with an email address and password, or with Google single sign-on 
 
 ## Sign up
 
-![Sign up: enter the account details, open the link in the verification email, and sign in. New accounts are assigned the User role, which the Admin can change later.](../assets/flow-sign-up.svg)
+![Sign up: enter the account details, open the link in the verification email, and sign in. New accounts have the User role, which cannot be changed.](../assets/flow-sign-up.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -52,7 +52,7 @@ Users sign in with an email address and password, or with Google single sign-on 
 2. Accept the Terms of Service and Privacy Policy and click **Sign Up**.
 3. Open the link in the verification email. The link can be used once and is valid for 48 hours by default.
 
-New accounts are assigned the **User** role. The Admin can [change it later](../08-rbac/assign-roles.md).
+New accounts have the **User** role, which cannot be changed. If a person needs another role, the Admin [adds them as a user](../05-multi-tenancy/institution-users.md#add-adopter-users) instead.
 
 Institution users do not sign up. The Institution Admin account is created when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md), and the Institution Admin [adds the other users](../05-multi-tenancy/institution-users.md).
 

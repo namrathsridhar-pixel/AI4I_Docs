@@ -2,7 +2,7 @@
 
 # User and role assignment
 
-A role is assigned when a user is added and can be changed later.
+A role is assigned when a user is added by an administrator, and can be changed later. The role of a self-registered user is always **User** and cannot be changed.
 
 | | |
 |---|---|
@@ -26,6 +26,7 @@ A role is assigned when a user is added and can be changed later.
 | To remove the Institution Admin role from a user: another Institution Admin is active | The change is not allowed. Assign the role to another user first |
 | To remove the Institution Admin role from a user: the user is not the primary contact | The change is not allowed. The Admin clicks **Change contact** in the [institution details](../05-multi-tenancy/view-and-edit-institutions.md#editable-details) and selects another Institution Admin first |
 | To remove the Admin role from a user: another Admin is active | The change is not allowed. Assign the role to another user of the adopter organisation first |
+| The user was added by an administrator, and did not sign up | The role cannot be changed. Self-registered users always have the User role |
 | The user belongs to the organisation for which the role is available | The role is not listed. See the table above |
 
 ## Process flow
@@ -56,7 +57,7 @@ For users of the adopter organisation, the Admin can also open **Profile > Roles
 ## Key points
 
 - When the role of an institution user changes, the user is signed out and must sign in again. An adopter user is not signed out, and the new role applies within 60 minutes.
-- Self-registered users are assigned the User role by default. The Admin can change it later.
+- Self-registered users stay in the **User** role. For another role, the Admin adds the person as a new user with an email address that is not registered yet.
 
 ## Troubleshooting
 
