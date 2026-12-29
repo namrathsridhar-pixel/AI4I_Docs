@@ -105,10 +105,14 @@ This page lists the issues described in this documentation, grouped by section. 
 
 | Issue | Page |
 |---|---|
-| Alerts are not received | [Configure alerts and notifications](../12-alerts-and-notifications/configure-alerts.md#troubleshooting) |
+| An institution does not receive a notification or metering alert | [Configure alerts and notifications](../12-alerts-and-notifications/configure-alerts.md#troubleshooting) |
+| The Admin does not receive a copy | [Configure alerts and notifications](../12-alerts-and-notifications/configure-alerts.md#troubleshooting) |
+| A monitoring alert is not received | [Configure alerts and notifications](../12-alerts-and-notifications/configure-alerts.md#troubleshooting) |
 | An error is shown for a threshold value | [Configure alerts and notifications](../12-alerts-and-notifications/configure-alerts.md#troubleshooting) |
-| An item cannot be unsubscribed | [Subscribe to notifications](../12-alerts-and-notifications/subscribe.md#troubleshooting) |
-| A user is not listed as a recipient | [Subscribe to notifications](../12-alerts-and-notifications/subscribe.md#troubleshooting) |
+| An item cannot be unsubscribed | [Subscribe to alerts and notifications](../12-alerts-and-notifications/subscribe.md#troubleshooting) |
+| **Add people** is disabled | [Subscribe to alerts and notifications](../12-alerts-and-notifications/subscribe.md#troubleshooting) |
+| A user is not listed as a recipient | [Subscribe to alerts and notifications](../12-alerts-and-notifications/subscribe.md#troubleshooting) |
+| An optional item is no longer received | [Subscribe to alerts and notifications](../12-alerts-and-notifications/subscribe.md#troubleshooting) |
 
 ## Orchestrate Portal
 

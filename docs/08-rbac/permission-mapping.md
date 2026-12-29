@@ -30,7 +30,7 @@ The following tables define the permissions of each role. **All** refers to ever
 | View the Usage Dashboard | All | - | All | Own | - |
 | View logs and traces | All | All | - | Own | - |
 | Configure alerts and notifications | Yes | - | - | - | - |
-| Subscribe to optional notifications | - | - | - | Own | - |
+| Subscribe to optional alerts and notifications, and add recipients | - | - | - | Own | - |
 
 ## Try It Now in the portal
 

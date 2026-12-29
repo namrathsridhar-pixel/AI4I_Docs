@@ -59,7 +59,7 @@
 * [Alerts & Notifications](docs/12-alerts-and-notifications/README.md)
   * [Alert and notification catalogue](docs/12-alerts-and-notifications/alert-catalogue.md)
   * [Configure alerts and notifications](docs/12-alerts-and-notifications/configure-alerts.md)
-  * [Subscribe to notifications](docs/12-alerts-and-notifications/subscribe.md)
+  * [Subscribe to alerts and notifications](docs/12-alerts-and-notifications/subscribe.md)
   * [Email delivery rules](docs/12-alerts-and-notifications/delivery.md)
 * [Logs Dashboard](docs/13-logs-dashboard/README.md)
   * [View and filter logs](docs/13-logs-dashboard/view-and-filter-logs.md)

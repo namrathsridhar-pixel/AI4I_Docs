@@ -2,21 +2,31 @@
 
 # Email delivery rules
 
-AI4I Orchestrate checks the events and thresholds of each institution and each service before it sends an email, so that the same alert is not sent twice.
+Before AI4I Orchestrate sends an email, it checks who should receive it and whether the same email was already sent.
 
 ![How emails are sent: when an event occurs or a threshold is reached, AI4I Orchestrate confirms that the alert has not already been sent, identifies the recipients and sends the email.](../assets/flow-how-emails-are-sent.svg)
 
 *Each column identifies who performs the action.*
 
-## Repeat conditions
+## Who receives an email
 
-An alert is sent once for each threshold. It is sent again only under the following conditions.
+| Item | Institution Admins of the institution | Added recipients of the institution | Admin | Moderator |
+|---|---|---|---|---|
+| **Notification or metering alert, Global scope** | Always | Yes | If selected under **Recipient** | - |
+| **Notification or metering alert, Institution scope** | If the institution is subscribed | If the institution is subscribed | - | - |
+| **Monitoring alert** | - | - | If selected under **Recipient** | If selected under **Recipient** |
 
-| Alert | Condition for a repeated alert |
+The subject shows the name of the item and the institution, for example *Tier Assigned — Department of Agriculture* or *Quota Threshold at 80% — Department of Agriculture*.
+
+## When an email is sent again
+
+A notification is sent once for each event. An alert is sent once for each threshold, and is sent again only under the following conditions.
+
+| Item | Sent again when |
 |---|---|
-| **Quota** | The quota resets on the first day of the month |
-| **Budget** | The budget amount or its effective dates change |
-| **Monitoring** | A higher threshold is reached, or the metric recovers and exceeds the threshold again after at least 30 minutes |
+| **Quota Threshold**, **Quota Exhausted** | The quota resets on the first day of the month, and the value is reached again |
+| **Budget Threshold**, **Budget Exhausted** | The budget amount or its effective dates change, and the value is reached again |
+| **Monitoring alerts** | A higher threshold is reached, or the value recovers and reaches the threshold again after at least 30 minutes |
 
 ## How monitoring alerts are checked
 
@@ -37,4 +47,4 @@ Return to [Alerts & Notifications](README.md).
 
 ---
 
-← [Subscribe to notifications](subscribe.md) &nbsp;|&nbsp; [Logs Dashboard](../13-logs-dashboard/README.md) →
+← [Subscribe to alerts and notifications](subscribe.md) &nbsp;|&nbsp; [Logs Dashboard](../13-logs-dashboard/README.md) →

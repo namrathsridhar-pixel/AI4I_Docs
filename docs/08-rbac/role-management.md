@@ -17,7 +17,7 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 
 | Role | Responsibilities |
 |---|---|
-| **Institution Admin** | Creates applications and API keys for the institution<br/>Allocates its budget across applications and API keys<br/>Onboards institution users and manages their access<br/>Tracks the institution's budget and usage against its assigned tier<br/>Manages optional notification subscriptions |
+| **Institution Admin** | Creates applications and API keys for the institution<br/>Allocates its budget across applications and API keys<br/>Onboards institution users and manages their access<br/>Tracks the institution's budget and usage against its assigned tier<br/>Manages the optional alerts and notifications of the institution, and their recipients |
 | **User** (Institution User) | Signs in to explore available models in the portal. Added by the Institution Admin |
 
 ## Access without a personal account

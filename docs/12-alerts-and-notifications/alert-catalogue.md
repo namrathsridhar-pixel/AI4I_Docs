@@ -2,7 +2,7 @@
 
 # Alert and notification catalogue
 
-The catalogue lists every alert and notification that the platform sends, for all institutions. The entries are predefined. Scope, threshold values and recipients are configurable.
+The catalogue lists every notification and alert that the platform sends, for all institutions. The entries are predefined. Entries cannot be added or removed.
 
 | | |
 |---|---|
@@ -11,44 +11,48 @@ The catalogue lists every alert and notification that the platform sends, for al
 
 ## Notifications
 
-| Notification | Trigger | Default scope |
-|---|---|---|
-| **Tier Assigned** | An institution is assigned its first tier | Institution |
-| **Tier Reassigned** | An institution is assigned a different tier | Global |
-| **Budget Assigned** | An institution is assigned its first budget | Institution |
-| **Budget Revised** | The budget of an institution changes | Global |
-| **Quota Limit Updated** | The quota of a tier changes. The email states the effective date | Global |
-| **Quota Exhausted** | 100% of a monthly quota is used | Global |
-| **Budget Exhausted** | 100% of a budget is used | Global |
-| **Key Rotated** | An API key is rotated | Global (fixed) |
-| **Grace Period Ending** | 10, 5 and 1 days before the old key stops after a rotation | Global (fixed) |
-| **API Key Expiring** | 10, 5 and 1 days before an API key expires | Global (fixed) |
+| Notification | Sent when | Default scope | Scope can be changed |
+|---|---|---|---|
+| **Tier Assigned** | An institution is assigned its first tier | Institution | Yes |
+| **Tier Reassigned** | An institution is moved to a different tier | Global | Yes |
+| **Budget Assigned** | An institution is assigned its first budget | Institution | Yes |
+| **Budget Revised** | The budget amount of an institution changes | Global | Yes |
+| **Quota Limit Updated** | The quota of the institution's tier changes | Global | Yes |
+| **Quota Exhausted** | 100% of a monthly quota is used, and new requests for that task type are blocked | Global | Yes |
+| **Budget Exhausted** | 100% of the budget is spent, and new requests are blocked | Global | Yes |
+| **Key Rotated** | An API key of the institution is rotated | Global | No |
+| **Grace Period Ending** | 10, 5 and 1 days before the old key stops after a rotation | Global | No |
+| **API Key Expiring** | 10, 5 and 1 days before an API key expires | Global | No |
+
+**Grace Period Ending** and **API Key Expiring** are always sent. They are listed for the Institution Admin, but not for the Admin, because they have no settings to change.
 
 ## Metering alerts
 
-| Alert | Default thresholds | Basis |
-|---|---|---|
-| **Quota Threshold** | 70%, 80%, 90% | Monthly quota of a task type |
-| **Budget Threshold** | 70%, 80%, 90% | Budget of the institution |
+| Alert | Sent when | Default threshold values | Default scope | Scope can be changed |
+|---|---|---|---|---|
+| **Quota Threshold** | The usage of a task type reaches a percentage of its monthly quota | 70%, 80%, 90% | Global | Yes |
+| **Budget Threshold** | The spend of the institution reaches a percentage of its budget | 70%, 80%, 90% | Global | Yes |
 
 ## Monitoring alerts
 
-| Alert | Default thresholds | Metric |
+Monitoring alerts are checked for each service and concern the whole platform. They have no scope, and institutions do not receive them.
+
+| Alert | Default threshold values | Measured value |
 |---|---|---|
 | **4xx Error Rate** | 1%, 5%, 10% | Requests that failed because of an error in the request |
-| **5xx Error Rate** | 1%, 5%, 10% | Requests failed because of a platform or model error |
+| **5xx Error Rate** | 1%, 5%, 10% | Requests that failed because of a platform or model error |
 | **P50 Latency** | 1s, 2s, 5s | Response time within which 50% of requests are completed |
 | **P95 Latency** | 2s, 5s, 10s | Response time within which 95% of requests are completed |
 | **P99 Latency** | 5s, 10s, 20s | Response time within which 99% of requests are completed |
 
 ## Scope definitions
 
-| Scope | Recipients |
-|---|---|
-| **Global** | The Institution Admins of the institution that the event concerns. The subscription is mandatory for every institution |
-| **Institution** | The Institution Admins of the institution that the event concerns, if the institution is subscribed |
+The scope applies to notifications and metering alerts in the same way. It defines whether an institution can choose to receive an item.
 
-An institution receives only its own alerts and notifications. Monitoring alerts have no scope. They are sent to the selected recipients: Admin, Moderator or both.
+| Scope | For the institution | Copy to the Admin |
+|---|---|---|
+| **Global** | Mandatory. Every institution receives the item about its own events and cannot unsubscribe | Available. Not selected by default |
+| **Institution** | Optional. An institution receives the item only if its Institution Admin subscribes. New institutions are not subscribed | Not available |
 
 ## Key points
 
@@ -56,7 +60,7 @@ Account emails, such as activation and password reset links, are not part of thi
 
 ## Next step
 
-[Configure alerts and notifications](configure-alerts.md), or [subscribe to notifications](subscribe.md).
+[Configure alerts and notifications](configure-alerts.md) as Admin, or [subscribe to alerts and notifications](subscribe.md) as Institution Admin.
 
 ---
 

@@ -2,39 +2,60 @@
 
 # Configure alerts and notifications
 
-Define the scope, threshold values and recipients of each alert and notification. The settings apply to all institutions. Metering and monitoring are configured on separate tabs.
+The Admin sets who receives each notification and alert, and at which values alerts are sent. The settings apply to all institutions. Notifications and metering alerts are configured on the **Metering** tab, and monitoring alerts on the **Monitoring** tab.
 
 | | |
 |---|---|
-| **Objective** | Define at what threshold values alerts are sent, and who receives each alert and notification. |
+| **Objective** | Set the scope and recipient of each notification and alert, and the threshold values of each alert. |
 | **Role** | Admin |
 | **Navigation** | **Govern > Alerts & Notifications** |
-| **Prerequisites** | The three threshold values of each alert are decided, for example 70%, 80% and 90% of a budget. |
+| **Prerequisites** | It is decided which items are mandatory for all institutions, which items the Admin receives, and the three threshold values of each alert. |
 
 ## Conditions
 
 | Condition | If it is not met |
 |---|---|
-| For a monitoring alert: a recipient is selected | The alert is not sent. No recipient is selected by default |
+| To change the scope: the item is not **Key Rotated** | An error is shown. The scope of this item is always Global |
+| To send a copy to the Admin: the scope of the item is **Global** | The **Recipient** checkbox is disabled |
 | For an item with Institution scope: the institution is subscribed | The institution does not receive the item |
-| The three threshold values of an alert are different from each other. Metering alerts: whole percentages from 1 to 99. Error rates: greater than 0, up to 100%. Latency: greater than 0 seconds. Error rates and latency can have decimals | An error is shown, and the values are not applied |
-| Email is configured for the deployment | No alert or notification is sent |
+| For a monitoring alert: a recipient is selected | The alert is not sent. No recipient is selected by default |
+| The three threshold values of an alert are different from each other. Metering alerts: whole percentages from 1 to 99. Error rates: greater than 0, up to 100%. Latency: greater than 0 seconds. Error rates and latency can have decimals | An error is shown, and the values cannot be applied |
+| Email is configured for the deployment | No notification or alert is sent |
 
 ## Process flow
 
-![Configure notifications and usage alerts: set the scope, change the threshold values if required, select whether the Admin receives a copy, and submit. If an item changed to Institution scope, submit again in the confirmation dialog.](../assets/flow-configure-metering-alerts.svg)
+![Configure notifications and metering alerts. Select the Notifications Catalog or the Alerts Catalog, set the scope and the copy to the Admin, change the threshold values for alerts only, and submit. If an item changed from Global to Institution scope, submit again in the confirmation dialog.](../assets/flow-configure-metering-alerts.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
-1. Open **Alerts & Notifications** and select the **Metering** tab. Select **Notifications Catalog** or **Alerts Catalog**.
-2. Set the **Scope** to **Global** or **Institution** for each item whose scope can be changed. To find an item, use **Search by name** or the **Scope** filter.
-3. To change the threshold values of an alert, click the **Edit thresholds** icon. Enter the new values, then click **Apply**.
-4. Under **Recipient**, select **Admin** to receive a copy. This option applies to items with Global scope.
-5. Click **Submit**. The number shows how many items were changed. If an item changed to Institution scope, review the confirmation dialog and click **Submit** again. To clear the changes instead of saving them, click **Discard changes**.
+Use these steps for both notifications and metering alerts.
+
+1. In the left navigation, under **Govern**, click **Alerts & Notifications**. On the **Metering** tab, select **Notifications Catalog** or **Alerts Catalog**. To find an item, use **Search by name** or the **Scope** filter.
+2. Set the **Scope** of the item. Select **Global** to make it mandatory for every institution, or **Institution** to let each institution subscribe.
+3. Under **Recipient**, select the checkbox to send a copy to the Admin. This is available only for items with Global scope.
+4. **Alerts only:** To change the threshold values, click the **Edit thresholds** icon. Enter the three values, then click **Apply**.
+5. Click **Submit**. The number on the button shows how many items were changed. If an item changed from Global to Institution scope, review the confirmation dialog and click **Submit** again.
+
+To clear the changes instead of saving them, click **Discard changes**. Submit the changes of one catalog before you leave the page. Each catalog has its own **Submit** button.
 
 ## Field reference
+
+**Notifications Catalog**
+
+![Alerts and Notifications, Metering tab, Notifications Catalog. Each notification has a scope, a checkbox that sends a copy to the Admin, and a delivery channel.](../assets/screen-alerts-notifications.svg)
+
+*Illustrative screen with sample data.*
+
+| # | Element | Description |
+|---|---|---|
+| 1 | Catalog tabs | Switch between **Notifications Catalog** and **Alerts Catalog** |
+| 2 | **Scope** | **Global**: mandatory for every institution. **Institution**: received only by institutions that subscribe |
+| 3 | **Recipient** | Sends a copy to the Admin. Disabled for Institution scope |
+| 4 | **Delivery Channel** | Email. Cannot be changed |
+
+**Alerts Catalog**
 
 ![Alerts and Notifications, Metering tab, Alerts Catalog. Each alert has a scope, a recipient option, three threshold values and a delivery channel.](../assets/screen-alerts-metering.svg)
 
@@ -42,20 +63,20 @@ Define the scope, threshold values and recipients of each alert and notification
 
 | # | Element | Description |
 |---|---|---|
-| 1 | Catalog tabs | Switch between notifications and alerts |
-| 2 | **Scope** | **Global**: all Institution Admins. **Institution**: subscribed institutions only |
-| 3 | **Recipient** | Sends a copy to the Admin |
-| 4 | **Threshold Values** | The three values at which the alert is sent. Whole percentages from 1 to 99, each different |
+| 1 | Catalog tabs | Switch between **Notifications Catalog** and **Alerts Catalog** |
+| 2 | **Scope** | The same as for notifications |
+| 3 | **Recipient** | The same as for notifications |
+| 4 | **Threshold Values** | The three values at which the alert is sent. Click the **Edit thresholds** icon to change them |
 
-## Monitoring alerts
+## Configure monitoring alerts
 
 ![Configure service performance alerts: change the threshold values if required, select recipients and submit. A recipient is required for an alert to be sent.](../assets/flow-configure-monitoring-alerts.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-1. Select the **Monitoring** tab.
-2. To change the threshold values of an alert, click the **Edit thresholds** icon. Enter the new values, then click **Apply**.
-3. Select the recipients of each alert: Admin, Moderator or both.
+1. Select the **Monitoring** tab. To find an alert, use **Search by name**.
+2. To change the threshold values of an alert, click the **Edit thresholds** icon. Enter the three values, then click **Apply**.
+3. Under **Recipient**, select **Admin**, **Moderator** or both. Every active user with a selected role receives the alert.
 4. Click **Submit**.
 
 ![Alerts and Notifications, Monitoring tab. Each service performance alert has recipients and three threshold values.](../assets/screen-alerts-monitoring.svg)
@@ -64,29 +85,38 @@ Define the scope, threshold values and recipients of each alert and notification
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **Recipient** | No recipient is selected by default |
+| 1 | **Recipient** | Admin, Moderator or both. **None** is shown until a recipient is selected |
 | 2 | **Threshold Values** | The three values at which the alert is sent. Percentage for error rates, seconds for latency |
+
+## Effect of a scope change
+
+| Change | Effect |
+|---|---|
+| **Global to Institution** | Every institution is unsubscribed and must subscribe again to receive the item. The copy to the Admin is turned off. The additional recipients of each institution are saved |
+| **Institution to Global** | Every institution receives the item, including institutions that were not subscribed. The copy to the Admin becomes available |
 
 ## Key points
 
+- The Institution Admins of an institution always receive its Global items. The **Recipient** checkbox only adds a copy for the Admin.
 - Each alert has three thresholds. Only their values can be changed. Thresholds cannot be added, removed or turned off.
-- Changing an item from Global to Institution scope unsubscribes all institutions. Each institution must subscribe again.
-- The scope of **Key Rotated** is fixed. **Grace Period Ending** and **API Key Expiring** are sent automatically and are not listed on this page.
+- **Grace Period Ending** and **API Key Expiring** are sent automatically and are not listed on this page.
 
 ## Troubleshooting
 
 | Issue | Resolution |
 |---|---|
-| Alerts are not received | For a monitoring alert, confirm that a recipient is selected. For an item with Institution scope, confirm that the institution is subscribed. Also confirm that email is configured for the deployment |
+| An institution does not receive a notification or metering alert | Check its scope. For Institution scope, the Institution Admin must [subscribe](subscribe.md). Also confirm that email is configured for the deployment |
+| The Admin does not receive a copy | Select the checkbox under **Recipient** and click **Submit**. The checkbox is available only for Global scope |
+| A monitoring alert is not received | Select a recipient on the **Monitoring** tab |
 | An error is shown for a threshold value | The value is a duplicate, or outside the range listed under [Conditions](#conditions) |
 
 ## Outcome and next step
 
 | | |
 |---|---|
-| **Outcome** | The selected recipients are notified by email when an event occurs or a threshold is reached. |
-| **Next** | Continue to [Email delivery rules](delivery.md). |
+| **Outcome** | The settings are saved and apply to all institutions from the next email. |
+| **Next** | Continue to [Subscribe to alerts and notifications](subscribe.md) for the tasks of the Institution Admin, or to [Email delivery rules](delivery.md). |
 
 ---
 
-← [Alert and notification catalogue](alert-catalogue.md) &nbsp;|&nbsp; [Subscribe to notifications](subscribe.md) →
+← [Alert and notification catalogue](alert-catalogue.md) &nbsp;|&nbsp; [Subscribe to alerts and notifications](subscribe.md) →
