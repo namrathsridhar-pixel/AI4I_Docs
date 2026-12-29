@@ -44,7 +44,7 @@ Each tab starts with a summary. From there, open more detail in two steps.
 
 | Tab | Start | Next level | Most detailed level |
 |---|---|---|---|
-| **[Institution](institutions.md)** | Request volume and success rate of all institutions | Select an institution in the **Institution** filter to see its own requests | Its fallback requests, and the quota used this month for each task type |
+| **[Institution](institutions.md)** | Request volume, success rate and **Request Volume & Health** of all institutions | Select an institution in the **Institution** filter to see its own requests | Its fallback requests, and the quota used this month for each task type |
 | **[Model](model.md)** | Request volume of each model | The table lists every service of a model, with its requests, success rate and units consumed | Click the arrow (›) of an LLM row to see its **input**, **cached input** and **output** tokens |
 | **[Budget](budget.md)** | Allocated, spent and remaining budget of each institution | Click an institution to see the budgets of its applications | Click an application to see the budgets of its API keys |
 | **[Applications](applications.md)** | Requests and request health of each application | Click an application to see its total, successful and fallback requests | The same page lists its API keys, with the requests and budget status of each |

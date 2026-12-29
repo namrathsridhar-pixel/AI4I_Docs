@@ -15,12 +15,13 @@ The **Applications** tab reports the activity, request health and fallback usage
 
 1. Click the **Applications** tab. **Total Applications** shows how many applications are registered, and **Active Applications** shows how many made requests in the selected period.
 2. Review **Applications with Requests**, which shows how many applications made at least one request. For one day, each bar is one hour. For up to 31 days, each bar is one day. For a longer period, each bar is one week. The last bar can cover only a part of its period.
-3. Scroll down to **Applications** to see the institution, total requests, percentage of all requests and request health of each application. Use the search box or the **All Applications** filter to narrow the list.
-4. Click an application to see its **Request Performance** and **API Key Performance**.
+3. In **Top Applications by Requests**, review the applications with the highest request volume. Switch between **Top 5** and **Top 10** to change how many are shown.
+4. Scroll down to **Applications** to see the institution, total requests, percentage of all requests and request health of each application. Use the search box or the **All Applications** filter to narrow the list.
+5. Click an application to see its **Request Performance**, **Request Activity** and **API Key Performance**.
 
 ## Screen reference
 
-![The Applications tab: total and active applications, applications with requests by day, and a table with requests and request health for each application.](../assets/screen-usage-applications.svg)
+![The Applications tab: total and active applications, applications with requests by day, the top applications by requests, and a table with requests and request health for each application.](../assets/screen-usage-applications.svg)
 
 *Illustrative screen with sample data.*
 
@@ -28,9 +29,8 @@ The **Applications** tab reports the activity, request health and fallback usage
 |---|---|---|
 | 1 | Summary metrics | Registered applications, and applications with at least one request in the selected period |
 | 2 | **Applications with Requests** | Number of applications with at least one request, by hour, day or week |
-| 3 | **Applications** | Requests, request health and fallback rate for each application |
-
-**Top Applications by Requests** lists the 5 or 10 applications with the highest request volume.
+| 3 | **Top Applications by Requests** | The 5 or 10 applications with the highest request volume, and their percentage of all requests |
+| 4 | **Applications** | Requests, request health and fallback rate for each application |
 
 ## Application details
 
@@ -39,6 +39,7 @@ Select an application to see the following reports.
 | Report | Content |
 |---|---|
 | **Request Performance** | Total, successful and fallback requests, and **Active API Keys**: the current keys with at least one request in the selected period |
+| **Request Activity** | Successful and failed requests of the application over the selected period, shown in the same way as [Request Volume & Health](institutions.md#request-volume--health) |
 | **API Key Performance** | Requests, request health and budget status for each API key. Use **Search API Keys**, **Request Activity** or **Budget Status** to narrow the list. The budget status is based on the total spend, not on the selected period |
 
 ## Key points
