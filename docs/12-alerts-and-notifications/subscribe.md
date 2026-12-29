@@ -15,7 +15,7 @@ An Institution Admin manages which optional notifications **and** alerts their i
 
 | Condition | If it is not met |
 |---|---|
-| To subscribe or unsubscribe: the Admin set the item to Institution scope | The item is mandatory. It shows **Subscribed** and cannot be changed |
+| To subscribe or unsubscribe: the Adopter Admin set the item to Institution scope | The item is mandatory. It shows **Subscribed** and cannot be changed |
 | To add recipients: the item is mandatory or subscribed | **Add people** is disabled |
 | An additional recipient is an active user of the same institution | The user cannot be selected |
 
@@ -56,7 +56,7 @@ An Institution Admin manages which optional notifications **and** alerts their i
 |---|---|---|
 | 1 | **My emails** | The same as for notifications |
 | 2 | **Also Notify In Your Org** | The same as for notifications |
-| 3 | **Threshold Values** | The three values set by the Admin. The Institution Admin cannot change them |
+| 3 | **Threshold Values** | The three values set by the Adopter Admin. The Institution Admin cannot change them |
 
 ## Change a subscription
 
@@ -79,7 +79,7 @@ An Institution Admin manages which optional notifications **and** alerts their i
 | An item cannot be unsubscribed | The item is mandatory for all institutions |
 | **Add people** is disabled | The item is not subscribed. Subscribe to it first |
 | A user is not listed as a recipient | The user is not active, or is an Institution Admin and already receives the item |
-| An optional item is no longer received | The Admin changed its scope, which unsubscribes all institutions. Subscribe again |
+| An optional item is no longer received | The Adopter Admin changed its scope, which unsubscribes all institutions. Subscribe again |
 
 ## Outcome and next step
 

@@ -9,7 +9,7 @@ The profile contains the account details of a user, the password settings and th
 | **Objective** | Update profile details, or delete an account. |
 | **Role** | All users with a personal account |
 | **Navigation** | Menu in the top-right corner, **Profile** |
-| **Prerequisites** | The user is signed in. To delete an account: the user is not an Admin or Moderator, and is not the only active Institution Admin. |
+| **Prerequisites** | The user is signed in. To delete an account: the user is not an Adopter Admin or Moderator, and is not the only active Institution Admin. |
 
 ## Account details
 
@@ -26,13 +26,13 @@ Click **Edit** to update the full name, phone number or timezone, then click **S
 | **Timezone** | Saved with the profile. Dates and times in lists are shown in the local time of the browser. The Usage Dashboard uses India Standard Time (IST) |
 | **Username** and **Email** | Cannot be changed |
 
-The Profile page also has the **Change Password** tab, see [Password management](password-management.md). For the Admin, it has the **Roles** tab, see [User and role assignment](../08-rbac/assign-roles.md#assignment-through-the-profile-page).
+The Profile page also has the **Change Password** tab, see [Password management](password-management.md). For the Adopter Admin, it has the **Roles** tab, see [User and role assignment](../08-rbac/assign-roles.md#assignment-through-the-profile-page).
 
 ## Process flow
 
 The following flow applies to the deletion of an account.
 
-![Delete an account: open Profile, click Delete Account, select each confirmation and confirm. An Admin or Moderator account, or the account of the only active Institution Admin, cannot be deleted.](../assets/flow-delete-your-account.svg)
+![Delete an account: open Profile, click Delete Account, select each confirmation and confirm. An Adopter Admin or Moderator account, or the account of the only active Institution Admin, cannot be deleted.](../assets/flow-delete-your-account.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -43,7 +43,7 @@ The following flow applies to the deletion of an account.
 3. Click **Delete Account**.
 
 > [!NOTE]
-> An Institution Admin can delete their account only if the institution has another active Institution Admin. If there is no other, assign that role to another active user first. An Admin or Moderator account cannot be deleted from this page. For a Moderator, the Admin deletes the user on the **Users** tab.
+> An Institution Admin can delete their account only if the institution has another active Institution Admin. If there is no other, assign that role to another active user first. An Adopter Admin or Moderator account cannot be deleted from this page. For a Moderator, the Adopter Admin deletes the user on the **Users** tab.
 
 ## Key points
 
@@ -54,7 +54,7 @@ The following flow applies to the deletion of an account.
 
 | Issue | Resolution |
 |---|---|
-| The account cannot be deleted | If the user is the only active Institution Admin, [assign the role](../08-rbac/assign-roles.md) to another user first. An Admin or Moderator account cannot be deleted from this page |
+| The account cannot be deleted | If the user is the only active Institution Admin, [assign the role](../08-rbac/assign-roles.md) to another user first. An Adopter Admin or Moderator account cannot be deleted from this page |
 
 ## Outcome and next step
 

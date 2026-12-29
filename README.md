@@ -32,7 +32,7 @@ The six steps show how AI4I Orchestrate is set up and used, in order. Select a s
 
 [Create an application](docs/06-applications/create-an-application.md) &nbsp;·&nbsp; [Create an API key](docs/07-api-key-management/create-an-api-key.md) &nbsp;·&nbsp; [Send a test request](docs/07-api-key-management/send-a-test-request.md) &nbsp;·&nbsp; [Service fallback](docs/06-applications/service-fallback.md)
 
-[![Step 6: Monitor and track. Track usage, budgets and requests across institutions and applications.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
+[![Step 6: Monitor and track. Track usage, budgets and requests across institutions.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
 
 [Usage Dashboard](docs/11-usage-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Logs Dashboard](docs/13-logs-dashboard/README.md)
 
@@ -54,7 +54,7 @@ After setup, use these pages for day-to-day operations. To resolve an issue, see
 
 | Role | Recommended reading |
 |---|---|
-| **Admin** | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
+| **Adopter Admin** | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
 | **Moderator** | [Model Management](docs/02-model-management/README.md) → [Service Management](docs/04-service-management/README.md) → [Logs Dashboard](docs/13-logs-dashboard/README.md) |
 | **Institution Admin** | [Account activation](docs/05-multi-tenancy/onboard-an-institution.md#procedure) → [Applications](docs/06-applications/README.md) → [API Key Management](docs/07-api-key-management/README.md) |
 | **Usage Viewer** | [Usage Dashboard](docs/11-usage-dashboard/README.md) |

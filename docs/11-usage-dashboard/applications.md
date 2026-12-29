@@ -7,9 +7,9 @@ The **Applications** tab reports the activity, request health and fallback usage
 | | |
 |---|---|
 | **Objective** | Review the usage, request health and fallback usage of applications. |
-| **Role** | Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage > Applications** tab |
-| **Prerequisites** | Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
+| **Prerequisites** | Adopter Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
 
 ## Procedure
 
@@ -47,14 +47,14 @@ Select an application to see the following reports.
 - Filter the table by applications with requests, without requests, or with failed requests only.
 - **Only failed requests** next to an application means that none of its requests succeeded in the period. Investigate these applications first. **Created after period** means that the application did not exist in the selected period.
 - Revoked and expired API keys are also listed, with a badge, if they were used in the period.
-- A high fallback rate indicates that the primary service is frequently unavailable. The Admin or a Moderator can review its availability in the [Service registry](../04-service-management/service-registry.md).
+- A high fallback rate indicates that the primary service is frequently unavailable. The Adopter Admin or a Moderator can review its availability in the [Service registry](../04-service-management/service-registry.md).
 
 ## Outcome and next step
 
 | | |
 |---|---|
 | **Outcome** | The performance of each application and its API keys can be reviewed. |
-| **Next** | Admin and Institution Admin: continue to the [Logs Dashboard](../13-logs-dashboard/README.md) to investigate failed requests. Usage Viewer: give the Admin the names of the institution and application, and the time period. |
+| **Next** | Adopter Admin and Institution Admin: continue to the [Logs Dashboard](../13-logs-dashboard/README.md) to investigate failed requests. Usage Viewer: give the Adopter Admin the names of the institution and application, and the time period. |
 
 ---
 

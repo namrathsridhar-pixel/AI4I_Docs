@@ -2,29 +2,29 @@
 
 # Usage Dashboard
 
-The Usage Dashboard reports usage, request performance, budgets and spend **across all institutions and their applications**. The Admin and Usage Viewer see every institution. An Institution Admin sees only the applications and API keys of their own institution. For these three roles, it is the first page after sign-in.
+The Usage Dashboard reports usage, request performance, budgets and spend **across all institutions and their applications**. The Adopter Admin and Usage Viewer see every institution. An Institution Admin sees only the applications and API keys of their own institution. For these three roles, it is the first page after sign-in.
 
 | | |
 |---|---|
-| **Role** | Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage** |
 
-![Usage Dashboard for the Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
+![Usage Dashboard for the Adopter Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
 
 *Illustrative screen with sample data.*
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **Platform Overview** | Platform-wide indicators. Shown to the Admin and Usage Viewer |
+| 1 | **Platform Overview** | Platform-wide indicators. Shown to the Adopter Admin and Usage Viewer |
 | 2 | Date range | Reporting period: Today, Yesterday, Last 7 Days, Last 30 Days or Custom Range |
-| 3 | **Institution** | Select one institution, or **All Institutions** for the platform totals. Shown to the Admin and Usage Viewer |
+| 3 | **Institution** | Select one institution, or **All Institutions** for the platform totals. Shown to the Adopter Admin and Usage Viewer |
 | 4 | Tabs | Detailed reports by institution, model, budget and application |
 
 ## Set the reporting period
 
 The dashboard opens on **Today**. **Last 7 Days** and **Last 30 Days** include today. Select a preset period, or click **Custom Range**, select a start and end date up to today, then click **Apply**. To return to **Today**, click **Clear custom range**. The dates are calendar days in India Standard Time (IST).
 
-**Last refreshed** shows when the data was loaded. The Admin and Usage Viewer can click **Refresh** to load it again. An Institution Admin reloads the page.
+**Last refreshed** shows when the data was loaded. The Adopter Admin and Usage Viewer can click **Refresh** to load it again. An Institution Admin reloads the page.
 
 Request and spending figures show the change from the previous period of the same length, for example **↑ 12.5%**. For **Last 7 Days**, this is the 7 days before.
 

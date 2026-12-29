@@ -7,7 +7,7 @@ A service is either **Unpublished** or **Published**. Institutions can use a ser
 | | |
 |---|---|
 | **Objective** | Publish, unpublish or delete a service. |
-| **Role** | Admin, Moderator |
+| **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Services**, **Actions** column |
 | **Prerequisites** | At least one service exists. To publish a service, its model must be Active. |
 
@@ -26,7 +26,7 @@ A service is either **Unpublished** or **Published**. Institutions can use a ser
 | From | To | Condition |
 |---|---|---|
 | New | Unpublished | The service is created |
-| Unpublished | Published | The Admin or a Moderator publishes the service. Its model is Active |
+| Unpublished | Published | The Adopter Admin or a Moderator publishes the service. Its model is Active |
 | Published | Unpublished | The service is unpublished. New requests are blocked immediately |
 | Unpublished | Deleted | The service is deleted |
 

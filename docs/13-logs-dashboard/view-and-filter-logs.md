@@ -7,7 +7,7 @@ The request list shows the requests of all institutions and can be searched and 
 | | |
 |---|---|
 | **Objective** | Review request logs and find a specific request. |
-| **Role** | Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Logs** |
 | **Prerequisites** | At least one request has been made. For an Institution Admin, the request used an API key of the institution. |
 
@@ -28,7 +28,7 @@ The request list shows the requests of all institutions and can be searched and 
 | # | Element | Description |
 |---|---|---|
 | 1 | Request totals | Total, successful and failed requests in the selected period |
-| 2 | **Search**, **Institution**, **Task Type**, **Status** | Filter the list. **Institution** is shown to the Admin and Moderator |
+| 2 | **Search**, **Institution**, **Task Type**, **Status** | Filter the list. **Institution** is shown to the Adopter Admin and Moderator |
 | 3 | **Time range** | Last 1 hour, 24 hours, 7 days or 30 days, or a custom start and end time |
 | 4 | **Auto-refresh** | Off by default. Loads new requests about every 40 seconds while the end time is the present. If the start or end time was changed, click the refresh icon (**Refresh now**) first |
 
@@ -38,7 +38,7 @@ The request list shows the requests of all institutions and can be searched and 
 
 | Shown by default | Available under **Columns** |
 |---|---|
-| Status, Timestamp, Task Type, URL, Institution | Status Code, Error (Admin and Moderator only), Model, Latency (ms), Application, End User, Metadata, Method |
+| Status, Timestamp, Task Type, URL, Institution | Status Code, Error (Adopter Admin and Moderator only), Model, Latency (ms), Application, End User, Metadata, Method |
 
 ## Key points
 

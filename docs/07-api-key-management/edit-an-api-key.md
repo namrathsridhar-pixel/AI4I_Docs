@@ -7,7 +7,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 | | |
 |---|---|
 | **Objective** | Rename an API key, change its permissions or adjust its budget. |
-| **Role** | Institution Admin: keys of own institution. Admin: name and permissions of any key, and budgets of keys of the *default organisation* |
+| **Role** | Institution Admin: keys of own institution. Adopter Admin: name and permissions of any key, and budgets of keys of the *default organisation* |
 | **Navigation** | **Manage > API Keys**, **Actions** column |
 | **Prerequisites** | At least one Active API key exists. |
 
@@ -65,7 +65,7 @@ In **Edit Budget**, **Remaining** is the budget of the application that is not a
 
 | Issue | Resolution |
 |---|---|
-| The icons are disabled | The key is not Active. If its institution is suspended, the key returns to Active when the Admin reactivates the institution. If the key is expired, revoke it to return its unused budget, then create a new key. If it is revoked, create a new key |
+| The icons are disabled | The key is not Active. If its institution is suspended, the key returns to Active when the Adopter Admin reactivates the institution. If the key is expired, revoke it to return its unused budget, then create a new key. If it is revoked, create a new key |
 | An error is shown for the budget | The value is outside the **Allowed Range** shown in the dialog |
 
 ## Outcome and next step

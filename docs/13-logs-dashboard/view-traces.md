@@ -7,7 +7,7 @@ A trace records the complete processing of one request: which institution sent i
 | | |
 |---|---|
 | **Objective** | Review the trace of a request to see its details, timing and result. |
-| **Role** | Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Logs**, select a request |
 | **Prerequisites** | At least one request is listed in the Logs Dashboard. |
 
@@ -50,7 +50,7 @@ A trace records the complete processing of one request: which institution sent i
 | | |
 |---|---|
 | **Outcome** | The request can be traced, and its timing reviewed, when an application issue is investigated. |
-| **Next** | If a service fails repeatedly, the Admin or a Moderator reviews it in the [Service registry](../04-service-management/service-registry.md). The Admin or Institution Admin can configure a [Service fallback](../06-applications/service-fallback.md). |
+| **Next** | If a service fails repeatedly, the Adopter Admin or a Moderator reviews it in the [Service registry](../04-service-management/service-registry.md). The Adopter Admin or Institution Admin can configure a [Service fallback](../06-applications/service-fallback.md). |
 
 ---
 

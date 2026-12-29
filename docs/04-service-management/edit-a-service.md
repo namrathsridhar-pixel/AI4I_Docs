@@ -7,7 +7,7 @@ A service can be edited while it is published. Institutions keep access during t
 | | |
 |---|---|
 | **Objective** | View a service and edit its settings. |
-| **Role** | Admin, Moderator |
+| **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Services**, edit icon |
 | **Prerequisites** | At least one service exists. If the endpoint changes, the new endpoint is running. |
 

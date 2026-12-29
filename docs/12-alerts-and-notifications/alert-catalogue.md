@@ -6,7 +6,7 @@ The catalogue lists every notification and alert that AI4I Orchestrate sends, fo
 
 | | |
 |---|---|
-| **Role** | Admin, Institution Admin |
+| **Role** | Adopter Admin, Institution Admin |
 | **Navigation** | **Govern > Alerts & Notifications** |
 
 ## Notifications
@@ -24,7 +24,7 @@ The catalogue lists every notification and alert that AI4I Orchestrate sends, fo
 | **Grace Period Ending** | 10, 5 and 1 days before the old key stops after a rotation | Global | No |
 | **API Key Expiring** | 10, 5 and 1 days before an API key expires | Global | No |
 
-**Grace Period Ending** and **API Key Expiring** are always sent. They are listed for the Institution Admin, but not for the Admin, because they have no settings to change.
+**Grace Period Ending** and **API Key Expiring** are always sent. They are listed for the Institution Admin, but not for the Adopter Admin, because they have no settings to change.
 
 ## Metering alerts
 
@@ -49,7 +49,7 @@ Monitoring alerts are checked for each service and concern the whole platform. T
 
 The scope applies to notifications and metering alerts in the same way. It defines whether an institution can choose to receive an item.
 
-| Scope | For the institution | Copy to the Admin |
+| Scope | For the institution | Copy to the Adopter Admin |
 |---|---|---|
 | **Global** | Mandatory. Every institution receives the item about its own events and cannot unsubscribe | Available. Not selected by default |
 | **Institution** | Optional. An institution receives the item only if its Institution Admin subscribes. New institutions are not subscribed | Not available |
@@ -60,7 +60,7 @@ Account emails, such as activation and password reset links, are not part of thi
 
 ## Next step
 
-[Configure alerts and notifications](configure-alerts.md) as Admin, or [subscribe to alerts and notifications](subscribe.md) as Institution Admin.
+[Configure alerts and notifications](configure-alerts.md) as Adopter Admin, or [subscribe to alerts and notifications](subscribe.md) as Institution Admin.
 
 ---
 

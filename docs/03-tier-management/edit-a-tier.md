@@ -7,7 +7,7 @@ A tier can be edited in any status. A change applies to every institution assign
 | | |
 |---|---|
 | **Objective** | View a tier, update its details or schedule a quota change. |
-| **Role** | Admin |
+| **Role** | Adopter Admin |
 | **Navigation** | **Catalog > Tiers**, edit icon |
 | **Prerequisites** | At least one tier exists. |
 
@@ -55,7 +55,7 @@ To change the **Tier Name**, **Description** or **Rate Limit (per minute)**, upd
 
 ## Example
 
-The Standard tier has a quota of 1M translation characters a month. On 10 Jan 2027, the Admin schedules a quota of 1.5M characters.
+The Standard tier has a quota of 1M translation characters a month. On 10 Jan 2027, the Adopter Admin schedules a quota of 1.5M characters.
 
 | Period | Quota in effect |
 |---|---|

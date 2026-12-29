@@ -2,13 +2,13 @@
 
 # Readiness checklist
 
-Check each item before you start the setup, so that the details needed at each step are available. The Admin and the Institution Admin each have a separate checklist.
+Check each item before you start the setup, so that the details needed at each step are available. The Adopter Admin and the Institution Admin each have a separate checklist.
 
-## Admin
+## Adopter Admin
 
 **1. Access**
 
-- [ ] The Admin credentials are received.
+- [ ] The Adopter Admin credentials are received.
 - [ ] The AI4I Orchestrate portal URL is received from the implementation team, and its sign-in page opens in a supported browser.
 
 **2. Models**
@@ -40,15 +40,15 @@ Check each item before you start the setup, so that the details needed at each s
 
 ## Institution Admin
 
-**1. Information to share with the Admin**
+**1. Information to share with the Adopter Admin**
 
 - [ ] The name of the institution.
 - [ ] The name and email address of the person who will act as Institution Admin.
-- [ ] The expected usage and spend, so that the Admin can assign a suitable tier and budget.
+- [ ] The expected usage and spend, so that the Adopter Admin can assign a suitable tier and budget.
 
 **2. Access**
 
-- [ ] The AI4I Orchestrate link shared by the Admin opens in a supported browser.
+- [ ] The AI4I Orchestrate link shared by the Adopter Admin opens in a supported browser.
 - [ ] The account is activated and the password is set.
 - [ ] The institution has been assigned a tier and budget.
 
@@ -64,7 +64,7 @@ Check each item before you start the setup, so that the details needed at each s
 ## Data responsibility
 
 > [!IMPORTANT]
-> Each institution is responsible for the data its applications collect, use and share through AI4I Orchestrate. Follow the data-protection requirements of the institution. Confirm the data handling, logging and retention settings of the deployment with the Admin.
+> Each institution is responsible for the data its applications collect, use and share through AI4I Orchestrate. Follow the data-protection requirements of the institution. Confirm the data handling, logging and retention settings of the deployment with the Adopter Admin.
 
 ## Key points
 

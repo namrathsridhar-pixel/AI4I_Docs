@@ -7,15 +7,15 @@ The **Institution** tab reports the number of requests, their success rate and t
 | | |
 |---|---|
 | **Objective** | Review request activity across institutions, or for one institution. |
-| **Role** | Admin and Usage Viewer: all institutions. Institution Admin: own institution |
-| **Navigation** | Admin and Usage Viewer: **Monitor > Usage > Institution** tab<br/>Institution Admin: **Monitor > Usage > Overview** tab |
-| **Prerequisites** | Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
+| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Navigation** | Adopter Admin and Usage Viewer: **Monitor > Usage > Institution** tab<br/>Institution Admin: **Monitor > Usage > Overview** tab |
+| **Prerequisites** | Adopter Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
 
 ## Procedure
 
 1. Use the date range to set the period: **Today**, **Yesterday**, **Last 7 Days**, **Last 30 Days** or **Custom Range**.
 2. Click the **Institution** tab (**Overview** for an Institution Admin) to review the total, successful and failed requests, and the average number of requests per second.
-3. **Admin and Usage Viewer:** In **Usage Concentration**, review the institutions ranked by request volume. This shows which institutions account for the most usage. Switch between **Top 10** and **Top 25** to change how many are shown. To review a single institution, select it in the **Institution** filter. **Usage Concentration** is shown only for **All Institutions**.
+3. **Adopter Admin and Usage Viewer:** In **Usage Concentration**, review the institutions ranked by request volume. This shows which institutions account for the most usage. Switch between **Top 10** and **Top 25** to change how many are shown. To review a single institution, select it in the **Institution** filter. **Usage Concentration** is shown only for **All Institutions**.
 4. **Institution Admin:** In **Request Outcomes**, click **How requests were served** to see how many requests were answered by the primary model and how many after a fallback.
 5. In **Request Volume & Health**, review how many requests were successful and how many failed over the period. Point to a bar to see its exact numbers.
 6. **Institution Admin:** Review the use of each quota in **Monthly Quota Utilisation**.

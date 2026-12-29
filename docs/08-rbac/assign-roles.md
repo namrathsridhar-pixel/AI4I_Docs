@@ -7,7 +7,7 @@ A role is assigned when a user is added by an administrator, and can be changed 
 | | |
 |---|---|
 | **Objective** | Assign or change the role of a user. |
-| **Role** | Admin, Institution Admin |
+| **Role** | Adopter Admin, Institution Admin |
 | **Navigation** | **Users** tab of the institution |
 | **Prerequisites** | The user already exists. To add a user, see [Institution users](../05-multi-tenancy/institution-users.md). |
 
@@ -15,8 +15,8 @@ A role is assigned when a user is added by an administrator, and can be changed 
 
 | Assigned by | Assigned to | Available roles |
 |---|---|---|
-| **Admin** | Users of the adopter organisation | Admin, Moderator, Usage Viewer, User |
-| **Admin** | Users of any institution | Institution Admin, User |
+| **Adopter Admin** | Users of the adopter organisation | Adopter Admin, Moderator, Usage Viewer, User |
+| **Adopter Admin** | Users of any institution | Institution Admin, User |
 | **Institution Admin** | Users of their own institution | Institution Admin, User |
 
 ## Conditions
@@ -24,8 +24,8 @@ A role is assigned when a user is added by an administrator, and can be changed 
 | Condition | If it is not met |
 |---|---|
 | To remove the Institution Admin role from a user: another Institution Admin is active | The change is not allowed. Assign the role to another user first |
-| To remove the Institution Admin role from a user: the user is not the primary contact | The change is not allowed. The Admin clicks **Change contact** in the [institution details](../05-multi-tenancy/view-and-edit-institutions.md#editable-details) and selects another Institution Admin first |
-| To remove the Admin role from a user: another Admin is active | The change is not allowed. Assign the role to another user of the adopter organisation first |
+| To remove the Institution Admin role from a user: the user is not the primary contact | The change is not allowed. The Adopter Admin clicks **Change contact** in the [institution details](../05-multi-tenancy/view-and-edit-institutions.md#editable-details) and selects another Institution Admin first |
+| To remove the Adopter Admin role from a user: another Adopter Admin is active | The change is not allowed. Assign the role to another user of the adopter organisation first |
 | The user was added by an administrator, and did not sign up | The role cannot be changed. Self-registered users always have the User role |
 | The user belongs to the organisation for which the role is available | The role is not listed. See the table above |
 
@@ -43,7 +43,7 @@ A role is assigned when a user is added by an administrator, and can be changed 
 
 ## Assignment through the Profile page
 
-For users of the adopter organisation, the Admin can also open **Profile > Roles**.
+For users of the adopter organisation, the Adopter Admin can also open **Profile > Roles**.
 
 ![The Roles tab on the Profile page. Select a user, then click Manage Roles.](../assets/screen-manage-roles.svg)
 
@@ -57,7 +57,8 @@ For users of the adopter organisation, the Admin can also open **Profile > Roles
 ## Key points
 
 - When the role of an institution user changes, the user is signed out and must sign in again. An adopter user is not signed out, and the new role applies within 60 minutes.
-- Self-registered users stay in the **User** role. For another role, the Admin adds the person as a new user with an email address that is not registered yet.
+- In the role list of the portal, the Adopter Admin role is shown as **Admin**.
+- Self-registered users stay in the **User** role. For another role, the Adopter Admin adds the person as a new user with an email address that is not registered yet.
 
 ## Troubleshooting
 

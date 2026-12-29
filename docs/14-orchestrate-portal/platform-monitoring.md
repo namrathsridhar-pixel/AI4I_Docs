@@ -2,12 +2,12 @@
 
 # Platform monitoring
 
-Two preconfigured Grafana dashboards report the health of AI4I Orchestrate across all institutions: the response time, error rate and size of **LLM requests**, and the CPU, memory and disk usage of each service. They are available to the Admin only.
+Two preconfigured Grafana dashboards report the health of AI4I Orchestrate across all institutions: the response time, error rate and size of **LLM requests**, and the CPU, memory and disk usage of each service. They are available to the Adopter Admin only.
 
 | | |
 |---|---|
 | **Objective** | Check platform health and performance using the Grafana dashboards provided with the deployment. |
-| **Role** | Admin |
+| **Role** | Adopter Admin |
 | **Navigation** | Grafana URL provided by the implementation team |
 | **Prerequisites** | The Grafana link and sign-in credentials are available. |
 
@@ -24,7 +24,7 @@ Two preconfigured Grafana dashboards report the health of AI4I Orchestrate acros
 3. Click **AI4ICore LLM Operations Dashboard** to view latency, errors and payload size for LLM requests across AI4I Orchestrate. Choose the time range and refresh interval. To view CPU, memory and disk usage by service, click **Dashboards** in the breadcrumb or the left menu, then click **Pod Resources — Service-aware**.
 
 > [!NOTE]
-> The implementation team sets up Grafana and the default dashboards, then shares the access link and sign-in credentials with the Admin. Additional metrics and dashboards can be configured directly in Grafana.
+> The implementation team sets up Grafana and the default dashboards, then shares the access link and sign-in credentials with the Adopter Admin. Additional metrics and dashboards can be configured directly in Grafana.
 
 ## Dashboards
 
@@ -37,7 +37,7 @@ Two preconfigured Grafana dashboards report the health of AI4I Orchestrate acros
 
 ## Key points
 
-- Monitoring is part of the responsibilities of the Admin. It covers response time, error rates, request and response sizes, and CPU, memory and disk usage.
+- Monitoring is part of the responsibilities of the Adopter Admin. It covers response time, error rates, request and response sizes, and CPU, memory and disk usage.
 - Grafana reports platform health. The [Usage Dashboard](../11-usage-dashboard/README.md) reports usage and spending.
 
 ## Troubleshooting

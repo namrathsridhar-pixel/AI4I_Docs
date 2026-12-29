@@ -7,7 +7,7 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 | | |
 |---|---|
 | **Objective** | Register a hosted model so that a service can be created for it. |
-| **Role** | Admin, Moderator |
+| **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Models > Register Model** |
 | **Prerequisites** | The model is hosted and running on your servers. Hosting is managed outside AI4I Orchestrate. |
 
@@ -68,7 +68,7 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 - A model cannot be edited after it is registered. To correct its details, register it again with a new version.
 - Keep the structure of the template.
-- An Admin or a Moderator can create a service for the model. Only an Admin can create a tier.
+- An Adopter Admin or a Moderator can create a service for the model. Only an Adopter Admin can create a tier.
 
 ## Troubleshooting
 

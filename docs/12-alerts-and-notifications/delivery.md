@@ -10,7 +10,7 @@ Before AI4I Orchestrate sends an email, it checks who should receive it and whet
 
 ## Who receives an email
 
-| Item | Institution Admins of the institution | Added recipients of the institution | Admin | Moderator |
+| Item | Institution Admins of the institution | Added recipients of the institution | Adopter Admin | Moderator |
 |---|---|---|---|---|
 | **Notification or metering alert, Global scope** | Always | Yes | If selected under **Recipient** | - |
 | **Notification or metering alert, Institution scope** | If the institution is subscribed | If the institution is subscribed | - | - |

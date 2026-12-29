@@ -6,7 +6,7 @@ A tier is a named set of usage limits. Each institution is assigned one tier, wh
 
 | | |
 |---|---|
-| **Role** | Admin |
+| **Role** | Adopter Admin |
 | **Navigation** | **Catalog > Tiers** |
 
 ## Limits defined by a tier

@@ -7,7 +7,7 @@ An institution requires a tier and a budget before its applications can use any 
 | | |
 |---|---|
 | **Objective** | Assign an institution a tier and budget so that it can access models within the defined limits. |
-| **Role** | Admin |
+| **Role** | Adopter Admin |
 | **Navigation** | **Manage > Institutions**, **Assign Tier** in the **Actions** column |
 | **Prerequisites** | The institution is onboarded, and at least one tier has a published service mapped to it. |
 

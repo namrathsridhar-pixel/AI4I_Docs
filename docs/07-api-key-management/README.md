@@ -6,7 +6,7 @@ An API key is a credential that an application uses to authenticate its requests
 
 | | |
 |---|---|
-| **Role** | Institution Admin: own institution. Admin: view, rename, rotate and revoke the keys of all institutions, and create keys for the applications of the *default organisation* |
+| **Role** | Institution Admin: own institution. Adopter Admin: view, rename, rotate and revoke the keys of all institutions, and create keys for the applications of the *default organisation* |
 | **Navigation** | **Manage > API Keys** |
 
 ## API key lifecycle
@@ -47,7 +47,7 @@ Search by key name, or filter by application, permission or status. Key values a
 
 Select a key to view its details: application, permissions, budget, status, **Created At** and **Expires At**. During a rotation, the details also show the masked old key and the date until which it works.
 
-The Admin sees the keys of all institutions. The totals and the **Application** filter cover only the applications of the *default organisation*. A key of a suspended institution can still be shown to the Admin as Active, but its requests are blocked.
+The Adopter Admin sees the keys of all institutions. The totals and the **Application** filter cover only the applications of the *default organisation*. A key of a suspended institution can still be shown to the Adopter Admin as Active, but its requests are blocked.
 
 ## Key points
 

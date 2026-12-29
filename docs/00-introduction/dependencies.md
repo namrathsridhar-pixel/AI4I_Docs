@@ -24,7 +24,7 @@ Each component of AI4I Orchestrate depends on others. This page shows what must 
 | **A model is deprecated** | It cannot be selected for new services. Its unpublished services cannot be published |
 | **A service is unpublished, or its tier is unmapped** | Institutions on the tier lose access to the service. Fallbacks that use the service are no longer used |
 | **An institution is assigned a different tier** | Only the services of the new tier are available. Fallbacks that use other services are no longer used and must be replaced. Quota usage is counted separately for each tier: it starts from zero on a tier that was not used this month, and the earlier count resumes on a tier that was. The budget does not change |
-| **The budget period ends** | Requests are blocked, and API keys cannot be created. The Admin extends the end date |
+| **The budget period ends** | Requests are blocked, and API keys cannot be created. The Adopter Admin extends the end date |
 | **An institution is suspended** | Its API keys become Inactive. They return to Active when the institution is reactivated |
 | **An institution is deactivated** | Its API keys are permanently revoked. New keys must be created after reactivation. An institution that was never activated cannot be reactivated |
 | **An API key expires** | The key becomes Inactive and cannot be edited or rotated. It keeps its budget allocation. Revoke it to return the unused budget to the application, then create a new key |

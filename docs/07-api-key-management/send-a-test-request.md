@@ -7,7 +7,7 @@ A test request confirms that the API key, the tier, the budget and the service w
 | | |
 |---|---|
 | **Objective** | Send the first request with an API key and confirm that the response is received. |
-| **Role** | Institution Admin: applications of own institution. Admin: applications of the *default organisation* |
+| **Role** | Institution Admin: applications of own institution. Adopter Admin: applications of the *default organisation* |
 | **Navigation** | Command line, or any tool that can send HTTPS requests |
 | **Prerequisites** | The [information for the application](create-an-api-key.md#information-for-the-application) is available: the API key, the AI4I Orchestrate URL and the Service ID. |
 
@@ -16,7 +16,7 @@ A test request confirms that the API key, the tier, the budget and the service w
 1. Select the sample for the task type of the service. The key must have permission for that task type.
 2. Replace `https://platform.example.org` with the AI4I Orchestrate URL, `YOUR_API_KEY` with the API key and the Service ID with your own.
 3. Send the request and compare the response with the sample.
-4. Ask the Admin or Institution Admin to confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
+4. Ask the Adopter Admin or Institution Admin to confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
 
 > [!IMPORTANT]
 > Send the API key only over HTTPS and only from a server. Do not include it in a web page, a mobile application or a shared document.
@@ -123,12 +123,12 @@ A blocked request returns a status code and a message. For example, an invalid A
 | `400` | The request format is invalid | Compare the request with the sample |
 | `401` | `UNAUTHENTICATED` | Check that the key is complete, and that it is not expired or revoked |
 | `403` | `INSUFFICIENT_PERMISSIONS` | [Add the permission](edit-an-api-key.md) for the task type to the key |
-| `403` | `NO_ACTIVE_TIER` or `TIER_DEACTIVATED` | The Admin [assigns an Active tier](../05-multi-tenancy/assign-tier-and-budget.md) to the institution |
-| `403` | `BUDGET_EXPIRED` | The Admin extends the [end date of the budget](../05-multi-tenancy/assign-tier-and-budget.md#change-an-assignment) |
-| `403` | The service is not available for the quota | The Admin maps the tier of the institution to the [service](../04-service-management/edit-a-service.md) |
+| `403` | `NO_ACTIVE_TIER` or `TIER_DEACTIVATED` | The Adopter Admin [assigns an Active tier](../05-multi-tenancy/assign-tier-and-budget.md) to the institution |
+| `403` | `BUDGET_EXPIRED` | The Adopter Admin extends the [end date of the budget](../05-multi-tenancy/assign-tier-and-budget.md#change-an-assignment) |
+| `403` | The service is not available for the quota | The Adopter Admin maps the tier of the institution to the [service](../04-service-management/edit-a-service.md) |
 | `404` | The service is not found | Check the Service ID, and that the service is published |
 | `429` | `BUDGET_EXHAUSTED` | [Increase the budget of the API key](edit-an-api-key.md). If its application has no unallocated budget, increase the budget of the application first, and if needed the budget of the institution |
-| `429` | `QUOTA_EXCEEDED` | Wait until the quota resets on the first day of the next month, or ask the Admin for a different tier |
+| `429` | `QUOTA_EXCEEDED` | Wait until the quota resets on the first day of the next month, or ask the Adopter Admin for a different tier |
 | `429` | The rate limit is reached | Wait one minute, then send fewer requests per minute. The limit covers all API keys of the institution, so requests from its other applications also count |
 | `502`, `503` | The service is unavailable | Send the request again later. Set a [service fallback](../06-applications/service-fallback.md) to reduce the effect |
 

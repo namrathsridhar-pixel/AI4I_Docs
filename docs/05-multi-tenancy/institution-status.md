@@ -7,7 +7,7 @@ The status of an institution determines whether its users can sign in and whethe
 | | |
 |---|---|
 | **Objective** | Suspend an institution, reactivate a suspended institution, or deactivate it. |
-| **Role** | Admin |
+| **Role** | Adopter Admin |
 | **Navigation** | **Manage > Institutions**, **Actions** column |
 | **Prerequisites** | The institution is already onboarded. |
 
@@ -27,10 +27,10 @@ The status of an institution determines whether its users can sign in and whethe
 | From | To | Condition |
 |---|---|---|
 | New | Pending Activation | The institution is created |
-| Pending Activation | Active | The contact sets a password. If email is not configured, the Admin [activates the institution](onboard-an-institution.md#procedure) |
-| Active | Suspended | The Admin suspends the institution |
-| Active, Suspended or Pending Activation | Deactivated | The Admin deactivates the institution |
-| Suspended or Deactivated | Active | The Admin activates the institution. Not possible if the institution was deactivated while it was Pending Activation |
+| Pending Activation | Active | The contact sets a password. If email is not configured, the Adopter Admin [activates the institution](onboard-an-institution.md#procedure) |
+| Active | Suspended | The Adopter Admin suspends the institution |
+| Active, Suspended or Pending Activation | Deactivated | The Adopter Admin deactivates the institution |
+| Suspended or Deactivated | Active | The Adopter Admin activates the institution. Not possible if the institution was deactivated while it was Pending Activation |
 
 ## Conditions
 

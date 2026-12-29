@@ -2,14 +2,14 @@
 
 # View and edit institutions
 
-The Admin has access to all institutions. An Institution Admin has view-only access to the details of their own institution.
+The Adopter Admin has access to all institutions. An Institution Admin has view-only access to the details of their own institution.
 
 | | |
 |---|---|
-| **Role** | Admin: all institutions. Institution Admin: own institution (view only) |
-| **Navigation** | Admin: **Manage > Institutions**<br/>Institution Admin: **Manage > Institution** |
+| **Role** | Adopter Admin: all institutions. Institution Admin: own institution (view only) |
+| **Navigation** | Adopter Admin: **Manage > Institutions**<br/>Institution Admin: **Manage > Institution** |
 
-## Admin view
+## Adopter Admin view
 
 ![Institution Management. A list of institutions with contact, email, status, tier, onboarding date and actions.](../assets/screen-institution-list.svg)
 
@@ -39,7 +39,7 @@ Select an institution to open its page:
 
 *Illustrative screen with sample data.*
 
-The **My Institution** tab shows the institution ID, status, contact name, email address, phone number and creation date, and the tier, budget, budget period, rate limit and monthly quotas. To request a different tier or a larger budget, contact the Admin. Use the **Users** tab to [manage users](institution-users.md) and the **Applications** tab to [manage applications](../06-applications/README.md).
+The **My Institution** tab shows the institution ID, status, contact name, email address, phone number and creation date, and the tier, budget, budget period, rate limit and monthly quotas. To request a different tier or a larger budget, contact the Adopter Admin. Use the **Users** tab to [manage users](institution-users.md) and the **Applications** tab to [manage applications](../06-applications/README.md).
 
 ## Editable details
 

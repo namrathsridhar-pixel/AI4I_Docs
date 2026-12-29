@@ -7,7 +7,7 @@ A service is a model hosted on a specific machine and made available through the
 | | |
 |---|---|
 | **Objective** | Create a service by linking a model to its endpoint, setting its price and choosing the tiers that can access it. |
-| **Role** | Admin, Moderator |
+| **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Services > Create Service** |
 | **Prerequisites** | The model is registered, at least one tier is Active, and AI4I Orchestrate can reach the endpoint where the model is hosted. |
 
@@ -16,7 +16,7 @@ A service is a model hosted on a specific machine and made available through the
 | Condition | If it is not met |
 |---|---|
 | The model is **Active** | The model is not listed under **Model Name** |
-| At least one tier is **Active** | **Create Service** is not shown. The Admin creates and activates a tier first. A Moderator can then create the service, but cannot create tiers |
+| At least one tier is **Active** | **Create Service** is not shown. The Adopter Admin creates and activates a tier first. A Moderator can then create the service, but cannot create tiers |
 | The tier has a quota for the model task type of the service | Requests for this task type are blocked for institutions on the tier |
 | AI4I Orchestrate can reach the endpoint and receives a valid response to its test request | An error is shown, and the service is not saved. By default, private and internal addresses are not accepted. If the models run on a private network, ask the implementation team to allow them |
 | The Service ID and the Service Name are unique, also among deleted services | An error is shown, and the service is not saved |
@@ -80,7 +80,7 @@ A translation service is priced at ₹20 for each 1M characters.
 
 | Issue | Resolution |
 |---|---|
-| **Create Service** is not shown | No tier is active. The Admin [activates a tier](../03-tier-management/create-a-tier.md) first |
+| **Create Service** is not shown | No tier is active. The Adopter Admin [activates a tier](../03-tier-management/create-a-tier.md) first |
 | An error is shown for the endpoint | For LLM, enter only the address and port, without a path. Check that AI4I Orchestrate can reach the endpoint where the model is hosted. If the endpoint requires authentication, enter the token |
 | An error is shown for the Service ID | The Service ID is already in use. The Service ID of a deleted service cannot be reused |
 | The model is not listed | The model is Deprecated, or belongs to another task type |
@@ -90,7 +90,7 @@ A translation service is priced at ₹20 for each 1M characters.
 | | |
 |---|---|
 | **Outcome** | The service is created and published. Institutions on the selected tiers can use it once they have a tier and budget assigned. |
-| **Next** | The Admin continues to [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md). |
+| **Next** | The Adopter Admin continues to [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md). |
 
 ---
 

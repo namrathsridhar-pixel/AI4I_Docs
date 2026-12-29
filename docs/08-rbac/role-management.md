@@ -8,10 +8,10 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 
 | Role | Responsibilities |
 |---|---|
-| **Admin** | Registers models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages the users and applications of any institution, and views, rotates or revokes its API keys<br/>Configures alerts, and monitors platform health, usage and budgets |
+| **Adopter Admin** | Registers models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages the users and applications of any institution, and views, rotates or revokes its API keys<br/>Configures alerts, and monitors platform health, usage and budgets |
 | **Moderator** | Registers models and their versions, and deprecates earlier versions<br/>Creates, edits, publishes, unpublishes and deletes services<br/>Reviews request logs for all institutions |
 | **Usage Viewer** | Reviews usage and spending for all institutions<br/>Receives the scheduled usage report by email |
-| **User** (Adopter User) | Explores available models through the portal. Added by the Admin, or self-registered. The role of a self-registered user cannot be changed |
+| **User** (Adopter User) | Explores available models through the portal. Added by the Adopter Admin, or self-registered. The role of a self-registered user cannot be changed |
 
 ## Institution roles
 
@@ -30,7 +30,7 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 ## Key points
 
 - Each user has one role at a time.
-- The implementation team provides the first Admin account. The first Institution Admin is the contact entered when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
+- The implementation team provides the first Adopter Admin account. The first Institution Admin is the contact entered when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
 
 ## Next step
 

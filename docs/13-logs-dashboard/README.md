@@ -2,11 +2,11 @@
 
 # Logs Dashboard
 
-The Logs Dashboard lists the API requests sent by the applications of **all institutions**, with the complete trace of each request. The Admin and Moderator see every institution. An Institution Admin sees only the requests of their own institution. Use it to investigate failed or slow requests.
+The Logs Dashboard lists the API requests sent by the applications of **all institutions**, with the complete trace of each request. The Adopter Admin and Moderator see every institution. An Institution Admin sees only the requests of their own institution. Use it to investigate failed or slow requests.
 
 | | |
 |---|---|
-| **Role** | Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Logs** |
 
 ## Investigation process

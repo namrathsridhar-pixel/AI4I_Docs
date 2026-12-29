@@ -6,7 +6,7 @@ The following tables define the permissions of each role. **All** refers to ever
 
 ## Models, services and tiers
 
-| Permission | Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | View models | Yes | Yes | - | Yes | - |
 | Register, deprecate or activate a model | Yes | Yes | - | - | - |
@@ -15,7 +15,7 @@ The following tables define the permissions of each role. **All** refers to ever
 
 ## Institutions, applications and API keys
 
-| Permission | Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | Create institutions and change their status | All | - | - | - | - |
 | View institution details | All | - | - | Own | - |
@@ -29,7 +29,7 @@ The following tables define the permissions of each role. **All** refers to ever
 
 ## Usage, alerts and logs
 
-| Permission | Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | View the Usage Dashboard | All | - | All | Own | - |
 | View logs and traces | All | All | - | Own | - |
@@ -40,14 +40,14 @@ The following tables define the permissions of each role. **All** refers to ever
 
 | Role | Available services |
 |---|---|
-| **Admin, Moderator, Institution Admin, User** | All services in the [Playground](../14-orchestrate-portal/playground.md) |
+| **Adopter Admin, Moderator, Institution Admin, User** | All services in the [Playground](../14-orchestrate-portal/playground.md) |
 | **Usage Viewer** | Not available |
 | **Guest** | LLM, ASR, TTS and NMT, up to 10 requests per hour for each service |
 | **Anonymous user** | One service (LLM by default), up to 5 requests per hour |
 
 ## Key points
 
-Every user with a personal account can also delete their account, except the Admin and the Moderator. Every user with a personal account can manage their own [profile](../14-orchestrate-portal/profile.md) and [password](../14-orchestrate-portal/password-management.md).
+Every user with a personal account can also delete their account, except the Adopter Admin and the Moderator. Every user with a personal account can manage their own [profile](../14-orchestrate-portal/profile.md) and [password](../14-orchestrate-portal/password-management.md).
 
 ## Next step
 

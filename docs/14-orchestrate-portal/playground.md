@@ -7,8 +7,8 @@ The Playground allows users to explore and test available models in the browser.
 | | |
 |---|---|
 | **Objective** | Explore the available model task types and try a service directly in the portal. |
-| **Role** | Admin, Moderator, Institution Admin, User, Guest, Anonymous user |
-| **Navigation** | Admin, Moderator and Institution Admin: **Playground**<br/>User and Guest: **Try > Explore**<br/>Anonymous user: portal home page |
+| **Role** | Adopter Admin, Moderator, Institution Admin, User, Guest, Anonymous user |
+| **Navigation** | Adopter Admin, Moderator and Institution Admin: **Playground**<br/>User and Guest: **Try > Explore**<br/>Anonymous user: portal home page |
 | **Prerequisites** | At least one service is published. |
 
 ## Conditions
@@ -88,7 +88,7 @@ To use an LLM service for other tasks, such as questions and summaries, [send a 
 | Issue | Resolution |
 |---|---|
 | **Sign in required** is shown | The service requires a signed-in user. [Sign in](authentication.md) first |
-| No service is listed | No service of this task type is published. Ask the Admin or a Moderator to publish one |
+| No service is listed | No service of this task type is published. Ask the Adopter Admin or a Moderator to publish one |
 | The **Translate** button is disabled | Select a service, a source language and a different target language, and enter the text |
 | An error is shown for the input | The input exceeds a limit. Reduce the text length or file size |
 
@@ -97,7 +97,7 @@ To use an LLM service for other tasks, such as questions and summaries, [send a 
 | | |
 |---|---|
 | **Outcome** | The output of the selected service is shown and can be reviewed in the portal. |
-| **Next** | To integrate the service into an application, the Admin or Institution Admin continues to [Create an API key](../07-api-key-management/create-an-api-key.md). Other roles ask one of them for a key. |
+| **Next** | To integrate the service into an application, the Adopter Admin or Institution Admin continues to [Create an API key](../07-api-key-management/create-an-api-key.md). Other roles ask one of them for a key. |
 
 ---
 

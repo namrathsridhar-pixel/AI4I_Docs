@@ -6,7 +6,7 @@ The model registry contains every AI model available in AI4I Orchestrate. A mode
 
 | | |
 |---|---|
-| **Role** | Admin and Moderator: manage. Institution Admin: view |
+| **Role** | Adopter Admin and Moderator: manage. Institution Admin: view |
 | **Navigation** | **Catalog > Models** |
 
 ## Model lifecycle

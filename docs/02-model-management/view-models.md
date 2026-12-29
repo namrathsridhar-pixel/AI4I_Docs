@@ -7,7 +7,7 @@ The model list shows every model in the registry, with its version, status, task
 | | |
 |---|---|
 | **Objective** | View the models in the registry. |
-| **Role** | Admin, Moderator, Institution Admin (view only) |
+| **Role** | Adopter Admin, Moderator, Institution Admin (view only) |
 | **Navigation** | **Catalog > Models** |
 | **Prerequisites** | At least one model is registered. |
 
@@ -33,7 +33,7 @@ The model list shows every model in the registry, with its version, status, task
 | 3 | **Columns** | Selects the columns to see |
 | 4 | **Actions** | Deprecates or activates a model. **NA** indicates an Active model without a service |
 
-Select a model to view its Model ID, version, status, task type, description, license, source, languages, domain, training dataset, adapter configuration and schema. The Admin and Moderator can also click **Create Service** or change the status here. For the Institution Admin, the panel is marked **Read-only**.
+Select a model to view its Model ID, version, status, task type, description, license, source, languages, domain, training dataset, adapter configuration and schema. The Adopter Admin and Moderator can also click **Create Service** or change the status here. For the Institution Admin, the panel is marked **Read-only**.
 
 ## Key points
 
@@ -46,7 +46,7 @@ Select a model to view its Model ID, version, status, task type, description, li
 | | |
 |---|---|
 | **Outcome** | The details of the models can be reviewed. |
-| **Next** | Admin and Moderator: continue to [Model versioning](model-versioning.md) or [Model status](model-status.md). Institution Admin: contact the Admin about a change to a model. |
+| **Next** | Adopter Admin and Moderator: continue to [Model versioning](model-versioning.md) or [Model status](model-status.md). Institution Admin: contact the Adopter Admin about a change to a model. |
 
 ---
 

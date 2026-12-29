@@ -22,7 +22,7 @@ Institutions share AI4I Orchestrate, but not their data. No institution can see 
 | **Institution Admin** | Own institution |
 | **Moderator** | Request logs of all institutions |
 | **Usage Viewer** | Usage and spending of all institutions |
-| **Admin** | All institutions |
+| **Adopter Admin** | All institutions |
 
 ## Key points
 

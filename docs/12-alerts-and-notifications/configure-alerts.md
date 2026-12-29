@@ -2,21 +2,21 @@
 
 # Configure alerts and notifications
 
-The Admin sets who receives each notification and alert, and at which values alerts are sent. The settings apply to all institutions. Notifications and metering alerts are configured on the **Metering** tab, and monitoring alerts on the **Monitoring** tab.
+The Adopter Admin sets who receives each notification and alert, and at which values alerts are sent. The settings apply to all institutions. Notifications and metering alerts are configured on the **Metering** tab, and monitoring alerts on the **Monitoring** tab.
 
 | | |
 |---|---|
 | **Objective** | Set the scope and recipient of each notification and alert, and the threshold values of each alert. |
-| **Role** | Admin |
+| **Role** | Adopter Admin |
 | **Navigation** | **Govern > Alerts & Notifications** |
-| **Prerequisites** | It is decided which items are mandatory for all institutions, which items the Admin receives, and the three threshold values of each alert. |
+| **Prerequisites** | It is decided which items are mandatory for all institutions, which items the Adopter Admin receives, and the three threshold values of each alert. |
 
 ## Conditions
 
 | Condition | If it is not met |
 |---|---|
 | To change the scope: the item is not **Key Rotated** | An error is shown. The scope of this item is always Global |
-| To send a copy to the Admin: the scope of the item is **Global** | The **Recipient** checkbox is disabled |
+| To send a copy to the Adopter Admin: the scope of the item is **Global** | The **Recipient** checkbox is disabled |
 | For an item with Institution scope: the institution is subscribed | The institution does not receive the item |
 | For a monitoring alert: a recipient is selected | The alert is not sent. No recipient is selected by default |
 | The three threshold values of an alert are different from each other. Metering alerts: whole percentages from 1 to 99. Error rates: greater than 0, up to 100%. Latency: greater than 0 seconds. Error rates and latency can have decimals | An error is shown, and the values cannot be applied |
@@ -24,7 +24,7 @@ The Admin sets who receives each notification and alert, and at which values ale
 
 ## Process flow
 
-![Configure notifications and metering alerts. Select the Notifications Catalog or the Alerts Catalog, set the scope and the copy to the Admin, change the threshold values for alerts only, and submit. If an item changed from Global to Institution scope, submit again in the confirmation dialog.](../assets/flow-configure-metering-alerts.svg)
+![Configure notifications and metering alerts. Select the Notifications Catalog or the Alerts Catalog, set the scope and the copy to the Adopter Admin, change the threshold values for alerts only, and submit. If an item changed from Global to Institution scope, submit again in the confirmation dialog.](../assets/flow-configure-metering-alerts.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -34,7 +34,7 @@ Use these steps for both notifications and metering alerts.
 
 1. In the left navigation, under **Govern**, click **Alerts & Notifications**. On the **Metering** tab, select **Notifications Catalog** or **Alerts Catalog**. To find an item, use **Search by name** or the **Scope** filter.
 2. Set the **Scope** of the item. Select **Global** to make it mandatory for every institution, or **Institution** to let each institution subscribe.
-3. Under **Recipient**, select the checkbox to send a copy to the Admin. This is available only for items with Global scope.
+3. Under **Recipient**, select the checkbox to send a copy to the Adopter Admin. This is available only for items with Global scope.
 4. **Alerts only:** To change the threshold values, click the **Edit thresholds** icon. Enter the three values, then click **Apply**.
 5. Click **Submit**. The number on the button shows how many items were changed. If an item changed from Global to Institution scope, review the confirmation dialog and click **Submit** again.
 
@@ -44,7 +44,7 @@ To clear the changes instead of saving them, click **Discard changes**. Submit t
 
 **Notifications Catalog**
 
-![Alerts and Notifications, Metering tab, Notifications Catalog. Each notification has a scope, a checkbox that sends a copy to the Admin, and a delivery channel.](../assets/screen-alerts-notifications.svg)
+![Alerts and Notifications, Metering tab, Notifications Catalog. Each notification has a scope, a checkbox that sends a copy to the Adopter Admin, and a delivery channel.](../assets/screen-alerts-notifications.svg)
 
 *Illustrative screen with sample data.*
 
@@ -52,7 +52,7 @@ To clear the changes instead of saving them, click **Discard changes**. Submit t
 |---|---|---|
 | 1 | Catalog tabs | Switch between **Notifications Catalog** and **Alerts Catalog** |
 | 2 | **Scope** | **Global**: mandatory for every institution. **Institution**: received only by institutions that subscribe |
-| 3 | **Recipient** | Sends a copy to the Admin. Disabled for Institution scope |
+| 3 | **Recipient** | Sends a copy to the Adopter Admin. Disabled for Institution scope |
 | 4 | **Delivery Channel** | Email. Cannot be changed |
 
 **Alerts Catalog**
@@ -76,7 +76,7 @@ To clear the changes instead of saving them, click **Discard changes**. Submit t
 
 1. Select the **Monitoring** tab. To find an alert, use **Search by name**.
 2. To change the threshold values of an alert, click the **Edit thresholds** icon. Enter the three values, then click **Apply**.
-3. Under **Recipient**, select **Admin**, **Moderator** or both. Every active user with a selected role receives the alert.
+3. Under **Recipient**, select **Adopter Admin**, **Moderator** or both. Every active user with a selected role receives the alert.
 4. Click **Submit**.
 
 ![Alerts and Notifications, Monitoring tab. Each service performance alert has recipients and three threshold values.](../assets/screen-alerts-monitoring.svg)
@@ -85,19 +85,19 @@ To clear the changes instead of saving them, click **Discard changes**. Submit t
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **Recipient** | Admin, Moderator or both. **None** is shown until a recipient is selected |
+| 1 | **Recipient** | Adopter Admin, Moderator or both. **None** is shown until a recipient is selected |
 | 2 | **Threshold Values** | The three values at which the alert is sent. Percentage for error rates, seconds for latency |
 
 ## Effect of a scope change
 
 | Change | Effect |
 |---|---|
-| **Global to Institution** | Every institution is unsubscribed and must subscribe again to receive the item. The copy to the Admin is turned off. The additional recipients of each institution are saved |
-| **Institution to Global** | Every institution receives the item, including institutions that were not subscribed. The copy to the Admin becomes available |
+| **Global to Institution** | Every institution is unsubscribed and must subscribe again to receive the item. The copy to the Adopter Admin is turned off. The additional recipients of each institution are saved |
+| **Institution to Global** | Every institution receives the item, including institutions that were not subscribed. The copy to the Adopter Admin becomes available |
 
 ## Key points
 
-- The Institution Admins of an institution always receive its Global items. The **Recipient** checkbox only adds a copy for the Admin.
+- The Institution Admins of an institution always receive its Global items. The **Recipient** checkbox only adds a copy for the Adopter Admin.
 - Each alert has three thresholds. Only their values can be changed. Thresholds cannot be added, removed or turned off.
 - **Grace Period Ending** and **API Key Expiring** are sent automatically and are not listed on this page.
 
@@ -106,7 +106,7 @@ To clear the changes instead of saving them, click **Discard changes**. Submit t
 | Issue | Resolution |
 |---|---|
 | An institution does not receive a notification or metering alert | Check its scope. For Institution scope, the Institution Admin must [subscribe](subscribe.md). Also confirm that email is configured for the deployment |
-| The Admin does not receive a copy | Select the checkbox under **Recipient** and click **Submit**. The checkbox is available only for Global scope |
+| The Adopter Admin does not receive a copy | Select the checkbox under **Recipient** and click **Submit**. The checkbox is available only for Global scope |
 | A monitoring alert is not received | Select a recipient on the **Monitoring** tab |
 | An error is shown for a threshold value | The value is a duplicate, or outside the range listed under [Conditions](#conditions) |
 

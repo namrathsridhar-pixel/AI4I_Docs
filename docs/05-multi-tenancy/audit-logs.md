@@ -6,7 +6,7 @@ The audit log records changes to the status of every institution in AI4I Orchest
 
 | | |
 |---|---|
-| **Role** | Admin |
+| **Role** | Adopter Admin |
 | **Navigation** | Available through the AI4I Orchestrate API. Request access from the implementation team |
 
 ## Record contents

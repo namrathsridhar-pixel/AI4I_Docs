@@ -7,31 +7,31 @@ This procedure covers the complete sequence from a new platform to the first req
 | | |
 |---|---|
 | **Objective** | Complete the full setup, from the registration of a model to the first request from an application. |
-| **Role** | Admin and Institution Admin |
+| **Role** | Adopter Admin and Institution Admin |
 | **Navigation** | AI4I Orchestrate portal |
-| **Prerequisites** | AI4I Orchestrate is deployed, and the implementation team has shared the Admin credentials. The Admin part of the [Readiness checklist](before-you-begin.md) is complete. The Institution Admin completes the other part during steps 5 to 7. |
+| **Prerequisites** | AI4I Orchestrate is deployed, and the implementation team has shared the Adopter Admin credentials. The Adopter Admin part of the [Readiness checklist](before-you-begin.md) is complete. The Institution Admin completes the other part during steps 5 to 7. |
 
 ## Process flow
 
-![End-to-end setup. The Admin registers a model, creates a tier, publishes a service and creates the institution. The Institution Admin sets a password from the activation email. The Admin assigns a tier and budget. The Institution Admin creates an application and an API key and adds the key to the application, which sends a test request.](../assets/flow-end-to-end-setup.svg)
+![End-to-end setup. The Adopter Admin registers a model, creates a tier, publishes a service and creates the institution. The Institution Admin sets a password from the activation email. The Adopter Admin assigns a tier and budget. The Institution Admin creates an application and an API key and adds the key to the application, which sends a test request.](../assets/flow-end-to-end-setup.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
-1. **Admin:** [Register a model](../02-model-management/register-a-model.md).
-2. **Admin:** [Create a tier](../03-tier-management/create-a-tier.md) and activate it.
-3. **Admin:** [Create a service](../04-service-management/create-a-service.md) for the model and publish it.
-4. **Admin:** [Create the institution](../05-multi-tenancy/onboard-an-institution.md).
+1. **Adopter Admin:** [Register a model](../02-model-management/register-a-model.md).
+2. **Adopter Admin:** [Create a tier](../03-tier-management/create-a-tier.md) and activate it.
+3. **Adopter Admin:** [Create a service](../04-service-management/create-a-service.md) for the model and publish it.
+4. **Adopter Admin:** [Create the institution](../05-multi-tenancy/onboard-an-institution.md).
 5. **Institution Admin:** Set a password using the activation email. Continue when the institution is **Active**.
-6. **Admin:** [Assign a tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) to the institution.
+6. **Adopter Admin:** [Assign a tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) to the institution.
 7. **Institution Admin:** [Create an application](../06-applications/create-an-application.md) and allocate a budget to it.
 8. **Institution Admin:** [Create an API key](../07-api-key-management/create-an-api-key.md) for the application.
 9. **Institution Admin:** Add the API key to the application, with the [other information that the application needs](../07-api-key-management/create-an-api-key.md#information-for-the-application). Share the key only through a secure channel.
 10. **Institution Admin:** [Send a test request](../07-api-key-management/send-a-test-request.md) with the API key. When the response is received, confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
 
 > [!NOTE]
-> If email is not configured for the deployment, the Admin activates the institution in step 5 and shares the sign-in credentials with the Institution Admin directly.
+> If email is not configured for the deployment, the Adopter Admin activates the institution in step 5 and shares the sign-in credentials with the Institution Admin directly.
 
 ## Key points
 

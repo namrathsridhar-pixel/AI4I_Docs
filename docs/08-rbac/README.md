@@ -6,10 +6,10 @@ Role-based access control (RBAC) defines what each user can see and do in the po
 
 | | |
 |---|---|
-| **Role** | Admin: all users. Institution Admin: users of their own institution |
-| **Navigation** | **Users** tab of the institution, or **Profile > Roles** for the Admin |
+| **Role** | Adopter Admin: all users. Institution Admin: users of their own institution |
+| **Navigation** | **Users** tab of the institution, or **Profile > Roles** for the Adopter Admin |
 
-![Roles by level. Adopter: Admin, Moderator, Usage Viewer and User. Institution: Institution Admin and User. Without a personal account: guest and anonymous user.](../assets/pic-role-levels.svg)
+![Roles by level. Adopter: Adopter Admin, Moderator, Usage Viewer and User. Institution: Institution Admin and User. Without a personal account: guest and anonymous user.](../assets/pic-role-levels.svg)
 
 ## In this section
 

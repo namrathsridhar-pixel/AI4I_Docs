@@ -8,7 +8,7 @@ Users sign in with an email address and password, or with Google single sign-on 
 |---|---|
 | **Objective** | Sign in to AI4I Orchestrate with the email address and password of an account, or with Google. |
 | **Role** | All users |
-| **Navigation** | Portal URL provided by the Admin or implementation team |
+| **Navigation** | Portal URL provided by the Adopter Admin or implementation team |
 | **Prerequisites** | The account is activated. An account with an email address and password also needs a password that is set. To create an account, see [Sign up](#sign-up). |
 
 ## Process flow
@@ -19,13 +19,13 @@ Users sign in with an email address and password, or with Google single sign-on 
 
 ## Procedure
 
-1. Open the AI4I Orchestrate link. If the home page opens, click **Sign in** in the top-right corner. The implementation team shares it with the Admin, and the Admin shares it with each Institution Admin.
+1. Open the AI4I Orchestrate link. If the home page opens, click **Sign in** in the top-right corner. The implementation team shares it with the Adopter Admin, and the Adopter Admin shares it with each Institution Admin.
 2. Sign in with one of the following methods:
    - **Email and password:** enter the **Email** and **Password**, then click **Sign In**.
    - **Google:** click **Sign in with Google** and select the Google account with the same email address. This method is available if it is enabled for the deployment.
 
 > [!NOTE]
-> The Usage Dashboard is the default home page of the Admin, Institution Admin and Usage Viewer. On a new deployment, it shows little or no data until institutions start using AI4I Orchestrate.
+> The Usage Dashboard is the default home page of the Adopter Admin, Institution Admin and Usage Viewer. On a new deployment, it shows little or no data until institutions start using AI4I Orchestrate.
 
 ## Field reference
 
@@ -52,7 +52,7 @@ Users sign in with an email address and password, or with Google single sign-on 
 2. Accept the Terms of Service and Privacy Policy and click **Sign Up**.
 3. Open the link in the verification email. The link can be used once and is valid for 48 hours by default.
 
-New accounts have the **User** role, which cannot be changed. If a person needs another role, the Admin [adds them as a user](../05-multi-tenancy/institution-users.md#add-adopter-users) instead.
+New accounts have the **User** role, which cannot be changed. If a person needs another role, the Adopter Admin [adds them as a user](../05-multi-tenancy/institution-users.md#add-adopter-users) instead.
 
 Institution users do not sign up. The Institution Admin account is created when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md), and the Institution Admin [adds the other users](../05-multi-tenancy/institution-users.md).
 
@@ -78,7 +78,7 @@ Open the menu in the top-right corner and click **Sign out**. This ends the user
 
 | Issue | Resolution |
 |---|---|
-| An error is shown at sign-in | Verify the credentials. If they are correct, the account may not be activated yet: open the verification or activation email first. The account or institution may also be suspended or deactivated. Contact the Admin or Institution Admin |
+| An error is shown at sign-in | Verify the credentials. If they are correct, the account may not be activated yet: open the verification or activation email first. The account or institution may also be suspended or deactivated. Contact the Adopter Admin or Institution Admin |
 | An error is shown for Google or Guest sign-in | The method is not enabled for the deployment. Use the email address and password |
 | The email address is already registered | Sign in with the existing account, or reset the password |
 | The verification link has expired | On the page that opens, enter the registered **Email** and click **Resend verification email**. Use the link in the new email |
@@ -87,8 +87,8 @@ Open the menu in the top-right corner and click **Sign out**. This ends the user
 
 | | |
 |---|---|
-| **Outcome** | The user is signed in. The Usage Dashboard opens for the Admin, Institution Admin and Usage Viewer. The Playground opens for the other roles. |
-| **Next** | Continue to [End-to-end setup](../00-introduction/end-to-end-setup.md) as Admin, or [Create an application](../06-applications/create-an-application.md) as Institution Admin. |
+| **Outcome** | The user is signed in. The Usage Dashboard opens for the Adopter Admin, Institution Admin and Usage Viewer. The Playground opens for the other roles. |
+| **Next** | Continue to [End-to-end setup](../00-introduction/end-to-end-setup.md) as Adopter Admin, or [Create an application](../06-applications/create-an-application.md) as Institution Admin. |
 
 ---
 

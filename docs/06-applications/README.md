@@ -6,8 +6,8 @@ An application is a solution built by an institution that uses AI services. Each
 
 | | |
 |---|---|
-| **Role** | Institution Admin: own institution. Admin: any institution, including the default organisation |
-| **Navigation** | Institution Admin: **Manage > Institution > Applications** tab<br/>Admin: **Manage > Institutions**, select the institution, **Applications** tab |
+| **Role** | Institution Admin: own institution. Adopter Admin: any institution, including the default organisation |
+| **Navigation** | Institution Admin: **Manage > Institution > Applications** tab<br/>Adopter Admin: **Manage > Institutions**, select the institution, **Applications** tab |
 
 ## Budget allocation
 
@@ -49,7 +49,7 @@ Search by name or domain. Select an application to view its details, budget, act
 
 ## Key points
 
-- The Admin manages the adopter's own applications under *default organisation*.
+- The Adopter Admin manages the adopter's own applications under *default organisation*.
 - An application cannot be deleted. To stop an application, [revoke its API keys](../07-api-key-management/revoke-an-api-key.md), then reduce its budget with the **Edit budget** icon.
 
 ---

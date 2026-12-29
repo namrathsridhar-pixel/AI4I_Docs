@@ -6,7 +6,7 @@ The service registry lists every service in AI4I Orchestrate, for all institutio
 
 | | |
 |---|---|
-| **Role** | Admin, Moderator |
+| **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Services** |
 
 ## Screen reference

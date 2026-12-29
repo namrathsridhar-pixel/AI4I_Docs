@@ -6,7 +6,7 @@ A service makes a model available to institutions. It connects the model to its 
 
 | | |
 |---|---|
-| **Role** | Admin, Moderator |
+| **Role** | Adopter Admin, Moderator |
 | **Navigation** | **Catalog > Services** |
 
 ## Service lifecycle
