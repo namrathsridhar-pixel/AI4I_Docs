@@ -38,7 +38,7 @@ You connect a registered model to its endpoint, set the price and select the tie
 | 2 | **Model Name** | Yes | Only active models are listed. The Model ID and submission date are filled in |
 | 3 | **Service ID** | Yes | Starts with the model name. Complete it with the machine name or another detail. Must be unique and cannot be changed later |
 | 4 | **Service Description** | No | 25-1000 characters |
-| 5 | **Endpoint** | Yes | The address where the model is hosted, starting with `http://` or `https://`. For LLM, enter the host address only, without a path such as `/v1/chat/completions` |
+| 5 | **Endpoint** | Yes | The address where the model is hosted, starting with `http://` or `https://`. See [What to enter as the endpoint](#what-to-enter-as-the-endpoint) |
 | 6 | **Authentication Token** | No | Only if the endpoint needs one. It is never shown again |
 | 7 | **Hardware Description** | No | 5-100 characters, for example NVIDIA: RTX 3090 |
 | 8 | **Unit Type** | Filled in | Depends on the task type, for example tokens for LLM |
@@ -48,6 +48,13 @@ You connect a registered model to its endpoint, set the price and select the tie
 | 12 | **Tier** | Yes, one or more | Only active tiers are listed |
 
 For task types other than LLM, you also enter a **Service Name**: 5-100 characters, using letters, numbers, hyphens and slashes.
+
+## What to enter as the endpoint
+
+| Task type | Enter | Example |
+|---|---|---|
+| **LLM** | The host address only. AI4I Orchestrate adds `/v1/chat/completions` itself | `https://host.example` |
+| **All other types** | The address given by the team that hosts the model | As given |
 
 ## Example
 
@@ -68,7 +75,7 @@ A translation service costs ₹20 for each 1,000,000 characters.
 | What you see | What to do |
 |---|---|
 | **Create Service** is not shown | No tier is active. [Activate a tier](../03-tier-management/create-a-tier.md) first |
-| The endpoint is refused | Check the address, and that the platform can reach it. If the endpoint needs a token, enter it |
+| The endpoint is refused | Check the address, and that the platform can reach it. For LLM, remove any path after the host. If the endpoint needs a token, enter it |
 | The Service ID is refused | It is already used. A deleted service's ID cannot be used again either |
 | The model is not listed | It is Deprecated, or it has another task type |
 

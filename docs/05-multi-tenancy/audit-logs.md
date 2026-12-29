@@ -16,7 +16,7 @@ The audit log records every change to an institution's status: who made it, when
 | Institution | Department of Agriculture |
 | Status before | Active |
 | Status after | Suspended |
-| Reason | Agreement renewal pending |
+| Reason, if one was given | Agreement renewal pending |
 | Changed by | The Adopter Admin who made the change |
 | Date and time | 15 January 2027, 10:42 |
 

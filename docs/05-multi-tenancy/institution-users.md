@@ -39,7 +39,9 @@ Add the people who need the portal, and choose what each one can do.
 
 ## Add the adopter's own staff
 
-The Adopter Admin adds staff in the same way: open **Manage > Institutions**, then *default organisation*, then the **Users** tab. The roles there are Adopter Admin, Moderator, Usage Viewer and User. Staff who only need the User role can also [sign up](../14-orchestrate-portal/authentication.md#sign-up) by themselves.
+The Adopter Admin adds staff in the same way: open **Manage > Institutions**, then *default organisation*, then the **Users** tab. The roles there are Adopter Admin, Moderator, Usage Viewer and User.
+
+Staff can also [sign up](../14-orchestrate-portal/authentication.md#sign-up) by themselves. They get the User role at first, and the Adopter Admin can [change it later](../08-rbac/assign-roles.md).
 
 ## Manage users
 
@@ -73,7 +75,7 @@ For **Suspend** and **Activate**, check the new status and click **Update**.
 |---|---|
 | The email is refused | It already belongs to another user. Use a different address |
 | You cannot suspend, delete or change the role of an Institution Admin | This person may be the last active Institution Admin. Give the role to someone else first. If this person is the institution's contact, ask the Adopter Admin to use **Change contact** first |
-| The user did not get an email | Use **Resend setup link**. If your deployment does not send emails, contact your Adopter Admin |
+| The user did not get an email | Use **Resend setup link**. If email is not set up for your deployment, ask your Adopter Admin to activate the account and share the sign-in details with you |
 
 ## Next
 

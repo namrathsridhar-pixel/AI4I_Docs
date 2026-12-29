@@ -39,7 +39,7 @@ Sign in with your email and password, or with Google. If you do not have an acco
 
 ## Sign up
 
-![Sign up: enter your details, open the link in the verification email, and sign in. New accounts have the User role.](../assets/flow-sign-up.svg)
+![Sign up: enter your details, open the link in the verification email, and sign in. New accounts get the User role, which the Adopter Admin can change later.](../assets/flow-sign-up.svg)
 
 *Each column shows who acts. The blue numbers match the steps below.*
 
@@ -47,7 +47,9 @@ Sign in with your email and password, or with Google. If you do not have an acco
 2. Accept the Terms of Service and Privacy Policy and click **Sign Up**.
 3. Open the link in the verification email. It is valid for 48 hours, unless your deployment sets another time.
 
-A new account has the **User** role. People who belong to an institution do not sign up here. The Institution Admin's account is created when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md), and the Institution Admin [adds everyone else](../05-multi-tenancy/institution-users.md).
+A new account gets the **User** role. The Adopter Admin can [change it later](../08-rbac/assign-roles.md).
+
+People who belong to an institution do not sign up here. The Institution Admin's account is created when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md), and the Institution Admin [adds everyone else](../05-multi-tenancy/institution-users.md).
 
 ## Sign out
 

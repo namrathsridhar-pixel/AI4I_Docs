@@ -39,7 +39,7 @@ This is the full path from a new platform to the first request from an applicati
 | What you see | What to do |
 |---|---|
 | **Create Service** is not shown | Activate at least one tier (step 2) |
-| The institution stays Pending Activation | Its contact has not set a password yet. Send the email again (step 5) |
+| The institution stays Pending Activation | Its contact has not set a password yet. Send the email again (step 5). If email is not set up, see [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md#steps) |
 | An API key cannot be created | Check that the institution has a tier and a current budget, and that the application has a budget share (steps 6 and 7) |
 
 ## Next

@@ -47,14 +47,14 @@ The Adopter Admin can also open **Profile > Roles**.
 ## Good to know
 
 - When the role of an institution's user changes, the user is signed out and signs in again with the new access.
-- People who sign up by themselves have the User role.
+- People who sign up by themselves get the User role at first. The Adopter Admin can change it later, in the same way as for any other user.
 
 ## If something goes wrong
 
 | What you see | What to do |
 |---|---|
 | The change is refused | The institution would have no active Institution Admin. Give the role to someone else first |
-| The role of a person who signed up cannot be changed | People who sign up by themselves can only have the User role. If this person needs another role, delete the account first, then add them again with that role |
+| You cannot find the person under **Profile > Roles** | That list shows only the adopter's own staff. For other people, open their institution's **Users** tab |
 
 ## Next
 

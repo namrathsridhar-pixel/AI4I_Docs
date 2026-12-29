@@ -25,6 +25,9 @@ You create the institution and name one contact. The contact sets a password fro
 
 The contact gets a second email that confirms the institution's name and the sign-in address.
 
+> [!NOTE]
+> **If email is not set up for your deployment**, the contact does not receive these emails. The Adopter Admin activates the institution and shares the sign-in details with the Institution Admin directly.
+
 ## Fields
 
 ![The Create Institution panel with organisation, contact name, email, phone number and the agreement checkbox.](../assets/screen-create-institution.svg)
@@ -43,7 +46,6 @@ The contact gets a second email that confirms the institution's name and the sig
 
 - The link in the email works once and is valid for 48 hours, unless your deployment sets another time.
 - You can onboard an institution before you decide its tier and budget.
-- If your deployment does not send emails, the Adopter Admin arranges the activation with the implementation team and shares the sign-in details with the contact directly.
 
 ## If something goes wrong
 
