@@ -10,15 +10,39 @@ AI4I Orchestrate has two levels of access. The **adopter** governs the platform,
 
 ## Capabilities
 
-| Need | Capability |
+### Centralised governance
+
+| Capability | What the platform provides |
 |---|---|
-| Offer multiple AI models through one platform | Registered models, made available through services with their own pricing |
-| Share the model capacity fairly | Tiers with monthly quotas and a rate limit |
-| Limit spend | Budgets for institutions, applications and API keys |
-| Keep institutions separate | Users, applications, API keys, usage and logs of each institution are kept separate |
-| Give applications secure access | API keys with permissions, a budget allocation and an expiry |
-| Keep applications working when a service is unavailable | Service fallback |
-| Operational visibility | Usage Dashboard, alerts, Logs Dashboard and monitoring |
+| **[Model registry](../02-model-management/README.md)** | One registry for the models of [11 task types](../09-ai-ml-model-types/README.md), including LLM, translation, speech and OCR. Each model has a version and a status: Active or Deprecated |
+| **[Service publishing](../04-service-management/README.md)** | Each model is offered as a service with its own endpoint, price and allowed tiers. The Admin or a Moderator publishes and unpublishes it |
+| **[Multi Tenancy](../05-multi-tenancy/README.md)** | Each institution has its own users, applications, API keys, budget, usage data and logs. No institution can see the data of another |
+| **[Role-based access control](../08-rbac/README.md)** | Five predefined roles define what each user can see and do: Admin, Moderator, Usage Viewer, Institution Admin and User |
+| **[API keys](../07-api-key-management/README.md)** | Each application authenticates with its own key. The key has permissions for selected task types, a budget and an expiry of up to 365 days. It can be rotated without downtime, or revoked immediately |
+
+### Usage limits and availability
+
+| Capability | What the platform provides |
+|---|---|
+| **[Tiers](../03-tier-management/README.md)** | A monthly quota for each task type, and a limit on requests per minute for each API key. Requests above a limit are blocked |
+| **[Service fallback](../06-applications/service-fallback.md)** | If a service is unavailable, requests are sent to a second service of the same task type. No change is required in the application |
+
+### Consumption oversight
+
+| Capability | What the platform provides |
+|---|---|
+| **[Pricing](../04-service-management/create-a-service.md)** | A price for each service, per 1K or 1M units. LLM services have separate prices for input, cached input and output tokens |
+| **[Budgets](how-access-works.md)** | A spending limit at three levels: institution, application and API key. When a budget is exhausted, requests are blocked |
+| **[Usage Dashboard](../11-usage-dashboard/README.md)** | Requests, success rate, consumption and spend, reported by institution, model, application and API key |
+
+### Operational visibility
+
+| Capability | What the platform provides |
+|---|---|
+| **[Alerts and notifications](../12-alerts-and-notifications/README.md)** | Emails when a quota or budget reaches 70%, 80% or 90% (default values), when error rate or latency exceeds a threshold, and when a tier, budget or API key changes |
+| **[Logs and traces](../13-logs-dashboard/README.md)** | A searchable list of requests, with the status and duration of each processing stage |
+| **[Platform monitoring](../14-orchestrate-portal/platform-monitoring.md)** | Grafana dashboards for latency, error rate, payload size, and CPU, memory and disk usage |
+| **[Audit log](../05-multi-tenancy/audit-logs.md)** | A record of each change to the status of an institution: who made it, when, and the reason |
 
 ## In this section
 
