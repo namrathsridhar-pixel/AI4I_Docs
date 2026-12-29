@@ -62,21 +62,15 @@ After setup, use these pages for day-to-day operations. To resolve an issue, see
 
 ## Sections by function
 
-| Function | Section | Scope |
-|---|---|---|
-| **Register AI models** | 1. [Model Hosting](docs/01-model-hosting/README.md) | Serving frameworks and hosting guidance |
-|  | 2. [Model Management](docs/02-model-management/README.md) | Model registration, versioning and status |
-|  | 4. [Service Management](docs/04-service-management/README.md) | Service endpoint, pricing, tiers and status |
-|  | 9. [AI/ML Model types](docs/09-ai-ml-model-types/README.md) | Supported task types and their units |
-| **Onboard institutions** | 5. [Multi Tenancy](docs/05-multi-tenancy/README.md) | Onboarding institutions, users, tier and budget assignment, and audit logs |
-|  | 6. [Applications](docs/06-applications/README.md) | Onboarding applications, budget allocation and service fallbacks |
-| **Allocate budget** | 3. [Tier Management](docs/03-tier-management/README.md) | Usage limits: quota and rate limit |
-| **Discover models** | 14. [Orchestrate Portal](docs/14-orchestrate-portal/README.md) | Sign-in, profile, playground, guides and monitoring |
-| **Authenticate** | 7. [API Key Management](docs/07-api-key-management/README.md) | Creating, editing, rotating and revoking API keys |
-|  | 8. [RBAC](docs/08-rbac/README.md) | Roles, responsibilities and permissions |
-| **Route** | 10. [Model Inferencing and Serving](docs/10-model-inferencing-and-serving/README.md) | API gateway, authentication and configuration |
-| **Meter** | 11. [Usage Dashboard](docs/11-usage-dashboard/README.md) | Usage, budgets and spend across institutions, models, applications and API keys |
-| **Monitor** | 12. [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) | Emails about quotas, budgets, tiers, API keys and service performance |
-|  | 13. [Logs Dashboard](docs/13-logs-dashboard/README.md) | Request logs and traces across all institutions |
+| Function | Sections |
+|---|---|
+| **Register AI models** | [Model Hosting](docs/01-model-hosting/README.md) &nbsp;·&nbsp; [Model Management](docs/02-model-management/README.md) &nbsp;·&nbsp; [Service Management](docs/04-service-management/README.md) &nbsp;·&nbsp; [AI/ML Model types](docs/09-ai-ml-model-types/README.md) |
+| **Onboard institutions** | [Multi Tenancy](docs/05-multi-tenancy/README.md) &nbsp;·&nbsp; [Applications](docs/06-applications/README.md) |
+| **Allocate budget** | [Tier Management](docs/03-tier-management/README.md) |
+| **Discover models** | [Orchestrate Portal](docs/14-orchestrate-portal/README.md) |
+| **Authenticate** | [API Key Management](docs/07-api-key-management/README.md) &nbsp;·&nbsp; [RBAC](docs/08-rbac/README.md) |
+| **Route** | [Model Inferencing and Serving](docs/10-model-inferencing-and-serving/README.md) |
+| **Meter** | [Usage Dashboard](docs/11-usage-dashboard/README.md) |
+| **Monitor** | [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Logs Dashboard](docs/13-logs-dashboard/README.md) |
 
 See the [full table of contents](SUMMARY.md) for every page, and [Documentation conventions](docs/00-introduction/documentation-conventions.md) for the flowchart legend and page structure.
