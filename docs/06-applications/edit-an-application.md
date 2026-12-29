@@ -26,7 +26,7 @@ The budget allocation of an application is a percentage of the institution's bud
 
 ## Procedure
 
-1. Open the **Applications** tab to view the applications and their budget allocations. Click the **Edit budget** icon next to the application you want to update.
+1. Open the **Applications** tab to view the applications and their budget allocations. Click the **Edit budget** icon in the **Actions** column of the application.
 2. Review the **Allocated**, **Consumed** and **Remaining (Institution)** amounts.
 3. Enter the new percentage within the **Allowed Range**, then click **Save Changes**. The allocation cannot be reduced below the amount already spent, or below the amount allocated to its API keys.
 
@@ -59,12 +59,12 @@ To view the details of an application, click the application in the list. The de
 | The value is below the allowed range | Reduce the budgets of the application's API keys first, or enter a higher percentage |
 | The value is above the allowed range | Reduce the allocation of another application, or request a budget increase from the Adopter Admin |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The changes are saved, and the new budget allocation applies immediately. |
-| **Next** | Continue to [Service fallback](service-fallback.md). |
+| **Related task** | Continue to [Service fallback](service-fallback.md). |
 
 ---
 

@@ -75,12 +75,12 @@ The Standard tier has a quota of 1M translation characters a month. On 10 Jan 20
 | The quota field cannot be edited | Quotas are changed only through **Schedule a change** |
 | An additional task type is required | Task types cannot be added to an existing tier. Create a new tier that includes the task type |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The changes are saved to the tier, or the quota change is scheduled. |
-| **Next** | Continue to [Tier status](tier-status.md). |
+| **Related task** | Continue to [Tier status](tier-status.md). |
 
 ---
 

@@ -34,7 +34,7 @@ A service is a model hosted on a specific machine and made available through the
 3. The **Service ID** starts with the model name, which is filled in automatically. Complete it with the machine name or other details that identify this service, then enter a **Service Description**. For task types other than LLM, also enter a **Service Name**. Enter the **Endpoint** where the model is hosted. For LLM, enter only the address and port of the model server, for example `https://host.example:8000`, because AI4I Orchestrate adds the path. For every other task type, enter the full URL, for example `https://host.example:8000/v2/models/sample/infer`. The endpoint is required for every model task type, including NLP. If the endpoint requires authentication, also enter its **Authentication Token**. Otherwise, leave the token blank. Add a **Hardware Description**, such as NVIDIA: RTX 3090.
 4. The **Unit Type** is filled in automatically for the selected task type, such as tokens for LLM or characters for NMT. Select the **Unit Size**. For LLM services, enter the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for that unit size. All three prices are required and can be zero. For other task types, enter the **Price per unit size**. The default **Currency** is INR. Under **Tier**, select at least one tier that should have access to the service. Select tiers that have a quota for this model task type.
 5. Click **Create Service**. AI4I Orchestrate tests the endpoint before it saves the service.
-6. In Services Management, click the publish icon next to the new service, then click **Confirm** in the confirmation dialog.
+6. In Services Management, click the publish icon in the **Actions** column of the new service, then click **Confirm** in the confirmation dialog.
 
 > [!NOTE]
 > For a configuration where the numerical spend should equal the number of units consumed, set **Unit Size** and each applicable price to 1,000. For LLM services, set all three token prices to this value. The dashboard still reports spend in the selected currency.
@@ -85,12 +85,12 @@ A translation service is priced at ₹20 for each 1M characters.
 | An error is shown for the Service ID | The Service ID is already in use. The Service ID of a deleted service cannot be reused |
 | The model is not listed | The model is Deprecated, or belongs to another task type |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The service is created and published. Institutions on the selected tiers can use it once they have a tier and budget assigned. |
-| **Next** | The Adopter Admin continues to [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md). |
+| **Related task** | The Adopter Admin continues to [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md). |
 
 ---
 

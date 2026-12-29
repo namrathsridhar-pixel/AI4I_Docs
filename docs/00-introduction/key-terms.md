@@ -60,7 +60,7 @@ The following terms are used throughout this documentation.
 - Quota limits total monthly usage. The rate limit controls how quickly requests are sent.
 - AI4I Orchestrate calculates spend only. Invoicing and payment collection happen outside AI4I Orchestrate.
 
-## Next step
+## Related task
 
 See [How access works](how-access-works.md) for the relationship between these terms.
 

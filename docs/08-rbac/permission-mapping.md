@@ -49,7 +49,7 @@ The following tables define the permissions of each role. **All** refers to ever
 
 Every user with a personal account can also delete their account, except the Adopter Admin and the Moderator. Every user with a personal account can manage their own [profile](../14-orchestrate-portal/profile.md) and [password](../14-orchestrate-portal/password-management.md).
 
-## Next step
+## Related task
 
 [Assign a role](assign-roles.md) to a user.
 

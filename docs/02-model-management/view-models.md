@@ -41,12 +41,12 @@ Select a model to view its Model ID, version, status, task type, description, li
 - The **Status**, **Created At** and **No. of Services** columns are hidden by default. Select them under **Columns**.
 - An Active model without a service shows **NA** in the **Actions** column. The number of services is shown in **No. of Services**.
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The details of the models can be reviewed. |
-| **Next** | Adopter Admin and Moderator: continue to [Model versioning](model-versioning.md) or [Model status](model-status.md). Institution Admin: contact the Adopter Admin about a change to a model. |
+| **Related task** | Adopter Admin and Moderator: continue to [Model versioning](model-versioning.md) or [Model status](model-status.md). Institution Admin: contact the Adopter Admin about a change to a model. |
 
 ---
 

@@ -81,12 +81,12 @@ An Institution Admin manages which optional notifications **and** alerts their i
 | A user is not listed as a recipient | The user is not active, or is an Institution Admin and already receives the item |
 | An optional item is no longer received | The Adopter Admin changed its scope, which unsubscribes all institutions. Subscribe again |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The Institution Admins and the added recipients receive the mandatory and subscribed items by email. |
-| **Next** | Continue to [Email delivery rules](delivery.md). |
+| **Related task** | Continue to [Email delivery rules](delivery.md). |
 
 ---
 

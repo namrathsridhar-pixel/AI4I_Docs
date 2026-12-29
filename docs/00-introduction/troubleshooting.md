@@ -99,7 +99,6 @@ This page lists the issues described in this documentation, grouped by section. 
 | Issue | Page |
 |---|---|
 | The change is not allowed | [User and role assignment](../08-rbac/assign-roles.md#troubleshooting) |
-| The user is not listed under **Profile > Roles** | [User and role assignment](../08-rbac/assign-roles.md#troubleshooting) |
 
 ## Alerts & Notifications
 
@@ -142,7 +141,7 @@ For status codes such as `401`, `403` and `429`, see [Error responses](../07-api
 
 If a request fails, note its **Trace ID** from the [Logs Dashboard](../13-logs-dashboard/view-traces.md). It identifies the request when support is needed.
 
-## Next step
+## Related task
 
 Review the requirements of each component in [Dependencies](dependencies.md).
 

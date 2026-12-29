@@ -19,7 +19,7 @@ Revoking a key stops it immediately and permanently. The unused budget of the ke
 
 ## Procedure
 
-1. In API Key Management, click the **Revoke key** icon next to the key. During a rotation, the icon is on the **New Key** row.
+1. In API Key Management, click the **Revoke key** icon in the **Actions** column of the key. During a rotation, the icon is on the **New Key** row.
 2. In the confirmation dialog, review the **Total Allocated**, **Already Consumed** and **Unused** amounts. The unused amount returns to the application.
 3. Click **Revoke API Key** to confirm.
 
@@ -45,12 +45,12 @@ Revoking a key stops it immediately and permanently. The unused budget of the ke
 | The application still requires access | [Create a new key](create-an-api-key.md) and update the application |
 | The key was lost or exposed, or must be replaced | [Rotate the key](rotate-an-api-key.md#rotate-or-revoke) instead |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The key immediately stops authenticating requests, and its unused budget returns to the application. |
-| **Next** | Continue to [Create an API key](create-an-api-key.md) if the application still needs access. |
+| **Related task** | Continue to [Create an API key](create-an-api-key.md) if the application still needs access. |
 
 ---
 

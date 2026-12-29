@@ -28,7 +28,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 ## Procedure
 
 1. In the left navigation, under **Manage**, click **API Keys**. Use the search box and the application, permission and status filters to find the key.
-2. To rename the key or change its permissions, click the **Update key** icon next to it. To change its budget, click the **Edit Budget** icon next to it. To change the budgets of several keys of one application, click **Bulk Update Budgets** at the top of the page.
+2. To rename the key or change its permissions, click the **Update key** icon in its **Actions** column. To change its budget, click the **Edit Budget** icon next to it. To change the budgets of several keys of one application, click **Bulk Update Budgets** at the top of the page.
 3. Make the change and save it:
    - **Name or permissions:** update the **Key Name** or **Permissions**, then click **Save Changes**.
    - **Budget of one key:** review the **Allocated**, **Consumed** and **Remaining** amounts. Enter the new allocation as a percentage of the application's budget, within the **Allowed Range**, then click **Save Changes**.
@@ -68,12 +68,12 @@ In **Edit Budget**, **Remaining** is the budget of the application that is not a
 | The icons are disabled | The key is not Active. If its institution is suspended, the key returns to Active when the Adopter Admin reactivates the institution. If the key is expired, revoke it to return its unused budget, then create a new key. If it is revoked, create a new key |
 | An error is shown for the budget | The value is outside the **Allowed Range** shown in the dialog |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The budget, name or permissions of the selected key are updated. The key value does not change. |
-| **Next** | Continue to [Rotate an API key](rotate-an-api-key.md). |
+| **Related task** | Continue to [Rotate an API key](rotate-an-api-key.md). |
 
 ---
 

@@ -29,7 +29,7 @@ The audit log records changes to the status of every institution in AI4I Orchest
 - The first activation, when the contact sets a password, is also recorded.
 - To review API requests, use the [Logs Dashboard](../13-logs-dashboard/README.md).
 
-## Next step
+## Related task
 
 Return to [Institution status](institution-status.md).
 

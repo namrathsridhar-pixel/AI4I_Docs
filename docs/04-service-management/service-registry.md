@@ -37,7 +37,7 @@ Select a service to view its status, model, Service ID, endpoint, hardware, pric
 - Availability is informational. It does not change the status of the service.
 - To find out whether a [service fallback](../06-applications/service-fallback.md) is possible, filter by **Task Type** and the **Published** status, then check the **Tier** column. At least two services must have the same tier.
 
-## Next step
+## Related task
 
 [Change the service status](service-status.md) or [edit the service](edit-a-service.md).
 

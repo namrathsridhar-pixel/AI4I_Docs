@@ -47,12 +47,12 @@ This procedure covers the complete sequence from a new platform to the first req
 | The institution remains in Pending Activation | The contact has not set a password. Resend the activation email (step 5). If email is not configured, see [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md#procedure) |
 | An API key cannot be created | Confirm that the institution has a tier and a current budget, and that the application has a budget allocation (steps 6 and 7) |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The application can access AI models within the quota of its tier and its allocated budget. |
-| **Next** | Continue to [Register a model](../02-model-management/register-a-model.md) for the first step. After setup, review platform activity in the [Usage Dashboard](../11-usage-dashboard/README.md) and configure [Alerts & Notifications](../12-alerts-and-notifications/README.md). |
+| **Related task** | Continue to [Register a model](../02-model-management/register-a-model.md) for the first step. After setup, review platform activity in the [Usage Dashboard](../11-usage-dashboard/README.md) and configure [Alerts & Notifications](../12-alerts-and-notifications/README.md). |
 
 ---
 

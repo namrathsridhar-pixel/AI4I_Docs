@@ -78,12 +78,12 @@ The chart shows when requests were sent and how many of them failed. Each bar is
 - Fallback requests are included in the total number of requests.
 - Quota utilisation always refers to the current calendar month. The selected date range does not affect it.
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The request volume, success rate and quota usage of institutions can be reviewed. |
-| **Next** | Continue to the [Model](model.md) report. |
+| **Related task** | Continue to the [Model](model.md) report. |
 
 ---
 

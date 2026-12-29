@@ -45,12 +45,12 @@ A new version is registered with the **same model name** and a **new version ide
 | An error is shown for the version | The version is already registered, or the limit of active versions is reached. Enter a new version, or deprecate an earlier one |
 | It is unclear whether the earlier version is in use | Review the requests for its services in the [Model tab](../11-usage-dashboard/model.md) of the Usage Dashboard |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | Applications use the new version, and the earlier version is **Deprecated**. |
-| **Next** | Continue to [Model status](model-status.md) for the conditions of deprecation. |
+| **Related task** | Continue to [Model status](model-status.md) for the conditions of deprecation. |
 
 ---
 

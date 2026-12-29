@@ -92,12 +92,12 @@ To use an LLM service for other tasks, such as questions and summaries, [send a 
 | The **Translate** button is disabled | Select a service, a source language and a different target language, and enter the text |
 | An error is shown for the input | The input exceeds a limit. Reduce the text length or file size |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The output of the selected service is shown and can be reviewed in the portal. |
-| **Next** | To integrate the service into an application, the Adopter Admin or Institution Admin continues to [Create an API key](../07-api-key-management/create-an-api-key.md). Other roles ask one of them for a key. |
+| **Related task** | To integrate the service into an application, the Adopter Admin or Institution Admin continues to [Create an API key](../07-api-key-management/create-an-api-key.md). Other roles ask one of them for a key. |
 
 ---
 

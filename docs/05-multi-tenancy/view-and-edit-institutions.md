@@ -58,7 +58,7 @@ When the contact is changed, the contact name and email address change immediate
 - Email addresses are partially masked in the list.
 - Institutions cannot be deleted. To end access, [deactivate](institution-status.md) the institution. This permanently revokes its API keys. An institution that was active before can be reactivated later, and new API keys must then be created.
 
-## Next step
+## Related task
 
 [Assign a tier and budget](assign-tier-and-budget.md) or [change the institution status](institution-status.md).
 

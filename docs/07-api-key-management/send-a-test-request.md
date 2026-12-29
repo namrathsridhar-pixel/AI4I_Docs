@@ -138,12 +138,12 @@ A blocked request returns a status code and a message. For example, an invalid A
 - A test request counts against the quota and budget in the same way as any other request.
 - Requests that are blocked because the key is invalid, or because a rate limit, budget or quota is reached, are not listed in the Logs Dashboard.
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The application receives a successful response, and the request is listed in the Logs Dashboard. |
-| **Next** | Connect the application, then track its requests in the [Usage Dashboard](../11-usage-dashboard/README.md). |
+| **Related task** | Connect the application, then track its requests in the [Usage Dashboard](../11-usage-dashboard/README.md). |
 
 ---
 

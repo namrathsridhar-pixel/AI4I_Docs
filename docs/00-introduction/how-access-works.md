@@ -38,7 +38,7 @@ AI4I Orchestrate validates each API request in the following order.
 - The budget is shared in three levels: institution, application and API key. When an API key has used its allocation, only the requests of that key are blocked, and other keys keep working. To unblock the key, [increase its budget](../07-api-key-management/edit-an-api-key.md). When the whole budget of the institution is used, all its keys are blocked.
 - The rate limit is defined on the tier. It applies to each institution as a whole: requests from all its API keys are counted together. The count resets every minute.
 
-## Next step
+## Related task
 
 Continue with [Roles and navigation](roles-and-menu.md), or proceed to the [End-to-end setup](end-to-end-setup.md).
 

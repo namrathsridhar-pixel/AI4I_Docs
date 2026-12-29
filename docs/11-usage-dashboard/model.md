@@ -54,12 +54,12 @@ The total, 41.2M in this example, is shown in the LLM row itself. It counts agai
 - **Successful** and **Failed** show the percentage of requests with each result.
 - **Overall Success Rate** and **Most Used Model** always cover all task types.
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | Demand and performance can be compared across models and services. |
-| **Next** | Continue to the [Budget](budget.md) report. |
+| **Related task** | Continue to the [Budget](budget.md) report. |
 
 ---
 

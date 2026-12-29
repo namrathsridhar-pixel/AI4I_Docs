@@ -51,8 +51,8 @@ The following flow applies to the deletion of a service.
 
 ## Procedure
 
-1. In the left navigation, under **Catalog**, click **Services** to open Services Management. If the service is **Published**, click the unpublish icon next to it, then click **Confirm** in the confirmation dialog. If it is already **Unpublished**, continue with step 2.
-2. Click the delete icon next to the service. In the confirmation dialog, click **Confirm**.
+1. In the left navigation, under **Catalog**, click **Services** to open Services Management. If the service is **Published**, click the unpublish icon in its **Actions** column, then click **Confirm** in the confirmation dialog. If it is already **Unpublished**, continue with step 2.
+2. Click the delete icon in the **Actions** column of the service. In the confirmation dialog, click **Confirm**.
 
 > [!IMPORTANT]
 > Unpublishing a service immediately stops access for institutions and their applications. They can use it again once it is published. Deletion cannot be undone.
@@ -69,12 +69,12 @@ The following flow applies to the deletion of a service.
 | The service cannot be published | The model is Deprecated. [Activate the model](../02-model-management/model-status.md) first |
 | The service cannot be deleted | The service is Published. Unpublish it first (step 1) |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | Publishing makes the service available for access. Unpublishing stops access. A deleted service is removed permanently. |
-| **Next** | After a deletion, return to the [Service registry](service-registry.md). To update an existing service, continue to [Edit a service](edit-a-service.md). |
+| **Related task** | After a deletion, return to the [Service registry](service-registry.md). To update an existing service, continue to [Edit a service](edit-a-service.md). |
 
 ---
 

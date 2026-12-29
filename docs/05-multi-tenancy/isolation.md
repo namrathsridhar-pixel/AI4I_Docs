@@ -28,7 +28,7 @@ Institutions share AI4I Orchestrate, but not their data. No institution can see 
 
 Institutions on the same tier have the same quota and rate limit, but these are counted separately for each institution. The requests of one institution do not reduce the limits of another. Each institution also has its own budget.
 
-## Next step
+## Related task
 
 See [Resource-level access control](../08-rbac/resource-access.md) for the validation of access.
 

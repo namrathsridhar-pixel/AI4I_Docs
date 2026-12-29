@@ -49,7 +49,7 @@ LLM and speech services are also available in the OpenAI API format. An existing
 - The list of LLM services can include services outside the tier of the institution. Requests to those services return `403`.
 - Pipelines, which combine several task types in one request, are not available in the current product.
 
-## Next step
+## Related task
 
 [Register a model](../02-model-management/register-a-model.md), or test a service in the [Playground](../14-orchestrate-portal/playground.md).
 

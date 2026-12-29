@@ -70,7 +70,7 @@ Check each item before you start the setup, so that the details needed at each s
 
 An institution can be onboarded before its tier and budget are decided, and they can be assigned later. The applications of the institution cannot access any models until it has both a tier and a budget.
 
-## Next step
+## Related task
 
 Continue to the [End-to-end setup](end-to-end-setup.md).
 

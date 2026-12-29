@@ -59,12 +59,12 @@ A service can be edited while it is published. Institutions keep access during t
 | The changes are not saved | The new endpoint did not respond. Check the endpoint, then click **Save Changes** again |
 | A different model or Service ID is required | These values are not editable. [Create a new service](create-a-service.md) |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The changes are saved to the service, and its status is unchanged. |
-| **Next** | Continue to [Service registry](service-registry.md) to review the updated configuration. |
+| **Related task** | Continue to [Service registry](service-registry.md) to review the updated configuration. |
 
 ---
 

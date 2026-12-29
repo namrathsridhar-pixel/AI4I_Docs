@@ -64,12 +64,12 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 | The email address is incorrect | While the institution is in Pending Activation, click the edit icon, click **Correct email**, enter the address and click **Save Changes**. A new activation link is sent |
 | An error is shown for the email address | The address is registered to another user. Enter a different address |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The institution and its Institution Admin account are **Active**, and the password is set. |
-| **Next** | Continue to [Assign tier and budget](assign-tier-and-budget.md), so that the Institution Admin can manage applications and API keys within those limits. |
+| **Related task** | Continue to [Assign tier and budget](assign-tier-and-budget.md), so that the Institution Admin can manage applications and API keys within those limits. |
 
 ---
 

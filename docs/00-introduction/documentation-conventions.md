@@ -18,7 +18,8 @@ Every task page follows the same structure, and every flowchart uses the same no
 | **Field reference** | Each field, whether it is required, and what it accepts |
 | **Key points** | Rules and limits to remember |
 | **Troubleshooting** | Common issues and their resolution |
-| **Outcome and Next** | The result of the completed task, and the page to continue with |
+| **Outcome and related task** | The result of the completed task, and another task that often follows it |
+| **Links at the end of the page** | The previous and next pages, in the order of the menu |
 
 ## Flowchart notation
 
@@ -51,7 +52,7 @@ Input fields accept full numbers only. For example, enter `10000000` for 10M.
 
 Values described as *default* are configurable for each deployment. Confirm the values that apply to your deployment with the implementation team.
 
-## Next step
+## Related task
 
 Return to the [Introduction](README.md).
 

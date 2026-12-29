@@ -38,12 +38,12 @@ Seven indicators summarise the adoption and growth of AI4I Orchestrate across al
 
 Each metric has a fixed period. The selected date range does not affect these values.
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | Platform-wide activity can be assessed in Platform Overview. |
-| **Next** | Continue to the [Institutions](institutions.md) report. |
+| **Related task** | Continue to the [Institutions](institutions.md) report. |
 
 ---
 

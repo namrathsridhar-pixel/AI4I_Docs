@@ -78,12 +78,12 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 | The name and version are already registered | Enter a new version |
 | The limit of active versions is reached | [Deprecate](model-status.md) an earlier version. The default limit is five active versions for each model |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The model appears in Model Management with its version, task type and **Active** status. |
-| **Next** | To make the model available to institutions, continue to [Create a tier](../03-tier-management/create-a-tier.md) and [Create a service](../04-service-management/create-a-service.md). |
+| **Related task** | To make the model available to institutions, continue to [Create a tier](../03-tier-management/create-a-tier.md) and [Create a service](../04-service-management/create-a-service.md). |
 
 ---
 

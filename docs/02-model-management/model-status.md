@@ -45,7 +45,7 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 ## Procedure
 
 1. In the left navigation, under **Catalog**, click **Models** to open Model Management. In the model list, review the name, version, task type and status of each model. Use the search and filters to find a model. To see the status, click **Columns** and select **Status**.
-2. Click the **Deprecate model** toggle next to the model.
+2. Click the **Deprecate model** toggle in the **Actions** column of the model.
 3. In the confirmation dialog, click **Confirm**.
 
 To reactivate a deprecated model, click the **Activate model** toggle next to it, then click **Confirm** in the confirmation dialog.
@@ -65,12 +65,12 @@ To reactivate a deprecated model, click the **Activate model** toggle next to it
 | The toggle is disabled | At least one service of the model is published. [Unpublish](../04-service-management/service-status.md) it first |
 | The model cannot be activated | The limit of active versions is reached. Deprecate another version first |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | Model Management shows the updated status of the model as **Deprecated** or **Active**. |
-| **Next** | Continue to [Service status](../04-service-management/service-status.md). |
+| **Related task** | Continue to [Service status](../04-service-management/service-status.md). |
 
 ---
 

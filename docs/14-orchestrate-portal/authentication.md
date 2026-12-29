@@ -83,12 +83,12 @@ Open the menu in the top-right corner and click **Sign out**. This ends the user
 | The email address is already registered | Sign in with the existing account, or reset the password |
 | The verification link has expired | On the page that opens, enter the registered **Email** and click **Resend verification email**. Use the link in the new email |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The user is signed in. The Usage Dashboard opens for the Adopter Admin, Institution Admin and Usage Viewer. The Playground opens for the other roles. |
-| **Next** | Continue to [End-to-end setup](../00-introduction/end-to-end-setup.md) as Adopter Admin, or [Create an application](../06-applications/create-an-application.md) as Institution Admin. |
+| **Related task** | Continue to [End-to-end setup](../00-introduction/end-to-end-setup.md) as Adopter Admin, or [Create an application](../06-applications/create-an-application.md) as Institution Admin. |
 
 ---
 

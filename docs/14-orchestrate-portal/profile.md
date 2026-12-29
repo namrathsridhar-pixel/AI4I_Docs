@@ -26,7 +26,7 @@ Click **Edit** to update the full name, phone number or timezone, then click **S
 | **Timezone** | Saved with the profile. Dates and times in lists are shown in the local time of the browser. The Usage Dashboard uses India Standard Time (IST) |
 | **Username** and **Email** | Cannot be changed |
 
-The Profile page also has the **Change Password** tab, see [Password management](password-management.md). For the Adopter Admin, it has the **Roles** tab, see [User and role assignment](../08-rbac/assign-roles.md#assignment-through-the-profile-page).
+The Profile page also has the **Change Password** tab, see [Password management](password-management.md). For the Adopter Admin, it has the **Roles** tab, see [User and role assignment](../08-rbac/assign-roles.md#procedure).
 
 ## Process flow
 
@@ -56,12 +56,12 @@ The following flow applies to the deletion of an account.
 |---|---|
 | The account cannot be deleted | If the user is the only active Institution Admin, [assign the role](../08-rbac/assign-roles.md) to another user first. An Adopter Admin or Moderator account cannot be deleted from this page |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The profile details are updated, or the account is deleted, depending on the action completed. |
-| **Next** | Continue to [Password management](password-management.md) to change a password. |
+| **Related task** | Continue to [Password management](password-management.md) to change a password. |
 
 ---
 

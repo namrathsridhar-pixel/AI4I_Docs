@@ -50,7 +50,7 @@ An institution requires a tier and a budget before its applications can use any 
 
 ## Change an assignment
 
-Click the **Manage Tier** icon next to the institution.
+Click the **Manage Tier** icon in the **Actions** column of the institution.
 
 | To change | Do this | Takes effect |
 |---|---|---|
@@ -72,12 +72,12 @@ Click the **Manage Tier** icon next to the institution.
 | **Budget expired** is shown | The budget period has ended, and requests are blocked. Extend the end date, then increase the budget if required |
 | Applications cannot access a service | Confirm that the tier includes the published service |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The institution has an assigned tier and budget. Its Institution Admin can create applications and API keys to access models within the quotas of the tier and the allocated budget. |
-| **Next** | Continue to [Create an application](../06-applications/create-an-application.md). |
+| **Related task** | Continue to [Create an application](../06-applications/create-an-application.md). |
 
 ---
 

@@ -90,12 +90,12 @@ No change is required in the application. It continues to call the primary servi
 | The services cannot be loaded | Click **Retry** |
 | A saved fallback is marked as unavailable | Its service is unpublished or no longer mapped to the tier. Select another service or click **Remove them**, then click **Save changes** |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | When a primary service is unavailable, the application's requests are routed to its fallback service. |
-| **Next** | Continue to [Create an API key](../07-api-key-management/create-an-api-key.md), or review fallback usage in the [Usage Dashboard](../11-usage-dashboard/applications.md). |
+| **Related task** | Continue to [Create an API key](../07-api-key-management/create-an-api-key.md), or review fallback usage in the [Usage Dashboard](../11-usage-dashboard/applications.md). |
 
 ---
 

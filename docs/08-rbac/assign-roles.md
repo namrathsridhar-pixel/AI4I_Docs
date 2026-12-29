@@ -8,16 +8,16 @@ A role is assigned when a user is added by an administrator, and can be changed 
 |---|---|
 | **Objective** | Assign or change the role of a user. |
 | **Role** | Adopter Admin, Institution Admin |
-| **Navigation** | **Users** tab of the institution |
+| **Navigation** | Adopter Admin: **Manage > Institutions**, **Users** tab of the institution<br/>Institution Admin: **Manage > Institution > Users** |
 | **Prerequisites** | The user already exists. To add a user, see [Institution users](../05-multi-tenancy/institution-users.md). |
 
 ## Assignment authority
 
-| Assigned by | Assigned to | Available roles |
-|---|---|---|
-| **Adopter Admin** | Users of the adopter organisation | Adopter Admin, Moderator, Usage Viewer, User |
-| **Adopter Admin** | Users of any institution | Institution Admin, User |
-| **Institution Admin** | Users of their own institution | Institution Admin, User |
+| Assigned by | Assigned to | Institution to open | Available roles |
+|---|---|---|---|
+| **Adopter Admin** | Users of the adopter organisation | *default organisation* | Adopter Admin, Moderator, Usage Viewer, User |
+| **Adopter Admin** | Users of an institution | That institution | Institution Admin, User |
+| **Institution Admin** | Users of their own institution | Own institution | Institution Admin, User |
 
 ## Conditions
 
@@ -31,28 +31,18 @@ A role is assigned when a user is added by an administrator, and can be changed 
 
 ## Process flow
 
-![Change a user role: edit the user, select the new role and save. To remove the Institution Admin role, another Institution Admin must be active and the user must not be the primary contact.](../assets/flow-change-a-role.svg)
+![Change a user role: open the Users tab of the institution, edit the user, select the new role and save. To remove the Institution Admin role, another Institution Admin must be active and the user must not be the primary contact.](../assets/flow-change-a-role.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
-1. Open the **Users** tab and click the edit icon next to the user.
-2. Select the new **Role**.
+1. In the left navigation, under **Manage**, click **Institutions** and open the institution of the user. For a user of the adopter organisation, open *default organisation*. Then open the **Users** tab. An Institution Admin clicks **Institution**, then the **Users** tab.
+2. Click the edit icon in the **Actions** column of the user, then select the new **Role**.
 3. Click **Save Changes**.
 
-## Assignment through the Profile page
-
-For users of the adopter organisation, the Adopter Admin can also open **Profile > Roles**.
-
-![The Roles tab on the Profile page. Select a user, then click Manage Roles.](../assets/screen-manage-roles.svg)
-
-*Illustrative screen with sample data.*
-
-| # | Element | Description |
-|---|---|---|
-| 1 | **User** | Selects a user of the adopter organisation. The current role is shown below |
-| 2 | **Manage Roles** | Shows the available roles. Select a different role and click **Save Changes** |
+> [!NOTE]
+> For users of the adopter organisation only, the Adopter Admin can also change the role in **Profile > Roles**: select the **User**, click **Manage Roles**, select the role and click **Save Changes**. The result is the same.
 
 ## Key points
 
@@ -65,14 +55,13 @@ For users of the adopter organisation, the Adopter Admin can also open **Profile
 | Issue | Resolution |
 |---|---|
 | The change is not allowed | The user is the only active administrator, or the primary contact of the institution. See [Conditions](#conditions) |
-| The user is not listed under **Profile > Roles** | The list contains only users of the adopter organisation. For other users, open the **Users** tab of their institution |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The role of the user is updated and applies from the next sign-in. |
-| **Next** | Continue to [Role and permission mapping](permission-mapping.md) to review the permissions of the role. |
+| **Related task** | Continue to [Role and permission mapping](permission-mapping.md) to review the permissions of the role. |
 
 ---
 

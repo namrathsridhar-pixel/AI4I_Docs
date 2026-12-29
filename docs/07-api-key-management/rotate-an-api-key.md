@@ -78,12 +78,12 @@ During the grace period, the list shows two rows below the key: **New Key** and 
 | The key cannot be rotated | A grace period is already in progress. Wait until it ends, or revoke the old key |
 | Requests are blocked after the grace period | The application still uses the old key. Update it with the new key |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The new key replaces the old key after the grace period. |
-| **Next** | Continue to [Logs Dashboard](../13-logs-dashboard/README.md) to verify the application's requests with the new key. |
+| **Related task** | Continue to [Logs Dashboard](../13-logs-dashboard/README.md) to verify the application's requests with the new key. |
 
 ---
 

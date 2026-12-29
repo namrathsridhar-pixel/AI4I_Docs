@@ -82,12 +82,12 @@ An API key is the credential that an application uses to authenticate its reques
 | AI4I Orchestrate URL | Adopter Admin |
 | **Service ID** of each service | Adopter Admin. For LLM services, the application can also [retrieve the list](../09-ai-ml-model-types/README.md#openai-compatible-endpoints) with its API key |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The application has an API key with the defined permissions, budget allocation and expiry. |
-| **Next** | Add the information listed above to the application, then continue to [Send a test request](send-a-test-request.md). |
+| **Related task** | Add the information listed above to the application, then continue to [Send a test request](send-a-test-request.md). |
 
 ---
 

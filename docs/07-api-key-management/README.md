@@ -31,7 +31,7 @@ An API key is a credential that an application uses to authenticate its requests
 
 ## API key list
 
-![API Key Management shows how many keys there are, how much budget they hold, and a list of keys with status, expiry and actions.](../assets/screen-api-keys.svg)
+![API Key Management shows how many keys there are, how much budget they hold, a search box, filters, and a list of keys with status, expiry and actions.](../assets/screen-api-keys.svg)
 
 *Illustrative screen with sample data.*
 

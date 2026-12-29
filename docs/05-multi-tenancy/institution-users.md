@@ -72,10 +72,10 @@ Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign
 |---|---|
 | Find a user | Search by username, email address or full name, or use the **Status** and **Role** filters |
 | View a user | Click the user in the list. The panel shows the username, email address, full name, role, phone number, user ID and status |
-| Update a user | Click the edit icon next to the user. Update the **Username**, **Full Name**, **Role** or **Phone Number**, then click **Save Changes**. The username has 3-100 characters. The email address cannot be changed |
-| Suspend a user | Click the dropdown arrow next to the user, then click **Suspend**. In the **Change user status** dialog, check that the new status is **Suspended** and confirm |
-| Restore a suspended user's access | Click the dropdown arrow next to the user, then click **Activate**. In the **Change user status** dialog, check that the new status is **Active** and confirm |
-| Delete a user | Click the dropdown arrow next to the user, then click the delete icon. In the **Delete user** dialog, click **Delete** |
+| Update a user | Click the edit icon in the **Actions** column of the user. Update the **Username**, **Full Name**, **Role** or **Phone Number**, then click **Save Changes**. The username has 3-100 characters. The email address cannot be changed |
+| Suspend a user | Click the dropdown arrow in the **Actions** column of the user, then click **Suspend**. In the **Change user status** dialog, check that the new status is **Suspended** and confirm |
+| Restore a suspended user's access | Click the dropdown arrow in the **Actions** column of the user, then click **Activate**. In the **Change user status** dialog, check that the new status is **Active** and confirm |
+| Delete a user | Click the dropdown arrow in the **Actions** column of the user, then click the delete icon. In the **Delete user** dialog, click **Delete** |
 | Send a new activation link | Click the dropdown arrow next to a user in Pending Activation, then click **Resend setup link** |
 
 ## Status transitions
@@ -99,12 +99,12 @@ Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign
 | An Institution Admin cannot be deleted or assigned another role | If the user is the only active Institution Admin, assign the role to another user first. To change the role of the institution contact, the Adopter Admin must use **Change contact** first |
 | The activation email is not received | Click **Resend setup link**. If email is not configured for your deployment, the Adopter Admin activates the account and shares the sign-in credentials directly |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The user is added with the selected role. The account becomes **Active** after the user verifies the email address and sets a password through the activation email. |
-| **Next** | Continue to [User and role assignment](../08-rbac/assign-roles.md) to change a role later. |
+| **Related task** | Continue to [User and role assignment](../08-rbac/assign-roles.md) to change a role later. |
 
 ---
 

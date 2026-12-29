@@ -39,7 +39,7 @@ In the portal, the role of both Adopter Users and Institution Users is named **U
 - Page titles can differ from menu labels. For example, **Catalog > Models** opens the Model Management page.
 - **Playground** and **Explore** refer to the same page.
 
-## Next step
+## Related task
 
 Review the [Role and permission mapping](../08-rbac/permission-mapping.md), or continue with the [Readiness checklist](before-you-begin.md).
 

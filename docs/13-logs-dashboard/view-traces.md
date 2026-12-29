@@ -45,12 +45,12 @@ A trace records the complete processing of one request: which institution sent i
 - A dash (—) under **Status** indicates that the span does not report a status.
 - The example shows a selection of the attributes. A trace contains more, such as the method and URL.
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The request can be traced, and its timing reviewed, when an application issue is investigated. |
-| **Next** | If a service fails repeatedly, the Adopter Admin or a Moderator reviews it in the [Service registry](../04-service-management/service-registry.md). The Adopter Admin or Institution Admin can configure a [Service fallback](../06-applications/service-fallback.md). |
+| **Related task** | If a service fails repeatedly, the Adopter Admin or a Moderator reviews it in the [Service registry](../04-service-management/service-registry.md). The Adopter Admin or Institution Admin can configure a [Service fallback](../06-applications/service-fallback.md). |
 
 ---
 

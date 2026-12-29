@@ -55,12 +55,12 @@ Each requirement turns green when it is met.
 | **Too many reset requests** is shown | Wait one hour, then request a new link |
 | An error is shown for the new password | The password does not meet all requirements. When you change a password, it must also differ from the current one |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The password is updated, and the user can sign in with it. |
-| **Next** | Continue to [Sign in](authentication.md). |
+| **Related task** | Continue to [Sign in](authentication.md). |
 
 ---
 

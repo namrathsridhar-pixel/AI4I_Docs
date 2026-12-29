@@ -61,12 +61,12 @@ Select an institution to see its applications, and an application to see its API
 - If spending exceeds the budget, **Overspent by** shows the excess amount.
 - The 80% threshold is the default value.
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | Spending can be tracked by institution and application, and budget risk identified down to API key level. |
-| **Next** | Continue to the [Applications](applications.md) report. The Adopter Admin changes the budget of an institution in [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md). The Adopter Admin or Institution Admin changes the budget of an application in [Edit an application](../06-applications/edit-an-application.md). |
+| **Related task** | Continue to the [Applications](applications.md) report. The Adopter Admin changes the budget of an institution in [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md). The Adopter Admin or Institution Admin changes the budget of an application in [Edit an application](../06-applications/edit-an-application.md). |
 
 ---
 

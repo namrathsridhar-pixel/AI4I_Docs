@@ -49,12 +49,12 @@ Select an application to see the following reports.
 - Revoked and expired API keys are also listed, with a badge, if they were used in the period.
 - A high fallback rate indicates that the primary service is frequently unavailable. The Adopter Admin or a Moderator can review its availability in the [Service registry](../04-service-management/service-registry.md).
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The performance of each application and its API keys can be reviewed. |
-| **Next** | Adopter Admin and Institution Admin: continue to the [Logs Dashboard](../13-logs-dashboard/README.md) to investigate failed requests. Usage Viewer: give the Adopter Admin the names of the institution and application, and the time period. |
+| **Related task** | Adopter Admin and Institution Admin: continue to the [Logs Dashboard](../13-logs-dashboard/README.md) to investigate failed requests. Usage Viewer: give the Adopter Admin the names of the institution and application, and the time period. |
 
 ---
 

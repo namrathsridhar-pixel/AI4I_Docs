@@ -91,12 +91,12 @@ To reactivate the institution, open its **Actions** dropdown and click **Activat
 | **Activate** is not available for a deactivated institution | The institution was deactivated before it was activated for the first time. This cannot be reversed in the portal |
 | Applications cannot connect after activation | If the institution was deactivated, its previous keys are revoked. [Create new API keys](../07-api-key-management/create-an-api-key.md) |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The status of the institution is updated to reflect the confirmed action. |
-| **Next** | Continue to [Audit logs](audit-logs.md) to review the record of the change. |
+| **Related task** | Continue to [Audit logs](audit-logs.md) to review the record of the change. |
 
 ---
 

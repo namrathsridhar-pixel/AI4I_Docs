@@ -61,12 +61,12 @@ Create an application under an institution so that it can receive API keys and a
 | An error is shown for the application name | Another application in the institution uses this name. Enter a unique name |
 | An error is shown for the budget allocation | The value exceeds the unallocated budget of the institution. Enter a lower percentage, or reduce the allocation of another application |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The application is onboarded under the institution, with a budget allocation if one was entered. |
-| **Next** | If a budget is allocated, continue to [Create an API key](../07-api-key-management/create-an-api-key.md). If not, [allocate a budget](edit-an-application.md) first. |
+| **Related task** | If a budget is allocated, continue to [Create an API key](../07-api-key-management/create-an-api-key.md). If not, [allocate a budget](edit-an-application.md) first. |
 
 ---
 

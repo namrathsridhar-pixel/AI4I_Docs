@@ -49,12 +49,12 @@ The request list shows the requests of all institutions and can be searched and 
 - The **Institution** filter lists active institutions only. To see the requests of a suspended or deactivated institution, select **All**.
 - A request that is not listed may have been blocked because of an invalid key or a limit. Review the [response code](../08-rbac/resource-access.md#response-codes-for-blocked-requests) received by the application.
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | Requests can be reviewed and filtered to find a specific request. |
-| **Next** | Continue to [View traces](view-traces.md). |
+| **Related task** | Continue to [View traces](view-traces.md). |
 
 ---
 

@@ -41,7 +41,7 @@ A notification is sent once for each event. An alert is sent once for each thres
 - Email is the only delivery channel.
 - Emails are not sent to users whose account or institution is suspended or deactivated.
 
-## Next step
+## Related task
 
 Return to [Alerts & Notifications](README.md).
 

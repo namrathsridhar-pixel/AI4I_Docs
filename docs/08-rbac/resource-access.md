@@ -30,7 +30,7 @@ Access is checked in layers. Each action in the portal and each API request must
 
 An institution accesses services through its tier. To give an institution access to a service, map the institution's tier to the [service](../04-service-management/edit-a-service.md).
 
-## Next step
+## Related task
 
 See the full order of checks in [How access works](../00-introduction/how-access-works.md#request-validation), and the format of each error in [Send a test request](../07-api-key-management/send-a-test-request.md#error-responses).
 

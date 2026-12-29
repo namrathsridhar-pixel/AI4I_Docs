@@ -35,7 +35,7 @@ The portal can be explored without a personal account. An anonymous user or a gu
 - The guest account is shared. Its profile and password cannot be changed.
 - Anonymous users and guests cannot create applications or API keys. For access to every published service, [sign up](authentication.md#sign-up) for a personal account.
 
-## Next step
+## Related task
 
 See the available functions in the [Playground](playground.md).
 

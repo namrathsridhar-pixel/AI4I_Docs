@@ -110,12 +110,12 @@ To clear the changes instead of saving them, click **Discard changes**. Submit t
 | A monitoring alert is not received | Select a recipient on the **Monitoring** tab |
 | An error is shown for a threshold value | The value is a duplicate, or outside the range listed under [Conditions](#conditions) |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The settings are saved and apply to all institutions from the next email. |
-| **Next** | Continue to [Subscribe to alerts and notifications](subscribe.md) for the tasks of the Institution Admin, or to [Email delivery rules](delivery.md). |
+| **Related task** | Continue to [Subscribe to alerts and notifications](subscribe.md) for the tasks of the Institution Admin, or to [Email delivery rules](delivery.md). |
 
 ---
 

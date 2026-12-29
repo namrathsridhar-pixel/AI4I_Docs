@@ -52,12 +52,12 @@ Tiers allow the adopter to share its model capacity fairly. Each tier gives an i
 | An error is shown for the tier name | Another tier uses this name. Enter a unique name |
 | The tier is not available for services or institutions | The tier is Inactive. Activate it (step 4) |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The tier appears in Tier Management with **Active** status and the model task types it covers. It can now be selected when a service is created. |
-| **Next** | Continue to [Create a service](../04-service-management/create-a-service.md). |
+| **Related task** | Continue to [Create a service](../04-service-management/create-a-service.md). |
 
 ---
 

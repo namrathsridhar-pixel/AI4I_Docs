@@ -47,12 +47,12 @@ Two preconfigured Grafana dashboards report the health of AI4I Orchestrate acros
 | An error is shown at sign-in | Grafana uses separate credentials. Contact the implementation team |
 | A dashboard shows no data | Select a longer time range. If no data is shown, contact the implementation team |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | Request performance can be reviewed in the LLM Operations Dashboard, and resource usage in the Pod Resources dashboard. |
-| **Next** | Continue to the [Usage Dashboard](../11-usage-dashboard/README.md). |
+| **Related task** | Continue to the [Usage Dashboard](../11-usage-dashboard/README.md). |
 
 ---
 

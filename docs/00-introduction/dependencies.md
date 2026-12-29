@@ -43,7 +43,7 @@ Each component of AI4I Orchestrate depends on others. This page shows what must 
 
 A tier needs both parts for each model task type: a **quota**, and at least one **published service**. If either is missing, institutions on the tier cannot use that task type.
 
-## Next step
+## Related task
 
 Continue with the [Readiness checklist](before-you-begin.md), or go to the [End-to-end setup](end-to-end-setup.md).
 

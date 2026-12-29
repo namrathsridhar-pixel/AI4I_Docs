@@ -41,7 +41,7 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 
 ## Process flow
 
-![Deactivate a tier: click Deactivate and confirm. Any mapped service or assigned institution must be removed first.](../assets/flow-deactivate-a-tier.svg)
+![Deactivate a tier: move its services and institutions to another tier, then deactivate it. A Deactivated tier can be activated again, or deleted permanently.](../assets/flow-deactivate-a-tier.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -49,9 +49,8 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 
 1. Unmap the tier from every service it is linked to, and change its assignment for every institution that uses it. The [edit screen](edit-a-tier.md) lists both. A service needs at least one tier, so select another tier for the service before you remove this one.
 2. Click the **Deactivate** icon in the **Actions** column of the tier. In the confirmation dialog, click **Deactivate**. The tier status changes to **Deactivated**.
-3. To delete the tier, click the **Delete** icon in its **Actions** column. In the confirmation dialog, click **Delete**.
-
-To reactivate a deactivated tier, click the **Activate** icon in its **Actions** column, then click **Activate** in the confirmation dialog. The tier status changes to **Active**.
+3. To use the tier again, click the **Activate** icon in its **Actions** column. In the confirmation dialog, click **Activate**. The tier status changes to **Active**.
+4. If the tier is no longer required, click the **Delete** icon in its **Actions** column. In the confirmation dialog, click **Delete**.
 
 > [!IMPORTANT]
 > Before you deactivate a tier, remove all of its mappings. Deletion cannot be undone.
@@ -67,12 +66,12 @@ To reactivate a deactivated tier, click the **Activate** icon in its **Actions**
 | The tier cannot be deactivated | A service or an institution still uses the tier. Repeat step 1 |
 | The tier cannot be deleted | Only a deactivated tier can be deleted. Complete step 2 first |
 
-## Outcome and next step
+## Outcome and related task
 
 | | |
 |---|---|
 | **Outcome** | The tier status is updated, or the tier is deleted, depending on the action taken. |
-| **Next** | Continue to [Service Management](../04-service-management/README.md). |
+| **Related task** | Continue to [Service Management](../04-service-management/README.md). |
 
 ---
 

@@ -20,7 +20,7 @@ The portal provides two illustrated onboarding guides, one for each administrato
 
 Each guide includes a readiness checklist that saves its progress automatically. The same items are listed in the [Readiness checklist](../00-introduction/before-you-begin.md).
 
-## Next step
+## Related task
 
 Follow the [End-to-end setup](../00-introduction/end-to-end-setup.md).
 

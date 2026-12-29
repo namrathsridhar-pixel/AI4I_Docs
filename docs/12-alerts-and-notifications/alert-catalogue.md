@@ -58,7 +58,7 @@ The scope applies to notifications and metering alerts in the same way. It defin
 
 Account emails, such as activation and password reset links, are not part of this catalogue.
 
-## Next step
+## Related task
 
 [Configure alerts and notifications](configure-alerts.md) as Adopter Admin, or [subscribe to alerts and notifications](subscribe.md) as Institution Admin.
 
