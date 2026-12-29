@@ -35,7 +35,7 @@ AI4I Orchestrate validates each API request in the following order.
 
 - A model can have multiple services, for example one for each machine on which it is hosted.
 - When the quota for a task type is exhausted, only requests for that task type are blocked. Other task types remain available.
-- The budget is shared in three levels: institution, application and API key. When an API key has used its allocation, only the requests of that key are blocked, and other keys keep working. To unblock the key, [increase its budget](../07-api-key-management/03-edit-an-api-key.md). When the whole budget of the institution is used, all its keys are blocked.
+- The budget is shared in three levels: institution, application and API key. When an API key has used its allocation, only the requests of that key are blocked, and other keys keep working. To unblock the key, [increase its budget](../06-api-key-management/03-edit-an-api-key.md). When the whole budget of the institution is used, all its keys are blocked.
 - The rate limit is defined on the tier. It applies to each institution as a whole: requests from all its API keys are counted together. The count resets every minute.
 
 ## Related task

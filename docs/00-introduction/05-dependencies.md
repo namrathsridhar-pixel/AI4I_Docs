@@ -10,11 +10,11 @@ Each component of AI4I Orchestrate depends on others. This page shows what must 
 
 | Component | Requirements | Details |
 |---|---|---|
-| **Service: publish** | Its model is Active. The endpoint can be reached. At least one Active tier is mapped | [Create a service](../04-service-management/01-create-a-service.md#conditions) |
-| **Tier: assign to an institution** | The tier is Active and has at least one mapped service | [Assign tier and budget](../05-multi-tenancy/02-assign-tier-and-budget.md#conditions) |
-| **Application: budget allocation** | The institution has a budget, and enough of it is unallocated | [Create an application](../06-applications/01-create-an-application.md#conditions) |
-| **Service fallback** | The tier includes at least two published services of the same model task type | [Service fallback](../06-applications/03-service-fallback.md#conditions) |
-| **API key: create** | The institution has an Active tier and a current budget period. The application has a budget allocation | [Create an API key](../07-api-key-management/01-create-an-api-key.md#conditions) |
+| **Service: publish** | Its model is Active. The endpoint can be reached. At least one Active tier is mapped | [Create a service](../03-service-management/01-create-a-service.md#conditions) |
+| **Tier: assign to an institution** | The tier is Active and has at least one mapped service | [Assign tier and budget](../04-multi-tenancy/02-assign-tier-and-budget.md#conditions) |
+| **Application: budget allocation** | The institution has a budget, and enough of it is unallocated | [Create an application](../05-applications/01-create-an-application.md#conditions) |
+| **Service fallback** | The tier includes at least two published services of the same model task type | [Service fallback](../05-applications/03-service-fallback.md#conditions) |
+| **API key: create** | The institution has an Active tier and a current budget period. The application has a budget allocation | [Create an API key](../06-api-key-management/01-create-an-api-key.md#conditions) |
 | **Request** | The key is Active and has permission for the task type. The tier has a quota for the task type and a published service. The rate limit, quota and budget are not reached | [How access works](01-how-access-works.md#request-validation) |
 
 ## Effect of a change

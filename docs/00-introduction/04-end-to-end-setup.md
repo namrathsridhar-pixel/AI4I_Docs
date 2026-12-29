@@ -19,16 +19,16 @@ This procedure covers the complete sequence from a new deployment to the first r
 
 ## Procedure
 
-1. **Adopter Admin:** [Register a model](../02-model-management/01-register-a-model.md).
-2. **Adopter Admin:** [Create a tier](../03-tier-management/01-create-a-tier.md) and activate it.
-3. **Adopter Admin:** [Create a service](../04-service-management/01-create-a-service.md) for the model and publish it.
-4. **Adopter Admin:** [Create the institution](../05-multi-tenancy/01-onboard-an-institution.md).
+1. **Adopter Admin:** [Register a model](../01-model-management/01-register-a-model.md).
+2. **Adopter Admin:** [Create a tier](../02-tier-management/01-create-a-tier.md) and activate it.
+3. **Adopter Admin:** [Create a service](../03-service-management/01-create-a-service.md) for the model and publish it.
+4. **Adopter Admin:** [Create the institution](../04-multi-tenancy/01-onboard-an-institution.md).
 5. **Institution Admin:** Set a password using the activation email. Continue when the institution is **Active**.
-6. **Adopter Admin:** [Assign a tier and budget](../05-multi-tenancy/02-assign-tier-and-budget.md) to the institution.
-7. **Institution Admin:** [Create an application](../06-applications/01-create-an-application.md) and allocate a budget to it.
-8. **Institution Admin:** [Create an API key](../07-api-key-management/01-create-an-api-key.md) for the application.
-9. **Institution Admin:** Add the API key to the application, with the [other information that the application needs](../07-api-key-management/01-create-an-api-key.md#information-for-the-application). Share the key only through a secure channel.
-10. **Institution Admin:** [Send a test request](../07-api-key-management/02-send-a-test-request.md) with the API key. When the response is received, confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
+6. **Adopter Admin:** [Assign a tier and budget](../04-multi-tenancy/02-assign-tier-and-budget.md) to the institution.
+7. **Institution Admin:** [Create an application](../05-applications/01-create-an-application.md) and allocate a budget to it.
+8. **Institution Admin:** [Create an API key](../06-api-key-management/01-create-an-api-key.md) for the application.
+9. **Institution Admin:** Add the API key to the application, with the [other information that the application needs](../06-api-key-management/01-create-an-api-key.md#information-for-the-application). Share the key only through a secure channel.
+10. **Institution Admin:** [Send a test request](../06-api-key-management/02-send-a-test-request.md) with the API key. When the response is received, confirm that the request is listed in the [Logs Dashboard](../11-logs-dashboard/README.md).
 
 > [!NOTE]
 > If email is not configured for the deployment, the Adopter Admin activates the institution in step 5 and shares the sign-in credentials with the Institution Admin directly.
@@ -44,7 +44,7 @@ This procedure covers the complete sequence from a new deployment to the first r
 | Issue | Resolution |
 |---|---|
 | **Create Service** is not shown | Activate at least one tier (step 2) |
-| The institution remains in Pending Activation | The contact has not set a password. Resend the activation email (step 5). If email is not configured, see [Onboard an institution](../05-multi-tenancy/01-onboard-an-institution.md#procedure) |
+| The institution remains in Pending Activation | The contact has not set a password. Resend the activation email (step 5). If email is not configured, see [Onboard an institution](../04-multi-tenancy/01-onboard-an-institution.md#procedure) |
 | An API key cannot be created | Confirm that the institution has a tier and a current budget, and that the application has a budget allocation (steps 6 and 7) |
 
 ## Outcome and related task
@@ -52,7 +52,7 @@ This procedure covers the complete sequence from a new deployment to the first r
 | | |
 |---|---|
 | **Outcome** | The application can access AI models within the quota of its tier and its allocated budget. |
-| **Related task** | Continue to [Register a model](../02-model-management/01-register-a-model.md) for the first step. After setup, review platform activity in the [Usage Dashboard](../11-usage-dashboard/README.md) and configure [Alerts & Notifications](../12-alerts-and-notifications/README.md). |
+| **Related task** | Continue to [Register a model](../01-model-management/01-register-a-model.md) for the first step. After setup, review platform activity in the [Usage Dashboard](../09-usage-dashboard/README.md) and configure [Alerts & Notifications](../10-alerts-and-notifications/README.md). |
 
 ---
 

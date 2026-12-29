@@ -24,14 +24,14 @@ It has two levels of access. The **adopter** governs AI4I Orchestrate: it regist
 
 | Function | Read more |
 |---|---|
-| **1. Register AI models** | [Models](../02-model-management/README.md) &nbsp;·&nbsp; [Services](../04-service-management/README.md) |
-| **2. Onboard institutions** | [Multi Tenancy](../05-multi-tenancy/README.md) &nbsp;·&nbsp; [Applications](../06-applications/README.md) |
-| **3. Allocate budget** | [Tiers](../03-tier-management/README.md) &nbsp;·&nbsp; [Budget](../05-multi-tenancy/02-assign-tier-and-budget.md) |
-| **4. Discover models** | [Playground](../14-orchestrate-portal/05-playground.md) |
-| **5. Authenticate** | [API keys](../07-api-key-management/README.md) &nbsp;·&nbsp; [Roles](../08-rbac/README.md) |
-| **6. Route** | [How access works](01-how-access-works.md) &nbsp;·&nbsp; [Service fallback](../06-applications/03-service-fallback.md) |
-| **7. Meter** | [Usage Dashboard](../11-usage-dashboard/README.md) |
-| **8. Monitor** | [Logs](../13-logs-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](../12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Platform monitoring](../14-orchestrate-portal/07-platform-monitoring.md) |
+| **1. Register AI models** | [Models](../01-model-management/README.md) &nbsp;·&nbsp; [Services](../03-service-management/README.md) |
+| **2. Onboard institutions** | [Multi Tenancy](../04-multi-tenancy/README.md) &nbsp;·&nbsp; [Applications](../05-applications/README.md) |
+| **3. Allocate budget** | [Tiers](../02-tier-management/README.md) &nbsp;·&nbsp; [Budget](../04-multi-tenancy/02-assign-tier-and-budget.md) |
+| **4. Discover models** | [Playground](../12-orchestrate-portal/05-playground.md) |
+| **5. Authenticate** | [API keys](../06-api-key-management/README.md) &nbsp;·&nbsp; [Roles](../07-rbac/README.md) |
+| **6. Route** | [How access works](01-how-access-works.md) &nbsp;·&nbsp; [Service fallback](../05-applications/03-service-fallback.md) |
+| **7. Meter** | [Usage Dashboard](../09-usage-dashboard/README.md) |
+| **8. Monitor** | [Logs](../11-logs-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](../10-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Platform monitoring](../12-orchestrate-portal/07-platform-monitoring.md) |
 
 ## In this section
 

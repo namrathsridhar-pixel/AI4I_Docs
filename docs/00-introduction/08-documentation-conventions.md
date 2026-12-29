@@ -58,4 +58,4 @@ Return to the [Introduction](README.md).
 
 ---
 
-← [Troubleshooting](07-troubleshooting.md) &nbsp;|&nbsp; [Model Hosting](../01-model-hosting/README.md) →
+← [Troubleshooting](07-troubleshooting.md) &nbsp;|&nbsp; [Model Management](../01-model-management/README.md) →

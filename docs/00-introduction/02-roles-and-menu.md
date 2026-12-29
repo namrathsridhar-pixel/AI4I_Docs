@@ -19,7 +19,7 @@ AI4I Orchestrate has two levels of access. The adopter governs AI4I Orchestrate,
 
 In this documentation, **Adopter Admin** always refers to the administrator of the adopter organisation. The administrator of an institution is always named **Institution Admin**.
 
-In the portal, the role of both Adopter Users and Institution Users is named **User**. Access without a personal account is described in [Anonymous access](../14-orchestrate-portal/02-anonymous-access.md).
+In the portal, the role of both Adopter Users and Institution Users is named **User**. Access without a personal account is described in [Anonymous access](../12-orchestrate-portal/02-anonymous-access.md).
 
 ## Navigation by role
 
@@ -41,7 +41,7 @@ In the portal, the role of both Adopter Users and Institution Users is named **U
 
 ## Related task
 
-Review the [Role and permission mapping](../08-rbac/02-permission-mapping.md), or continue with the [Readiness checklist](03-before-you-begin.md).
+Review the [Role and permission mapping](../07-rbac/02-permission-mapping.md), or continue with the [Readiness checklist](03-before-you-begin.md).
 
 ---
 
