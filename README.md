@@ -1,6 +1,6 @@
-![AI4I Orchestrate functional documentation. The control layer for running AI as reliable and governed infrastructure.](docs/assets/hero.svg)
+![AI4I Orchestrate functional documentation. The control layer for running AI as a reliable, shared and governed service.](docs/assets/hero.svg)
 
-AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as reliable and governed infrastructure. It sits between AI models and AI-powered applications, enabling the AI infrastructure to be consumed in a controlled and accountable manner while maintaining centralised governance, operational visibility and consumption oversight across multiple institutions and applications.
+AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as a reliable, shared and governed service. It sits between AI models and the applications that use them. Institutions can use AI in a controlled and accountable way, while the adopter keeps central control of access, usage and spending.
 
 ## Platform overview
 
