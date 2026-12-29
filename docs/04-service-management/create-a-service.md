@@ -11,6 +11,16 @@ A service is a registered model hosted on a specific machine and made available 
 | **Navigation** | **Catalog > Services > Create Service** |
 | **Prerequisites** | The model is registered, at least one tier is Active, and the platform can reach the endpoint where the model is hosted. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The model is **Active** | The model is not listed under **Model Name** |
+| At least one tier is **Active** | **Create Service** is not shown |
+| The tier has a quota for the model task type of the service | Requests for this task type are blocked for institutions on the tier |
+| The platform can reach the endpoint | An error is shown, and the service is not saved |
+| The Service ID is unique | An error is shown, and the service is not saved |
+
 ## Process flow
 
 ![Create a service: choose the model, enter the Service ID and endpoint, set the price and tiers, create it, then publish it.](../assets/flow-create-a-service.svg)
@@ -22,7 +32,7 @@ A service is a registered model hosted on a specific machine and made available 
 1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click **Create Service** to open the form.
 2. Select the **Model Task Type**, such as LLM, and the **Model Name**. The **Model ID** and **Model Submission Date** are filled in automatically.
 3. The **Service ID** starts with the model name, which is filled in automatically. Complete it with the machine name or other details that identify this service, then enter a **Service Description**. Enter the **Endpoint** where the model is hosted, for example `https://host.example/v1/completions`. The endpoint is required for every model task type, including NLP. For LLM services, if the endpoint requires authentication, also enter its **Authentication Token**. Leave the token blank if the endpoint does not require authentication. Add a **Hardware Description**, such as NVIDIA: RTX 3090.
-4. Under **Pricing & Access**, the **Unit Type** is filled in automatically for the selected task type, such as tokens for LLM. Select the **Unit Size**. For LLM services, enter the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for that unit size. All three prices are required and can be zero. For other task types, enter the **Price per unit size**. Select the **Currency**. Under **Tier**, select at least one tier that should have access to the service.
+4. Under **Pricing & Access**, the **Unit Type** is filled in automatically for the selected task type, such as tokens for LLM. Select the **Unit Size**. For LLM services, enter the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for that unit size. All three prices are required and can be zero. For other task types, enter the **Price per unit size**. Select the **Currency**. Under **Tier**, select at least one tier that should have access to the service. Select tiers that have a quota for this model task type.
 5. Click **Create Service**. The platform tests the endpoint before it saves the service.
 6. In Services Management, click the publish icon next to the new service, then click **Confirm** in the confirmation dialog.
 

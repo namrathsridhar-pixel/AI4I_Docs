@@ -11,6 +11,14 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 | **Navigation** | **Manage > Institutions > Create Institution** |
 | **Prerequisites** | The name of the institution, and the name and email address of its primary contact, are available. A phone number is optional. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The institution name is unique | An error is shown. Enter another name |
+| The email address is not used by any other user on the platform | An error is shown. Enter another email address |
+| The primary contact sets a password within 48 hours (default) | The institution stays in **Pending Activation**. Send a new activation email |
+
 ## Process flow
 
 ![Onboard an institution: the Adopter Admin creates it, the contact receives an email and sets a password, and the institution becomes Active.](../assets/flow-onboard-an-institution.svg)

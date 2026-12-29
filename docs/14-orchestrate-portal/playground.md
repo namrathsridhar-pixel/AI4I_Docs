@@ -11,6 +11,14 @@ The Playground allows users to explore and test available models in the browser.
 | **Navigation** | **Playground**, or **Try > Explore** |
 | **Prerequisites** | At least one service is published. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| At least one service of the task type is published | No service is listed for the task type |
+| The user is signed in, or the service is available to guests or visitors | **Sign in required** is shown |
+| The input is within the [input limits](#input-limits) | An error is shown for the input |
+
 ## Process flow
 
 ![Test a service in the Playground: select a task type and a service, provide the input and run it.](../assets/flow-try-a-service.svg)

@@ -11,6 +11,15 @@ Add users to an institution and assign the role that each user requires.
 | **Navigation** | Institution Admin: **Manage > Institution > Users** tab<br/>Adopter Admin: **Manage > Institutions**, select the institution, **Users** tab |
 | **Prerequisites** | The institution is Active. The name and email address of the user are available. A phone number is optional. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| To add a user: the institution is **Active** | The user cannot be added. Activate the institution first |
+| The email address is not used by any other user on the platform | An error is shown. Enter another email address |
+| To suspend, delete or change the role of an Institution Admin: another Institution Admin is active | The action is not allowed. Assign the role to another user first |
+| The Institution Admin is not the primary contact of the institution | The action is not allowed. The Adopter Admin must use **Change contact** first |
+
 ## Process flow
 
 ![Add a user: the Adopter Admin or Institution Admin enters the details, the new user receives an email, sets a password and becomes Active.](../assets/flow-add-a-user.svg)

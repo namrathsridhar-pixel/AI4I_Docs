@@ -19,6 +19,13 @@ A role is assigned when a user is added and can be changed later.
 | **Adopter Admin** | Users of any institution | Institution Admin, User |
 | **Institution Admin** | Users of their own institution | Institution Admin, User |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| Another Institution Admin stays active in the institution | The change is not allowed. Assign the role to another user first |
+| The user belongs to the organisation for which the role is available | The role is not listed. See the table above |
+
 ## Process flow
 
 ![Change a user role: edit the user, select the new role and save. The change is not allowed if the institution would have no active Institution Admin.](../assets/flow-change-a-role.svg)

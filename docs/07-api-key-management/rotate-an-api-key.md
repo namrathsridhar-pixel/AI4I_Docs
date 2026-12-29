@@ -11,6 +11,14 @@ Key rotation replaces an API key with a new one, for example on a regular securi
 | **Navigation** | **Manage > API Keys**, **Rotate key** icon |
 | **Prerequisites** | The key is Active, and the application team is informed of the change. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The key is **Active** | The **Rotate key** icon is disabled |
+| No other rotation of the key is in its grace period | The key cannot be rotated. Wait until the grace period ends, or revoke the old key |
+| The grace period ends before the expiry date of the key | The grace period cannot be selected. Choose a shorter one |
+
 ## How it works
 
 ![Key rotation timeline. Before rotation, only the old key works. During the grace period, both keys work. After the grace period, only the new key works.](../assets/pic-key-rotation.svg)

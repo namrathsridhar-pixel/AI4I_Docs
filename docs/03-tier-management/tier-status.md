@@ -31,6 +31,14 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 | Active | Deactivated | The tier is not mapped or assigned |
 | Deactivated | Deleted | The Adopter Admin deletes the tier |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| To deactivate: the tier is not mapped to any service, published or unpublished | The tier cannot be deactivated. A service needs at least one tier, so select another tier for the service before you remove this one |
+| To deactivate: the tier is not assigned to any institution | The tier cannot be deactivated. Assign another tier to these institutions first |
+| To delete: the tier status is **Deactivated** | The tier cannot be deleted. Deactivate it first |
+
 ## Process flow
 
 ![Deactivate a tier: click Deactivate and confirm. Any mapped service or assigned institution must be removed first.](../assets/flow-deactivate-a-tier.svg)
@@ -39,7 +47,7 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 
 ## Procedure
 
-1. Unmap the tier from every service it is linked to, and remove or change its assignment for every institution that uses it. The [edit screen](edit-a-tier.md) lists both.
+1. Unmap the tier from every service it is linked to, and change its assignment for every institution that uses it. The [edit screen](edit-a-tier.md) lists both. A service needs at least one tier, so select another tier for the service before you remove this one.
 2. Click the **Deactivate** icon in the **Actions** column of the tier. In the confirmation dialog, click **Deactivate**. The tier status changes to **Deactivated**.
 3. To delete the tier, click the **Delete** icon in its **Actions** column. In the confirmation dialog, click **Delete**.
 

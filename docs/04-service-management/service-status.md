@@ -32,6 +32,14 @@ A service is either **Unpublished** or **Published**. Institutions can use a ser
 
 To publish or unpublish a service, click the publish or unpublish icon in the **Actions** column, then click **Confirm** in the confirmation dialog.
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| To publish: the model of the service is **Active** | The service cannot be published. Activate the model first |
+| To delete: the service is **Unpublished** | The service cannot be deleted. Unpublish it first |
+| To delete a service of a tier that you plan to deactivate: the service is first [reassigned to another tier](../03-tier-management/edit-a-tier.md) | The service is deleted, but the tier cannot be deactivated |
+
 ## Process flow
 
 The following flow applies to the deletion of a service.

@@ -32,6 +32,14 @@ The status of an institution determines whether its users can sign in and whethe
 | Active, Suspended or Pending Activation | Deactivated | The Adopter Admin deactivates the institution |
 | Suspended or Deactivated | Active | The Adopter Admin activates the institution |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| To suspend: the institution is **Active** | **Suspend** is not available |
+| To deactivate: a reason is selected | The **Deactivate** button is disabled |
+| The institution is not the default organisation | The default organisation cannot be suspended or deactivated |
+
 ## Process flow
 
 ![Suspend or deactivate an institution. For a temporary change, suspend it: keys become Inactive and return to Active on activation. For a permanent change, deactivate it: keys are revoked and new keys are required after activation. A reason is optional when you suspend and required when you deactivate.](../assets/flow-change-institution-status.svg)

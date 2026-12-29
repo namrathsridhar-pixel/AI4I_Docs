@@ -42,7 +42,7 @@ Tiers allow the adopter to share its infrastructure fairly. Each tier gives an i
 
 ## Key points
 
-- Include every task type that the tier requires. Task types cannot be added after the tier is created.
+- Include a quota for every model task type that institutions on the tier will use. Task types cannot be added after the tier is created, and requests for a task type without a quota are blocked.
 - The rate limit is defined on the tier and covers all its task types. It is counted separately for each API key.
 
 ## Troubleshooting

@@ -19,6 +19,14 @@ An active tier can be edited. A quota change takes effect at the start of the ne
 | Rate limit | Immediately. If the field is cleared, the platform default applies |
 | Quota | First day of the next month |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The task type is already part of the tier | The quota cannot be added. Create a new tier that includes the task type |
+| To move a service or an institution: another Active tier exists | There is no tier to select |
+| The tier keeps at least one published service for each task type that its institutions use | Institutions on the tier can no longer use that task type. The portal shows a warning before the last service of a task type is moved |
+
 ## Process flow
 
 ![Change a quota: open the tier for editing, click Schedule a change, enter the new limit and confirm. The current quota remains in effect until the first day of next month.](../assets/flow-change-a-quota.svg)

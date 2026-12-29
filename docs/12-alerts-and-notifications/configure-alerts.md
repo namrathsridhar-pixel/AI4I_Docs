@@ -11,6 +11,15 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 | **Navigation** | **Govern > Alerts & Notifications** |
 | **Prerequisites** | The required thresholds are decided, for example 80% and 90% of a budget. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| For an alert with configurable thresholds: at least one threshold is enabled | The alert is never sent. All configurable thresholds are disabled by default |
+| For a monitoring alert: a recipient is selected | The alert is never sent. No recipient is selected by default |
+| Threshold values are unique, and between 1 and 99 for metering alerts | An error is shown, and the values are not applied |
+| Email is configured for the deployment | No alert or notification is sent |
+
 ## Process flow
 
 ![Configure notifications and usage alerts: set the scope, enable thresholds, select whether the Adopter Admin receives a copy, and submit.](../assets/flow-configure-metering-alerts.svg)

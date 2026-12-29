@@ -11,6 +11,13 @@ A service can be edited while it is published. Institutions keep access during t
 | **Navigation** | **Catalog > Services**, edit icon |
 | **Prerequisites** | At least one service exists. If the endpoint changes, the new endpoint is running. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| At least one Active tier stays selected | The changes cannot be saved |
+| A new endpoint can be reached by the platform | An error is shown, and the changes are not saved |
+
 ## Process flow
 
 ![Edit a service: click the edit icon, change the settings and save. A new endpoint is tested before it is saved.](../assets/flow-edit-a-service.svg)

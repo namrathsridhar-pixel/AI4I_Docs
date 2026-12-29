@@ -6,6 +6,7 @@
   * [Roles and navigation](docs/00-introduction/roles-and-menu.md)
   * [Readiness checklist](docs/00-introduction/before-you-begin.md)
   * [End-to-end setup](docs/00-introduction/end-to-end-setup.md)
+  * [Dependencies](docs/00-introduction/dependencies.md)
   * [Key terms](docs/00-introduction/key-terms.md)
   * [Documentation conventions](docs/00-introduction/documentation-conventions.md)
 * [Model Hosting](docs/01-model-hosting/README.md)

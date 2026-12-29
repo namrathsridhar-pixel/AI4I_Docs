@@ -11,6 +11,14 @@ Update the name, permissions or budget of an API key. The key value does not cha
 | **Navigation** | **Manage > API Keys**, **Actions** column |
 | **Prerequisites** | At least one Active API key exists. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The key is **Active** | The icons are disabled. An expired or revoked key cannot be edited |
+| At least one permission stays selected | The changes cannot be saved |
+| The new budget is within the **Allowed Range** | An error is shown, and the budget is not changed |
+
 ## Process flow
 
 ![Edit an API key: find the key, open it with the Update key icon, the Edit Budget icon or Bulk Update Budgets, make the change and click Save Changes or Save All Changes. The key value does not change.](../assets/flow-edit-an-api-key.svg)

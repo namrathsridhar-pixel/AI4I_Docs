@@ -11,6 +11,13 @@ The budget allocation of an application is a percentage of the institution's bud
 | **Navigation** | **Applications** tab of the institution, **Actions** column |
 | **Prerequisites** | The institution has at least one onboarded application. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The institution has a budget | A budget allocation cannot be entered. The Adopter Admin assigns a tier and budget first |
+| The new value is within the **Allowed Range** | An error is shown, and the budget is not changed |
+
 ## Process flow
 
 ![Edit an application budget: click Edit budget, review the current figures, enter a new percentage within the allowed range and save.](../assets/flow-edit-an-application-budget.svg)

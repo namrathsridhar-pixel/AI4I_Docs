@@ -62,4 +62,4 @@ See [How access works](how-access-works.md) for the relationship between these t
 
 ---
 
-← [End-to-end setup](end-to-end-setup.md) &nbsp;|&nbsp; [Documentation conventions](documentation-conventions.md) →
+← [Dependencies](dependencies.md) &nbsp;|&nbsp; [Documentation conventions](documentation-conventions.md) →

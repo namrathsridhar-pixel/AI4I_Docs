@@ -11,6 +11,15 @@ An API key is the credential that an application uses to authenticate its reques
 | **Navigation** | **Manage > API Keys > Create API Key** |
 | **Prerequisites** | The application is onboarded and has a budget allocation. The permissions, budget allocation and expiry of the key are decided. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The institution has an Active tier | The key cannot be created. The Adopter Admin assigns a tier first |
+| The budget period of the institution has not ended | The key cannot be created. The Adopter Admin extends the end date first |
+| The application has a budget allocation, and enough of it is unallocated | The key cannot be created. [Allocate a budget](../06-applications/edit-an-application.md) to the application first |
+| For each selected permission, the tier has a quota and a published service of that task type | The key is created, but requests for that task type are blocked |
+
 ## Process flow
 
 ![Create an API key: enter its name, application and permissions, set its budget and expiry, create it and copy it.](../assets/flow-create-an-api-key.svg)
@@ -47,7 +56,7 @@ An API key is the credential that an application uses to authenticate its reques
 
 ## Key points
 
-- Permissions apply to task types. A key with LLM permission can access every published LLM service in the institution's tier.
+- Permissions apply to task types. A key with LLM permission can access every published LLM service in the institution's tier. A permission has no effect if the tier has no quota or no published service for that task type.
 - The total allocation to the keys of an application cannot exceed 100% of its budget.
 
 ## Troubleshooting

@@ -30,6 +30,7 @@ AI4I Orchestrate has two levels of access. The **adopter** governs the platform,
 | [Roles and navigation](roles-and-menu.md) | Identify each role and its menu |
 | [Readiness checklist](before-you-begin.md) | Confirm the prerequisites for implementation |
 | [End-to-end setup](end-to-end-setup.md) | Follow the full sequence, from model registration to the first request |
+| [Dependencies](dependencies.md) | See what each component requires, and the effect of a change |
 | [Key terms](key-terms.md) | Look up the definition of a term |
 | [Documentation conventions](documentation-conventions.md) | Interpret the flowcharts, screens and page structure |
 

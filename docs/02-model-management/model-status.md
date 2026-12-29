@@ -28,6 +28,14 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 | Active | Deprecated | None of its services is published |
 | Deprecated | Active | The model has fewer than five active versions (default limit) |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| To deprecate: the model has at least one service | The model shows **NA** instead of a toggle |
+| To deprecate: none of its services is published | The toggle is disabled. Unpublish the services first |
+| To reactivate: the model has fewer than five active versions (default limit) | The model cannot be activated. Deprecate another version first |
+
 ## Process flow
 
 ![Deprecate a model: find it, confirm that none of its services is published, turn off its toggle and confirm.](../assets/flow-deprecate-a-model.svg)

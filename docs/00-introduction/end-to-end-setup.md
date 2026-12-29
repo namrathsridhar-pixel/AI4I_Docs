@@ -34,7 +34,7 @@ This procedure covers the complete sequence from a new platform to the first req
 
 - Repeat steps 1 and 3 for each model. A new tier is required only when different usage limits apply.
 - Repeat steps 4 to 8 for each institution.
-- The assigned tier must include at least one published service.
+- The assigned tier must include at least one published service. See [Dependencies](dependencies.md) for the requirements of each step.
 
 ## Troubleshooting
 
@@ -53,4 +53,4 @@ This procedure covers the complete sequence from a new platform to the first req
 
 ---
 
-← [Readiness checklist](before-you-begin.md) &nbsp;|&nbsp; [Key terms](key-terms.md) →
+← [Readiness checklist](before-you-begin.md) &nbsp;|&nbsp; [Dependencies](dependencies.md) →

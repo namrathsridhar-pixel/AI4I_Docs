@@ -11,9 +11,17 @@ Register an application so that it can receive API keys and a budget allocation.
 | **Navigation** | **Applications** tab of the institution |
 | **Prerequisites** | The institution has an assigned tier and budget. The name of the application is available. A description, domain and budget allocation percentage are optional. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The application name is unique within the institution | An error is shown. Enter another name |
+| To allocate a budget: the institution has a budget, and enough of it is unallocated | An error is shown. The application can be created without a budget allocation and updated later |
+| To configure a service fallback: the tier includes at least two published services of the same model task type | A fallback is not possible. Click **Skip for now**. See [Service fallback](service-fallback.md#conditions) |
+
 ## Process flow
 
-![Create an application: enter its name and an optional budget allocation. AI4I Orchestrate checks both and creates it.](../assets/flow-create-an-application.svg)
+![Create an application: enter its name and an optional budget allocation, and create it. A service fallback can be configured only if the tier includes two published services of the same model task type. Otherwise, skip it.](../assets/flow-create-an-application.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -22,7 +30,7 @@ Register an application so that it can receive API keys and a budget allocation.
 1. Institution Admin: in the left navigation, under **Manage**, click **Institution**. Adopter Admin: click **Institutions** and open the institution. Click the **Applications** tab to see its applications and budget allocation, then click **Create Application**.
 2. Enter the **Application name**. The name must be unique within the institution. Add a **Description**, **Domain** and **Budget allocation** if needed.
 3. Click **Create Application**.
-4. The portal asks whether to set up service fallbacks. Click **Configure fallbacks** to set up a [service fallback](service-fallback.md), or click **Skip for now**.
+4. The portal asks whether to set up service fallbacks. This is possible only if the tier includes at least two published services of the same model task type. If it does, click **Configure fallbacks** to set up a [service fallback](service-fallback.md). Otherwise, click **Skip for now**. A fallback can be added later.
 
 > [!NOTE]
 > Budget allocation is optional and is a percentage of the institution's budget. If it is blank, no separate spending ceiling applies to the application, and the institution's budget still applies. The allocation can be set or changed later.

@@ -11,6 +11,14 @@ A new version is registered with the **same model name** and a **new version ide
 | **Navigation** | **Catalog > Models** and **Catalog > Services** |
 | **Prerequisites** | The new version is hosted and running on your infrastructure. |
 
+## Conditions
+
+| Condition | If it is not met |
+|---|---|
+| The model name is the same, and the version is new | An error is shown. Enter a version that is not registered yet |
+| The model has fewer than five active versions (default limit) | An error is shown. Deprecate an earlier version first |
+| The new version has its own published service in the tiers of the institutions | Applications cannot switch to the new version |
+
 ## Process flow
 
 ![Release a new version. The Adopter Admin registers it with the same name and publishes a service for it. The application team switches to the new Service ID. When all applications have switched, the Adopter Admin unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
