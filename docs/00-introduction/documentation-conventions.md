@@ -29,7 +29,7 @@ Each column identifies who performs the action. The numbers correspond to the st
 
 ## Colour coding
 
-Each step of the [functional flow](../../README.md#functional-flow) has its own colour. The flowcharts and screens of a section use the colour of its step.
+Each step of the [functional flow](../../README.md#functional-flow) has its own colour. The flowcharts and screens of a section use the colour of its step. Green, amber and red are used only for a status or a result: green for successful, amber for action required, and red for an error or a permanent change.
 
 ## Screens
 
