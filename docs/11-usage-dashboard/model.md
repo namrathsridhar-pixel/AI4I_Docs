@@ -34,7 +34,7 @@ The **Model** tab reports the usage and success rate of each model and service, 
 | 3 | **Model Consumption Drill Down** | Requests, success rate and units consumed for each model and service |
 | 4 | Token breakdown | Input, cached input and output tokens of an LLM row. Click the arrow (›) to show it |
 
-An Institution Admin also sees two totals. **Total Models** counts the registered model versions, including deprecated versions. **Active Models** counts the model versions with requests in the selected period.
+An Institution Admin also sees two totals. **Total Models** counts all model versions, including deprecated versions. **Active Models** counts the model versions with requests in the selected period.
 
 ## Token breakdown
 

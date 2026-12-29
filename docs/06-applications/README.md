@@ -19,7 +19,7 @@ The total allocation to applications cannot exceed 100% of the institution's bud
 
 | Page | Purpose |
 |---|---|
-| [Create an application](create-an-application.md) | Register an application and allocate its budget |
+| [Create an application](create-an-application.md) | Create an application and allocate its budget |
 | [Edit an application](edit-an-application.md) | Update the details or budget allocation |
 | [Service fallback](service-fallback.md) | Maintain availability when a service is unavailable |
 

@@ -16,7 +16,7 @@ Add users to an institution and assign the role that each user requires.
 | Condition | If it is not met |
 |---|---|
 | To add a user: the institution is **Active** | The user cannot be added. Activate the institution first |
-| The email address is not used by any other user on the platform | An error is shown. Enter another email address |
+| The email address is not used by any other user in AI4I Orchestrate | An error is shown. Enter another email address |
 | To delete an Institution Admin or change their role: another Institution Admin is active | The action is not allowed. Assign the role to another user first |
 | To change the role of an Institution Admin: the user is not the primary contact of the institution | The action is not allowed. The Admin must use **Change contact** first |
 | To suspend an Institution Admin: the user is not signed in with the same account | Institution Admins cannot suspend their own account |
@@ -48,7 +48,7 @@ Add users to an institution and assign the role that each user requires.
 
 | # | Field | Required | Requirement |
 |---|---|---|---|
-| 1 | **Email** | Yes | Must be unique across the platform. Cannot be changed after creation |
+| 1 | **Email** | Yes | Must be unique across AI4I Orchestrate. Cannot be changed after creation |
 | 2 | **Full Name** | Yes | 2-80 characters: letters, spaces, hyphens and apostrophes |
 | 3 | **Role** | Yes | **User**: explores available models. **Institution Admin**: has administrative access to the institution |
 | 4 | **Phone Number** | No | Include the country code |
@@ -73,8 +73,8 @@ Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign
 | Find a user | Search by username, email address or full name, or use the **Status** and **Role** filters |
 | View a user | Click the user in the list. The panel shows the username, email address, full name, role, phone number, user ID and status |
 | Update a user | Click the edit icon next to the user. Update the **Username**, **Full Name**, **Role** or **Phone Number**, then click **Save Changes**. The username has 3-100 characters. The email address cannot be changed |
-| Suspend a user | Click the dropdown arrow next to the user, then click **Suspend**. In the **Change user status** dialog, check that the new status is **Suspended**, then click **Update** |
-| Restore a suspended user's access | Click the dropdown arrow next to the user, then click **Activate**. In the **Change user status** dialog, check that the new status is **Active**, then click **Update** |
+| Suspend a user | Click the dropdown arrow next to the user, then click **Suspend**. In the **Change user status** dialog, check that the new status is **Suspended** and confirm |
+| Restore a suspended user's access | Click the dropdown arrow next to the user, then click **Activate**. In the **Change user status** dialog, check that the new status is **Active** and confirm |
 | Delete a user | Click the dropdown arrow next to the user, then click the delete icon. In the **Delete user** dialog, click **Delete** |
 | Send a new activation link | Click the dropdown arrow next to a user in Pending Activation, then click **Resend setup link** |
 

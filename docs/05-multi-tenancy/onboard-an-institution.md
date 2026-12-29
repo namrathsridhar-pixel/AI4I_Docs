@@ -2,11 +2,11 @@
 
 # Onboard an institution
 
-An institution is an organisation onboarded by the adopter to use its hosted models. It receives a tier and budget, and registers applications that operate within those limits.
+An institution is an organisation onboarded by the adopter to use its hosted models. It receives a tier and budget, and creates applications that operate within those limits.
 
 | | |
 |---|---|
-| **Objective** | Add an institution to the platform and activate its Institution Admin account. |
+| **Objective** | Add an institution to AI4I Orchestrate and activate its Institution Admin account. |
 | **Role** | Admin, then the primary contact of the institution |
 | **Navigation** | **Manage > Institutions > Create Institution** |
 | **Prerequisites** | The name of the institution, and the name and email address of its primary contact, are available. A phone number is optional. |
@@ -16,7 +16,7 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 | Condition | If it is not met |
 |---|---|
 | The institution name is unique | An error is shown. Enter another name |
-| The email address is not used by any other user on the platform | An error is shown. Enter another email address |
+| The email address is not used by any other user in AI4I Orchestrate | An error is shown. Enter another email address |
 | The primary contact sets a password within 48 hours (default) | The institution stays in **Pending Activation**. Send a new activation email |
 
 ## Process flow
@@ -47,7 +47,7 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 |---|---|---|---|
 | 1 | **Organisation** | Yes | The institution name. 2-100 characters. Must be unique |
 | 2 | **Contact Name** | Yes | 2-80 characters: letters, spaces, hyphens and apostrophes. The contact becomes the first Institution Admin |
-| 3 | **Email** | Yes | Must be unique across the platform |
+| 3 | **Email** | Yes | Must be unique across AI4I Orchestrate |
 | 4 | **Phone Number** | No | Include the country code |
 | 5 | **Terms of Service and Privacy Policy** | Yes | Review both documents before you accept them |
 

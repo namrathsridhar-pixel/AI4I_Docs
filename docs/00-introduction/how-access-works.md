@@ -10,9 +10,9 @@ Six components define which models an institution can use, how much it can use a
 
 | Component | Definition | What it controls |
 |---|---|---|
-| **Model** | An AI model registered on the platform | Model availability |
+| **Model** | An AI model in the registry | Model availability |
 | **Tier** | A named set of usage limits | Monthly quota for each task type, and rate limit |
-| **Service** | A registered model connected to its endpoint | Price, and the tiers allowed to use it |
+| **Service** | A model connected to its endpoint | Price, and the tiers allowed to use it |
 | **Institution** | An organisation with one tier and one budget | Accessible services and total spending |
 | **Application** | A solution built by the institution | Budget allocation within the institution, and service fallbacks |
 | **API key** | The credential an application sends with each request | Budget allocation within the application, and allowed task types |

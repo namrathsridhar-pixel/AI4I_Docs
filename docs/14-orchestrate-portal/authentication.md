@@ -25,7 +25,7 @@ Users sign in with an email address and password, or with Google single sign-on 
    - **Google:** click **Sign in with Google** and select the Google account with the same email address. This method is available if it is enabled for the deployment.
 
 > [!NOTE]
-> The Usage Dashboard is the default home page of the Admin, Institution Admin and Usage Viewer. On a new deployment, it shows little or no data until institutions start using the platform.
+> The Usage Dashboard is the default home page of the Admin, Institution Admin and Usage Viewer. On a new deployment, it shows little or no data until institutions start using AI4I Orchestrate.
 
 ## Field reference
 

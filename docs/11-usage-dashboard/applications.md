@@ -13,7 +13,7 @@ The **Applications** tab reports the activity, request health and fallback usage
 
 ## Procedure
 
-1. Click the **Applications** tab. **Total Applications** shows how many applications are registered, and **Active Applications** shows how many made requests in the selected period.
+1. Click the **Applications** tab. **Total Applications** shows how many applications exist, and **Active Applications** shows how many made requests in the selected period.
 2. Review **Applications with Requests**, which shows how many applications made at least one request. For one day, each bar is one hour. For up to 31 days, each bar is one day. For a longer period, each bar is one week. The last bar can cover only a part of its period.
 3. In **Top Applications by Requests**, review the applications with the highest request volume. Switch between **Top 5** and **Top 10** to change how many are shown.
 4. Scroll down to **Applications** to see the institution, total requests, percentage of all requests and request health of each application. Use the search box or the **All Applications** filter to narrow the list.
@@ -27,7 +27,7 @@ The **Applications** tab reports the activity, request health and fallback usage
 
 | # | Element | Definition |
 |---|---|---|
-| 1 | Summary metrics | Registered applications, and applications with at least one request in the selected period |
+| 1 | Summary metrics | Existing applications, and applications with at least one request in the selected period |
 | 2 | **Applications with Requests** | Number of applications with at least one request, by hour, day or week |
 | 3 | **Top Applications by Requests** | The 5 or 10 applications with the highest request volume, and their percentage of all requests |
 | 4 | **Applications** | Requests, request health and fallback rate for each application |

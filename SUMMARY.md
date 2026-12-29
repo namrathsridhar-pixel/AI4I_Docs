@@ -12,7 +12,7 @@
   * [Documentation conventions](docs/00-introduction/documentation-conventions.md)
 * [Model Hosting](docs/01-model-hosting/README.md)
 * [Model Management](docs/02-model-management/README.md)
-  * [Register a model](docs/02-model-management/register-a-model.md)
+  * [Create a model](docs/02-model-management/create-a-model.md)
   * [View models](docs/02-model-management/view-models.md)
   * [Model versioning](docs/02-model-management/model-versioning.md)
   * [Model status](docs/02-model-management/model-status.md)

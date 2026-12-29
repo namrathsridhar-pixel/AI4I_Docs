@@ -22,13 +22,13 @@ Every task page follows the same structure, and every flowchart uses the same no
 
 ## Flowchart notation
 
-![Flowchart legend. White with a number: user action. Yellow: decision or validation. Green: successful outcome. Orange: action required. Red: error or irreversible outcome. Grey: pending or inactive. White: platform action. Navy: start or next task.](../assets/pic-legend.svg)
+![Flowchart legend. White with a number: user action. Yellow: decision or validation. Green: successful outcome. Orange: action required. Red: error or irreversible outcome. Grey: pending or inactive. White: AI4I Orchestrate action. Navy: start or next task.](../assets/pic-legend.svg)
 
 Each column identifies who performs the action. The numbers correspond to the steps of the procedure.
 
 ## Colour coding
 
-Each step of the [implementation path](../../README.md#implementation-path) has its own colour. The flowcharts and screens of a section use the colour of its step.
+Each step of the [functional flow](../../README.md#functional-flow) has its own colour. The flowcharts and screens of a section use the colour of its step.
 
 ## Screens
 

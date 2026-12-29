@@ -2,7 +2,7 @@
 
 # Dependencies
 
-Each component of the platform depends on others. This page shows what must be in place before a component can be used, and the effect when one of these changes.
+Each component of AI4I Orchestrate depends on others. This page shows what must be in place before a component can be used, and the effect when one of these changes.
 
 ## What each component requires
 

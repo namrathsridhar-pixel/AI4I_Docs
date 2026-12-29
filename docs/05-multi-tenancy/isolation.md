@@ -2,13 +2,13 @@
 
 # Isolation
 
-Institutions share the platform, but not their data. No institution can see the data of another institution.
+Institutions share AI4I Orchestrate, but not their data. No institution can see the data of another institution.
 
-![Each institution has its own users, applications, API keys, budget, usage and logs. Models, services and tiers are shared across the platform.](../assets/pic-isolation.svg)
+![Each institution has its own users, applications, API keys, budget, usage and logs. Models, services and tiers are shared across AI4I Orchestrate.](../assets/pic-isolation.svg)
 
 ## Isolated and shared resources
 
-| Isolated for each institution | Shared across the platform |
+| Isolated for each institution | Shared across AI4I Orchestrate |
 |---|---|
 | Users | Models |
 | Applications and API keys | Services, for institutions on the mapped tiers |

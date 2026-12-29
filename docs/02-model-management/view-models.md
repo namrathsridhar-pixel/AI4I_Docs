@@ -2,14 +2,14 @@
 
 # View models
 
-The model list shows every model registered on the platform, with its version, status, task type and provider.
+The model list shows every model in the registry, with its version, status, task type and provider.
 
 | | |
 |---|---|
-| **Objective** | View the models registered on the platform. |
+| **Objective** | View the models in the registry. |
 | **Role** | Admin, Moderator, Institution Admin (view only) |
 | **Navigation** | **Catalog > Models** |
-| **Prerequisites** | At least one model is registered. |
+| **Prerequisites** | At least one model exists in the registry. |
 
 ## Procedure
 
@@ -45,9 +45,9 @@ Select a model to view its Model ID, version, status, task type, description, li
 
 | | |
 |---|---|
-| **Outcome** | The details of the registered models can be reviewed. |
+| **Outcome** | The details of the models can be reviewed. |
 | **Next** | Admin and Moderator: continue to [Model versioning](model-versioning.md) or [Model status](model-status.md). Institution Admin: contact the Admin about a change to a model. |
 
 ---
 
-← [Register a model](register-a-model.md) &nbsp;|&nbsp; [Model versioning](model-versioning.md) →
+← [Create a model](create-a-model.md) &nbsp;|&nbsp; [Model versioning](model-versioning.md) →

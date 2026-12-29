@@ -14,7 +14,7 @@ Check each item before you start the setup, so that the details needed at each s
 **2. Models**
 
 - [ ] Each model to be offered is hosted and running on the adopter's servers.
-- [ ] The endpoint of each model is available, and the platform can reach it.
+- [ ] The endpoint of each model is available, and AI4I Orchestrate can reach it.
 - [ ] The details of each model are ready, such as its name, version, task type and endpoint. After sign-in, they are entered in the JSON template downloaded from Model Management.
 
 **3. Services and pricing**

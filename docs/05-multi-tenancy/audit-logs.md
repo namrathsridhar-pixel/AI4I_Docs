@@ -2,12 +2,12 @@
 
 # Audit logs
 
-The audit log records changes to the status of every institution on the platform: the user who made the change, the date and time, and the reason.
+The audit log records changes to the status of every institution in AI4I Orchestrate: the user who made the change, the date and time, and the reason.
 
 | | |
 |---|---|
 | **Role** | Admin |
-| **Navigation** | Available through the platform API. Request access from the implementation team |
+| **Navigation** | Available through the AI4I Orchestrate API. Request access from the implementation team |
 
 ## Record contents
 

@@ -32,7 +32,7 @@ AI4I Orchestrate supports large language models (LLM) and NLP models for languag
 
 ## OpenAI-compatible endpoints
 
-LLM and speech services are also available in the OpenAI API format. An existing OpenAI-compatible application requires three configuration changes: the platform URL, an AI4I Orchestrate API key, and the **Service ID** as the model name.
+LLM and speech services are also available in the OpenAI API format. An existing OpenAI-compatible application requires three configuration changes: the AI4I Orchestrate URL, an AI4I Orchestrate API key, and the **Service ID** as the model name.
 
 | Purpose | Endpoint |
 |---|---|
@@ -51,7 +51,7 @@ LLM and speech services are also available in the OpenAI API format. An existing
 
 ## Next step
 
-[Register a model](../02-model-management/register-a-model.md), or test a service in the [Playground](../14-orchestrate-portal/playground.md).
+[Create a model](../02-model-management/create-a-model.md), or test a service in the [Playground](../14-orchestrate-portal/playground.md).
 
 ---
 

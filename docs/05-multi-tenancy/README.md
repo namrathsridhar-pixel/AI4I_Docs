@@ -27,7 +27,7 @@ One AI4I Orchestrate instance serves multiple organisations. Each organisation i
 
 ## Key points
 
-The adopter has its own organisation on the platform, shown as *default organisation*. It contains the adopter's users and self-registered users, and is always active.
+The adopter has its own organisation in AI4I Orchestrate, shown as *default organisation*. It contains the adopter's users and self-registered users, and is always active.
 
 ---
 

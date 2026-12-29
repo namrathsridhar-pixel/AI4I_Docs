@@ -2,7 +2,7 @@
 
 # Alert and notification catalogue
 
-The catalogue lists every notification and alert that the platform sends, for all institutions. The entries are predefined. Entries cannot be added or removed.
+The catalogue lists every notification and alert that AI4I Orchestrate sends, for all institutions. The entries are predefined. Entries cannot be added or removed.
 
 | | |
 |---|---|

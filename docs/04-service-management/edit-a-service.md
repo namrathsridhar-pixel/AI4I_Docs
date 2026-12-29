@@ -16,7 +16,7 @@ A service can be edited while it is published. Institutions keep access during t
 | Condition | If it is not met |
 |---|---|
 | At least one Active tier stays selected | The changes cannot be saved |
-| A new endpoint can be reached by the platform | An error is shown, and the changes are not saved |
+| A new endpoint can be reached by AI4I Orchestrate | An error is shown, and the changes are not saved |
 
 ## Process flow
 

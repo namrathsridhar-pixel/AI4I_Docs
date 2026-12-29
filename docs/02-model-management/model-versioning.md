@@ -2,7 +2,7 @@
 
 # Model versioning
 
-A new version is registered with the **same model name** and a **new version identifier**. Both versions can be used while applications switch over.
+A new version is created with the **same model name** and a **new version identifier**. Both versions can be used while applications switch over.
 
 | | |
 |---|---|
@@ -15,19 +15,19 @@ A new version is registered with the **same model name** and a **new version ide
 
 | Condition | If it is not met |
 |---|---|
-| The model name is the same, and the version is new | An error is shown. Enter a version that is not registered yet |
+| The model name is the same, and the version is new | An error is shown. Enter a version that does not exist yet |
 | The model has fewer than five active versions (default limit) | An error is shown. Deprecate an earlier version first |
 | The new version has its own published service in the tiers of the institutions | Applications cannot switch to the new version |
 
 ## Process flow
 
-![Release a new version. The Admin or Moderator registers it with the same name and publishes a service for it. The application team switches to the new Service ID. When all applications have switched, the Admin or Moderator unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
+![Release a new version. The Admin or Moderator creates it with the same name and publishes a service for it. The application team switches to the new Service ID. When all applications have switched, the Admin or Moderator unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
-1. [Register](register-a-model.md) the new version with the same model name.
+1. [Create](create-a-model.md) the new version with the same model name.
 2. In **Catalog > Models**, click the new version, then click **Create Service**. The form opens with this version selected. [Create and publish the service](../04-service-management/create-a-service.md).
 3. **Admin or Moderator:** In **Catalog > Services**, click **Columns** and select **Service ID**. Share the new Service ID with the application teams. **Application teams:** Switch the application to the new Service ID, test it and confirm the change to the Admin or Moderator.
 4. When all applications have switched, [unpublish](../04-service-management/service-status.md) the services of the earlier version.
@@ -35,14 +35,14 @@ A new version is registered with the **same model name** and a **new version ide
 
 ## Key points
 
-- Registering a new version does not affect earlier versions. Each version has its own Model ID and services.
+- Creating a new version does not affect earlier versions. Each version has its own Model ID and services.
 - By default, a model can have up to five active versions.
 
 ## Troubleshooting
 
 | Issue | Resolution |
 |---|---|
-| An error is shown for the version | The version is already registered, or the limit of active versions is reached. Enter a new version, or deprecate an earlier one |
+| An error is shown for the version | The version already exists, or the limit of active versions is reached. Enter a new version, or deprecate an earlier one |
 | It is unclear whether the earlier version is in use | Review the requests for its services in the [Model tab](../11-usage-dashboard/model.md) of the Usage Dashboard |
 
 ## Outcome and next step

@@ -2,7 +2,7 @@
 
 # Create an application
 
-Register an application under an institution so that it can receive API keys and a percentage of the institution's budget.
+Create an application under an institution so that it can receive API keys and a percentage of the institution's budget.
 
 | | |
 |---|---|
@@ -52,7 +52,7 @@ Register an application under an institution so that it can receive API keys and
 ## Key points
 
 - A budget allocation greater than 0% is required before an API key can be created for the application.
-- The Admin registers the adopter's own applications under *default organisation*.
+- The Admin creates the adopter's own applications under *default organisation*.
 
 ## Troubleshooting
 

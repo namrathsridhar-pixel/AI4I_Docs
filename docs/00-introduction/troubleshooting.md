@@ -16,9 +16,9 @@ This page lists the issues described in this documentation, grouped by section. 
 
 | Issue | Page |
 |---|---|
-| Errors are shown after the upload or after **Create Model** | [Register a model](../02-model-management/register-a-model.md#troubleshooting) |
-| The name and version are already registered | [Register a model](../02-model-management/register-a-model.md#troubleshooting) |
-| The limit of active versions is reached | [Register a model](../02-model-management/register-a-model.md#troubleshooting) |
+| Errors are shown after the upload or after **Create Model** | [Create a model](../02-model-management/create-a-model.md#troubleshooting) |
+| The name and version already exist | [Create a model](../02-model-management/create-a-model.md#troubleshooting) |
+| The limit of active versions is reached | [Create a model](../02-model-management/create-a-model.md#troubleshooting) |
 | An error is shown for the version | [Model versioning](../02-model-management/model-versioning.md#troubleshooting) |
 | It is unclear whether the earlier version is in use | [Model versioning](../02-model-management/model-versioning.md#troubleshooting) |
 | The toggle is disabled | [Model status](../02-model-management/model-status.md#troubleshooting) |

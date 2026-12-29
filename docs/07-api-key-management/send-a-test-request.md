@@ -9,12 +9,12 @@ A test request confirms that the API key, the tier, the budget and the service w
 | **Objective** | Send the first request with an API key and confirm that the response is received. |
 | **Role** | Application team |
 | **Navigation** | Command line, or any tool that can send HTTPS requests |
-| **Prerequisites** | The [information for the application team](create-an-api-key.md#information-for-the-application-team) is received: the API key, the platform URL and the Service ID. |
+| **Prerequisites** | The [information for the application team](create-an-api-key.md#information-for-the-application-team) is received: the API key, the AI4I Orchestrate URL and the Service ID. |
 
 ## Procedure
 
 1. Select the sample for the task type of the service. The key must have permission for that task type.
-2. Replace `https://platform.example.org` with the platform URL, `YOUR_API_KEY` with the API key and the Service ID with your own.
+2. Replace `https://platform.example.org` with the AI4I Orchestrate URL, `YOUR_API_KEY` with the API key and the Service ID with your own.
 3. Send the request and compare the response with the sample.
 4. Ask the Admin or Institution Admin to confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
 

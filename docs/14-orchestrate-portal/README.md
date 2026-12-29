@@ -2,7 +2,7 @@
 
 # Orchestrate Portal
 
-The portal is where adopters and institutions set up, manage, test and monitor the use of AI models on AI4I Orchestrate.
+The portal is where adopters and institutions set up, manage, test and monitor the use of AI models in AI4I Orchestrate.
 
 ![Four stages in the portal: onboard and configure, access and control, explore and evaluate, integrate and operate.](../assets/pic-portal-journey.svg)
 
@@ -10,7 +10,7 @@ The portal is where adopters and institutions set up, manage, test and monitor t
 
 | Task | Reference |
 |---|---|
-| Register models | [Model Management](../02-model-management/README.md) |
+| Create models | [Model Management](../02-model-management/README.md) |
 | Define usage limits | [Tier Management](../03-tier-management/README.md) |
 | Publish priced services | [Service Management](../04-service-management/README.md) |
 | Onboard institutions, and assign tiers and budgets | [Multi Tenancy](../05-multi-tenancy/README.md) |
@@ -20,11 +20,11 @@ The portal is where adopters and institutions set up, manage, test and monitor t
 | Task | Reference |
 |---|---|
 | Sign up, sign in and sign out | [Authentication](authentication.md) |
-| Explore the platform without a personal account | [Anonymous access](anonymous-access.md) |
+| Explore AI4I Orchestrate without a personal account | [Anonymous access](anonymous-access.md) |
 | Reset or change a password | [Password management](password-management.md) |
 | Update user details or delete an account | [Profile](profile.md) |
 | Manage users and roles | [RBAC](../08-rbac/README.md) |
-| Register applications and manage API keys, including rotation | [Applications](../06-applications/README.md) and [API Key Management](../07-api-key-management/README.md) |
+| Create applications and manage API keys, including rotation | [Applications](../06-applications/README.md) and [API Key Management](../07-api-key-management/README.md) |
 
 ## 3. Explore and evaluate
 
