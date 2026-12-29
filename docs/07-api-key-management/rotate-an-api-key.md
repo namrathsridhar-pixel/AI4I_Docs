@@ -2,7 +2,7 @@
 
 # Rotate an API key
 
-Key rotation replaces an API key with a new one, for example on a regular security schedule or if the key may have been exposed. The old key keeps working for a selected **grace period**, so applications can switch over without downtime.
+Key rotation replaces an API key with a new one, for example on a regular security schedule, or if the key was lost or may have been exposed. The old key keeps working for a selected **grace period**, so applications can switch over without downtime.
 
 | | |
 |---|---|
@@ -18,6 +18,17 @@ Key rotation replaces an API key with a new one, for example on a regular securi
 | The key is **Active** | The **Rotate key** icon is disabled |
 | No other rotation of the key is in its grace period | The key cannot be rotated. Wait until the grace period ends, or revoke the old key |
 | The grace period ends before the expiry date of the key | The grace period cannot be selected. Choose a shorter one |
+
+## Rotate or revoke
+
+| Situation | Action |
+|---|---|
+| The key is lost, or was not copied | Rotate the key. The applications that use the old key keep working during the grace period |
+| The key was exposed | Rotate the key, then click **Revoke old key**. The old key stops immediately, and the applications work again when they use the new key |
+| The key is replaced on a regular schedule | Rotate the key |
+| The application no longer needs access | [Revoke the key](revoke-an-api-key.md) |
+
+Rotation keeps the name, permissions, budget and expiry of the key. After a revocation, a new key must be created and configured.
 
 ## How it works
 

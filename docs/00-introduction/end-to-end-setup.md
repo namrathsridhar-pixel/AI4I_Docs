@@ -15,7 +15,7 @@ This procedure covers the complete sequence from a new platform to the first req
 
 ## Process flow
 
-![End-to-end setup. The Admin registers a model, creates a tier, publishes a service and creates the institution. If email is configured, the Institution Admin sets a password from the activation email. If not, the Admin activates the institution and shares the credentials. The Admin assigns a tier and budget. The Institution Admin creates an application and an API key and gives the key to the application team, which sends a test request.](../assets/flow-end-to-end-setup.svg)
+![End-to-end setup. The Admin registers a model, creates a tier, publishes a service and creates the institution. The Institution Admin sets a password from the activation email. The Admin assigns a tier and budget. The Institution Admin creates an application and an API key and gives the key to the application team, which sends a test request.](../assets/flow-end-to-end-setup.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -25,12 +25,15 @@ This procedure covers the complete sequence from a new platform to the first req
 2. **Admin:** [Create a tier](../03-tier-management/create-a-tier.md) and activate it.
 3. **Admin:** [Create a service](../04-service-management/create-a-service.md) for the model and publish it.
 4. **Admin:** [Create the institution](../05-multi-tenancy/onboard-an-institution.md).
-5. **Institution Admin:** Set a password using the activation email. If email is not configured for the deployment, the **Admin** activates the institution and shares the credentials directly. Continue when the institution is **Active**.
+5. **Institution Admin:** Set a password using the activation email. Continue when the institution is **Active**.
 6. **Admin:** [Assign a tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) to the institution.
 7. **Institution Admin:** [Create an application](../06-applications/create-an-application.md) and allocate a budget to it.
 8. **Institution Admin:** [Create an API key](../07-api-key-management/create-an-api-key.md) for the application.
 9. **Institution Admin:** Give the application team the API key through a secure channel, with the [other information it needs](../07-api-key-management/create-an-api-key.md#information-for-the-application-team).
 10. **Application team:** Send a test request with the API key. When the response is received, confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
+
+> [!NOTE]
+> If email is not configured for the deployment, the Admin activates the institution in step 5 and shares the sign-in credentials with the Institution Admin directly.
 
 ## Key points
 

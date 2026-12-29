@@ -8,7 +8,7 @@ A service makes a registered model available to institutions. It connects the mo
 
 | | |
 |---|---|
-| **Role** | Admin: create and manage. Moderator: manage |
+| **Role** | Admin, Moderator |
 | **Navigation** | **Catalog > Services** |
 
 ## Service lifecycle

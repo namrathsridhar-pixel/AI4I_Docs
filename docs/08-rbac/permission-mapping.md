@@ -10,8 +10,7 @@ The following tables define the permissions of each role. **All** refers to ever
 |---|---|---|---|---|---|
 | View models | Yes | Yes | - | Yes | - |
 | Register, deprecate or activate a model | Yes | Yes | - | - | - |
-| Create a service | Yes | - | - | - | - |
-| View, edit, publish, unpublish or delete a service | Yes | Yes | - | - | - |
+| Create, view, edit, publish, unpublish or delete a service | Yes | Yes | - | - | - |
 | Create and manage tiers | Yes | - | - | - | - |
 
 ## Institutions, applications and API keys

@@ -42,7 +42,7 @@ Revoking a key stops it immediately and permanently. The unused budget of the ke
 | Issue | Resolution |
 |---|---|
 | The application still requires access | [Create a new key](create-an-api-key.md) and update the application |
-| The key must be replaced without downtime | [Rotate the key](rotate-an-api-key.md) instead |
+| The key was lost or exposed, or must be replaced | [Rotate the key](rotate-an-api-key.md#rotate-or-revoke) instead |
 
 ## Outcome and next step
 

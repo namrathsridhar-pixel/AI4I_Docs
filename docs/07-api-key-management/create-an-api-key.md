@@ -36,7 +36,7 @@ An API key is the credential that an application uses to authenticate its reques
 5. Click **Copy** and store the new API key securely before you close the panel.
 
 > [!IMPORTANT]
-> The full API key is shown only once and cannot be retrieved later. If it is lost, [rotate the key](rotate-an-api-key.md) to issue a new one. If the key must stop working immediately, for example because it was exposed, [revoke it](revoke-an-api-key.md) and create a new one.
+> The full API key is shown only once and cannot be retrieved later. If it is lost, [rotate the key](rotate-an-api-key.md) to issue a new one. If it was exposed, rotate it and then click **Revoke old key**, so that the old key stops immediately. See [Rotate or revoke](rotate-an-api-key.md#rotate-or-revoke).
 
 > [!NOTE]
 > Use a **Key Name** that identifies its purpose, such as Web App or Mobile App for two keys under one application. Each key belongs to the application selected when it is created and cannot be reassigned to another application.

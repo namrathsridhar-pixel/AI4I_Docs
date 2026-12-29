@@ -7,7 +7,7 @@ A service is a registered model hosted on a specific machine and made available 
 | | |
 |---|---|
 | **Objective** | Create a service by linking a registered model to its endpoint, setting its price and choosing the tiers that can access it. |
-| **Role** | Admin |
+| **Role** | Admin, Moderator |
 | **Navigation** | **Catalog > Services > Create Service** |
 | **Prerequisites** | The model is registered, at least one tier is Active, and the platform can reach the endpoint where the model is hosted. |
 
@@ -80,7 +80,7 @@ A translation service is priced at ₹20 for each 1M characters.
 
 | Issue | Resolution |
 |---|---|
-| **Create Service** is not shown | No tier is active. [Activate a tier](../03-tier-management/create-a-tier.md) first |
+| **Create Service** is not shown | No tier is active. The Admin [activates a tier](../03-tier-management/create-a-tier.md) first |
 | An error is shown for the endpoint | Check that the platform can reach the endpoint where the model is hosted. If the endpoint requires authentication, enter the token |
 | An error is shown for the Service ID | The Service ID is already in use. The Service ID of a deleted service cannot be reused |
 | The model is not listed | The model is Deprecated, or belongs to another task type |
@@ -90,7 +90,7 @@ A translation service is priced at ₹20 for each 1M characters.
 | | |
 |---|---|
 | **Outcome** | The service is created and published. Institutions on the selected tiers can use it once they have a tier and budget assigned. |
-| **Next** | Continue to [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md). |
+| **Next** | The Admin continues to [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md). |
 
 ---
 

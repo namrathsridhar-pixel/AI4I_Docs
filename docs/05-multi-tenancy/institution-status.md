@@ -38,12 +38,13 @@ The status of an institution determines whether its users can sign in and whethe
 |---|---|
 | To suspend: the institution is **Active** | **Suspend** is not available |
 | To deactivate: a reason is selected | The **Deactivate** button is disabled |
+| To reactivate: a reason is entered | The **Activate** button is disabled |
 | To deactivate an institution in **Pending Activation**: it is no longer required | **Activate** is not available afterwards. To continue the setup instead, [correct the email address or send a new link](onboard-an-institution.md#troubleshooting) |
 | The institution is not the default organisation | The default organisation cannot be suspended or deactivated |
 
 ## Process flow
 
-![Suspend or deactivate an institution. For a temporary change, suspend it: keys become Inactive and return to Active on activation. For a permanent change, deactivate it: keys are revoked and new keys are required after activation. A reason is optional when you suspend and required when you deactivate.](../assets/flow-change-institution-status.svg)
+![Suspend or deactivate an institution. For a temporary change, suspend it: keys become Inactive and return to Active on activation. For a permanent change, deactivate it: keys are revoked and new keys are required after activation. A reason is optional when you suspend, and required when you deactivate or reactivate.](../assets/flow-change-institution-status.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -52,7 +53,7 @@ The status of an institution determines whether its users can sign in and whethe
 1. In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Find the institution and open its **Actions** dropdown.
 2. To suspend the institution, click **Suspend**. In the confirmation dialog, select a reason if needed, then click **Suspend**. The reason is optional. To deactivate the institution, click **Deactivate**, select a **Reason**, then click **Deactivate**. A reason is required before you can deactivate the institution.
 
-To reactivate the institution, open its **Actions** dropdown and click **Activate**. In the confirmation dialog, enter a **Reason** if the field is shown, then click **Activate**.
+To reactivate the institution, open its **Actions** dropdown and click **Activate**. In the confirmation dialog, enter a **Reason**, then click **Activate**. A reason is required before you can reactivate the institution.
 
 > [!IMPORTANT]
 > **Suspending** an institution immediately makes its API keys Inactive and blocks requests from its applications. Its Institution Admin and users can no longer sign in to the portal. On reactivation, these keys automatically return to Active. Keys that were revoked are not restored.
@@ -74,7 +75,7 @@ To reactivate the institution, open its **Actions** dropdown and click **Activat
 
 | Issue | Resolution |
 |---|---|
-| The **Deactivate** button is disabled | Select a reason |
+| The **Deactivate** or **Activate** button is disabled | Select or enter a reason |
 | **Activate** is not available for a deactivated institution | The institution was deactivated before it was activated for the first time. This cannot be reversed in the portal |
 | Applications cannot connect after activation | If the institution was deactivated, its previous keys are revoked. [Create new API keys](../07-api-key-management/create-an-api-key.md) |
 

@@ -65,7 +65,7 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 - A registered model cannot be edited. To correct its details, register it again with a new version.
 - Keep the structure of the template. If the file includes the optional `adapterConfig` section, complete its `inputs` and `outputs`. If it includes the optional `schema` section, complete its `model_name`.
-- Only the Admin can create a tier or a service. A Moderator informs the Admin when the model is registered.
+- An Admin or a Moderator can create a service for the model. Only an Admin can create a tier.
 
 ## Troubleshooting
 

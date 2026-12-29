@@ -18,11 +18,10 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 | The institution name is unique | An error is shown. Enter another name |
 | The email address is not used by any other user on the platform | An error is shown. Enter another email address |
 | The primary contact sets a password within 48 hours (default) | The institution stays in **Pending Activation**. Send a new activation email |
-| Email is configured for the deployment | No activation email is sent. The Admin activates the institution and shares the sign-in credentials with the Institution Admin directly |
 
 ## Process flow
 
-![Onboard an institution. The Admin creates it. If email is configured, the contact opens the activation email within 48 hours and sets a password. If email is not configured, the Admin activates the institution and shares the credentials. The institution is then Active.](../assets/flow-onboard-an-institution.svg)
+![Onboard an institution: the Admin creates it, the contact opens the activation email within 48 hours and sets a password, and the institution becomes Active.](../assets/flow-onboard-an-institution.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
