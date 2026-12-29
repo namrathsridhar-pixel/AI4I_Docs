@@ -55,7 +55,7 @@ Click the **Manage Tier** icon next to the institution.
 | To change | Do this | Takes effect |
 |---|---|---|
 | Tier | Click **Change Tier**, select another active tier, then click **Change Tier** to save | Immediately. The budget and the amount spent do not change |
-| Budget | Under **Top-up Budget**, enter the amount to add, then click **Apply** | Immediately. A budget can be increased, not reduced |
+| Budget | Under **Top-up Budget**, enter the amount to add, then click **Apply** | Immediately. A budget can be increased, not reduced. The amount allocated to each application does not change, and the added budget is unallocated. The Institution Admin [allocates it](../06-applications/edit-an-application.md) to the applications |
 | End date | Select a later **Budget Effective To** date, then click **Apply** | Immediately |
 
 ## Key points

@@ -2,25 +2,38 @@
 
 # Anonymous access
 
-Users can explore the platform before they create a personal account, either as a visitor or as a guest.
+The portal can be explored without a personal account. An anonymous user or a guest opens the [Playground](playground.md) and tests published models and services, with a limited number of requests per hour.
 
 | | |
 |---|---|
-| **Role** | Visitor, Guest |
-| **Navigation** | Visitor: portal home page<br/>Guest: sign-in page |
+| **Role** | Anonymous user, Guest |
+| **Navigation** | Anonymous user: portal home page<br/>Guest: sign-in page, **Sign in as Guest** |
 
 ## Access types
 
-| | Visitor | Guest |
+| | Anonymous user | Guest |
 |---|---|---|
-| **Authentication** | None | Shared account, through **Sign in as Guest** |
-| **Available services** | LLM | LLM, ASR, TTS and NMT |
-| **Limit** | 5 requests per hour | 10 requests per hour for each service |
+| **Definition** | Uses the portal without signing in | Uses the shared guest account, if enabled for the deployment |
+| **Purpose** | Explore a model in the Playground | Explore models and services of several task types in the Playground |
+| **Available services** | One published service, already selected (LLM by default) | All published services of the task types enabled for guests: LLM, ASR, TTS and NMT by default |
+| **Other task types** | Shown with **Sign in required** | Not shown |
+| **Limit** | **5 requests per hour** | **10 requests per hour for each service** |
+| **Limit applies to** | LLM and NLP services, with the same value | LLM and NLP services, with the same value |
+| **Message in the portal** | “You're using LLM without an account” | “Guest Usage Limit” |
+
+## Explore a service
+
+| Access | Steps |
+|---|---|
+| **Anonymous user** | On the portal home page, click **Try it now** on **Large Language Model (LLM)**. Enter the text and click **Translate** |
+| **Guest** | On the sign-in page, click **Sign in as Guest**. Select a task type, then a service, and run it |
 
 ## Key points
 
-- The services and limits listed are default values.
-- For access to all available services, [sign up](authentication.md#sign-up) for a personal account.
+- The available services and the limits are default values, and can differ for each deployment.
+- When the limit is reached, **Rate Limit Reached** is shown to an anonymous user and the inputs are disabled. Wait up to one hour, continue as Guest, or sign in.
+- The guest account is shared. Its profile and password cannot be changed.
+- Anonymous users and guests cannot create applications or API keys. For access to every published service, [sign up](authentication.md#sign-up) for a personal account.
 
 ## Next step
 

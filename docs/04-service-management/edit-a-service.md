@@ -49,7 +49,8 @@ A service can be edited while it is published. Institutions keep access during t
 
 ## Key points
 
-If the authentication token field is left empty, the saved token is kept.
+- If the authentication token field is left empty, the saved token is kept. A saved token can be replaced, but not removed.
+- The endpoint is tested only when the endpoint is changed. After you change only the token, send a [test request](../07-api-key-management/send-a-test-request.md).
 
 ## Troubleshooting
 

@@ -78,7 +78,7 @@ No change is required in the application. It continues to call the primary servi
 ## Key points
 
 - Fallbacks are optional.
-- The fallbacks of an inactive application are not used until the application is active again.
+- A request processed by the fallback service is priced at the price of the fallback service. Check its price before you select it.
 - A fallback does not guarantee that every request succeeds. The request fails if the fallback service is also unavailable.
 
 ## Troubleshooting

@@ -29,6 +29,14 @@ The total allocation to applications cannot exceed 100% of the institution's bud
 
 *Illustrative screen with sample data.*
 
+| Element | Description |
+|---|---|
+| **Applications** | Number of applications of the institution |
+| **Allocated** and **Available** | Part of the institution's budget that is allocated to applications, and the part that is not |
+| **Budget** | Allocation of the application, as a percentage of the institution's budget and as an amount |
+| **Active API keys** | Keys that are not revoked and not expired |
+| **Bulk Update Budgets** | Changes the budgets of several applications |
+
 | # | Action | Description |
 |---|---|---|
 | 1 | Edit icon | Updates the name, description or domain |
@@ -41,7 +49,8 @@ Search by name or domain. Select an application to view its details, budget, act
 
 ## Key points
 
-The Admin manages the adopter's own applications under *default organisation*.
+- The Admin manages the adopter's own applications under *default organisation*.
+- An application cannot be deleted. To stop an application, [revoke its API keys](../07-api-key-management/revoke-an-api-key.md), then reduce its budget with the **Edit budget** icon.
 
 ---
 

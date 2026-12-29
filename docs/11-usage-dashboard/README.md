@@ -22,9 +22,11 @@ The Usage Dashboard reports usage, request performance, budgets and spend **acro
 
 ## Set the reporting period
 
-Select a preset period, or click **Custom Range**, select a start and end date up to today, then click **Apply**. To remove the range, click **Clear custom range**. The dates are calendar days in India Standard Time (IST).
+The dashboard opens on **Today**. **Last 7 Days** and **Last 30 Days** include today. Select a preset period, or click **Custom Range**, select a start and end date up to today, then click **Apply**. To return to **Today**, click **Clear custom range**. The dates are calendar days in India Standard Time (IST).
 
-**Last refreshed** shows when the data was loaded. Click **Refresh** to load it again.
+**Last refreshed** shows when the data was loaded. The Admin and Usage Viewer can click **Refresh** to load it again. An Institution Admin reloads the page.
+
+Request and spending figures show the change from the previous period of the same length, for example **↑ 12.5%**. For **Last 7 Days**, this is the 7 days before.
 
 ## In this section
 
@@ -40,21 +42,27 @@ Select a preset period, or click **Custom Range**, select a start and end date u
 
 Each tab starts with a summary. From there, open more detail in two steps.
 
-![How to open more detail in each tab. Institution: all institutions, one institution, its fallback requests and monthly quota usage. Model: models, the services of a model, and for LLM the input, cached input and output tokens. Budget: institutions, the applications of an institution, the API keys of an application. Applications: all applications, one application, its API keys.](../assets/drill-usage.svg)
+![How to open more detail in each tab. Institution: all institutions, then one institution. An Institution Admin also sees fallback requests and monthly quota usage. Model: models, the services of a model, and for LLM the input, cached input and output tokens. Budget: institutions, the applications of an institution, the API keys of an application. Applications: all applications, one application, its API keys.](../assets/drill-usage.svg)
 
 | Tab | Start | Next level | Most detailed level |
 |---|---|---|---|
-| **[Institution](institutions.md)** | Request volume, success rate and **Request Volume & Health** of all institutions | Select an institution in the **Institution** filter to see its own requests | Its fallback requests, and the quota used this month for each task type |
+| **[Institution](institutions.md)** | Request volume, success rate and **Request Volume & Health** of all institutions | Select an institution in the **Institution** filter to see its own requests, success rate and **Request Volume & Health** | Institution Admin only: how requests were served, and the quota used this month for each task type |
 | **[Model](model.md)** | Request volume of each model | The table lists every service of a model, with its requests, success rate and units consumed | Click the arrow (›) of an LLM row to see its **input**, **cached input** and **output** tokens |
 | **[Budget](budget.md)** | Allocated, spent and remaining budget of each institution | Click an institution to see the budgets of its applications | Click an application to see the budgets of its API keys |
 | **[Applications](applications.md)** | Requests and request health of each application | Click an application to see its total, successful and fallback requests | The same page lists its API keys, with the requests and budget status of each |
 
 An Institution Admin starts with their own institution. On the **Budget** tab, the first level is the list of applications.
 
+The **Institution** filter applies to all four tabs. To return from an institution to the platform totals, select **All Institutions**. To return from an application, click **‹ Back**.
+
+## Usage report by email
+
+Every active Usage Viewer receives a report by email, with a PDF attached. It covers the last complete period (monthly by default): platform health, models used, active institutions and requests served. The implementation team sets how often it is sent.
+
 ## Key points
 
 - Only requests authenticated with an API key are counted. Playground requests are excluded.
-- Requests blocked before they reach a service are excluded, for example when the API key is invalid or the budget is exhausted.
+- Requests are not counted or listed if they are blocked because the API key is invalid, or because the rate limit, budget or quota is reached. Requests that fail a later check are counted as **failed**: an invalid request format (`400`), a service that is not mapped to the tier (`403`), or a service that does not exist or is not published (`404`).
 - On a new platform, the dashboard shows no data until applications send requests.
 
 ---

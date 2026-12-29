@@ -18,10 +18,14 @@ The following tables define the permissions of each role. **All** refers to ever
 | Permission | Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | Create institutions and change their status | All | - | - | - | - |
+| View institution details | All | - | - | Own | - |
+| Edit institution details | All | - | - | - | - |
 | Assign a tier and budget | All | - | - | - | - |
+| Review the audit log through the API | All | - | - | - | - |
 | Manage users and their roles | All | - | - | Own | - |
 | Manage applications and service fallbacks | All | - | - | Own | - |
-| Create, edit, rotate or revoke API keys | All | - | - | Own | - |
+| View, rename, rotate or revoke API keys | All | - | - | Own | - |
+| Create API keys and set their budget | Default organisation | - | - | Own | - |
 
 ## Usage, alerts and logs
 
@@ -37,12 +41,13 @@ The following tables define the permissions of each role. **All** refers to ever
 | Role | Available services |
 |---|---|
 | **Admin, Moderator, Institution Admin, User** | All services in the [Playground](../14-orchestrate-portal/playground.md) |
-| **Guest** | LLM, ASR, TTS and NMT by default |
-| **Visitor** | LLM |
+| **Usage Viewer** | Not available |
+| **Guest** | LLM, ASR, TTS and NMT, up to 10 requests per hour for each service |
+| **Anonymous user** | One service (LLM by default), up to 5 requests per hour |
 
 ## Key points
 
-Every user with a personal account can manage their own [profile](../14-orchestrate-portal/profile.md) and [password](../14-orchestrate-portal/password-management.md).
+Every user with a personal account can also delete their account, except the Admin and the Moderator. Every user with a personal account can manage their own [profile](../14-orchestrate-portal/profile.md) and [password](../14-orchestrate-portal/password-management.md).
 
 ## Next step
 

@@ -2,33 +2,33 @@
 
 # AI/ML Model types
 
-The model task type defines the task that a model performs. It determines the request format, the unit of measurement and the pricing of the service.
+AI4I Orchestrate supports large language models (LLM) and NLP models for language, speech and image tasks. The model task type defines the task that a model performs. It determines the request format, the unit of measurement and the pricing of the service.
 
 ## Text
 
-| Task type | Input | Output | Unit |
-|---|---|---|---|
-| **LLM**<br/>Large language model | Text | Generated text, such as answers, summaries and translations | Tokens |
-| **NMT**<br/>Neural machine translation | Text | Translated text | Characters |
-| **NER**<br/>Named entity recognition | Text | Names, locations, dates and organisations | Characters |
-| **Transliteration** | Text | The same text in another script | Characters |
-| **Text language detection** | Text | Language of the text | Characters |
+| Task type | Input | Output | Unit | Value in the model file |
+|---|---|---|---|---|
+| **LLM**<br/>Large language model | Text | Generated text, such as answers, summaries and translations | Tokens | `llm` |
+| **NMT**<br/>Neural machine translation | Text | Translated text | Characters | `nmt` |
+| **NER**<br/>Named entity recognition | Text | Names, locations, dates and organisations | Characters | `ner` |
+| **Transliteration** | Text | The same text in another script | Characters | `transliteration` |
+| **Text language detection** | Text | Language of the text | Characters | `language-detection` |
 
 ## Speech and audio
 
-| Task type | Input | Output | Unit |
-|---|---|---|---|
-| **ASR**<br/>Automatic speech recognition | Audio | Transcribed text | Audio minutes |
-| **TTS**<br/>Text to speech | Text | Audio | Characters |
-| **Audio language detection** | Audio | Spoken language | Audio minutes |
-| **Speaker diarization** | Audio | Speaker segments with timestamps | Audio minutes |
-| **Language diarization** | Audio | Language segments with timestamps | Audio minutes |
+| Task type | Input | Output | Unit | Value in the model file |
+|---|---|---|---|---|
+| **ASR**<br/>Automatic speech recognition | Audio | Transcribed text | Audio minutes | `asr` |
+| **TTS**<br/>Text to speech | Text | Audio | Characters | `tts` |
+| **Audio language detection** | Audio | Spoken language | Audio minutes | `audio-lang-detection` |
+| **Speaker diarization** | Audio | Speaker segments with timestamps | Audio minutes | `speaker-diarization` |
+| **Language diarization** | Audio | Language segments with timestamps | Audio minutes | `language-diarization` |
 
 ## Images
 
-| Task type | Input | Output | Unit |
-|---|---|---|---|
-| **OCR**<br/>Optical character recognition | Image or document | Extracted text | Images |
+| Task type | Input | Output | Unit | Value in the model file |
+|---|---|---|---|---|
+| **OCR**<br/>Optical character recognition | Image or document | Extracted text | Images | `ocr` |
 
 ## OpenAI-compatible endpoints
 
@@ -45,6 +45,8 @@ LLM and speech services are also available in the OpenAI API format. An existing
 ## Key points
 
 - The available task types are configured for each deployment.
+- The speech endpoints in the OpenAI format work only with services whose model server is OpenAI-compatible.
+- The list of LLM services can include services outside the tier of the institution. Requests to those services return `403`.
 - Pipelines, which combine several task types in one request, are not available in the current product.
 
 ## Next step

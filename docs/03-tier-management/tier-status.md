@@ -35,9 +35,9 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 
 | Condition | If it is not met |
 |---|---|
-| To deactivate: the tier is not mapped to any service, published or unpublished | The tier cannot be deactivated. A service needs at least one tier, so select another tier for the service before you remove this one |
-| To deactivate: the tier is not assigned to any institution | The tier cannot be deactivated. Assign another tier to these institutions first |
-| To delete: the tier status is **Deactivated** | The tier cannot be deleted. Deactivate it first |
+| To deactivate: the tier is not mapped to any service: published, unpublished or deleted | The tier cannot be deactivated. A service needs at least one tier, so select another tier for the service before you remove this one |
+| To deactivate: the tier is not assigned to any institution, including suspended and deactivated institutions | The tier cannot be deactivated. Assign another tier to these institutions first |
+| To delete: the tier status is **Deactivated** | The tier cannot be deleted. Deactivate it first. An **Inactive** tier must be activated, then deactivated, before it can be deleted |
 
 ## Process flow
 

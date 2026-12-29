@@ -30,7 +30,7 @@ The request list shows the requests of all institutions and can be searched and 
 | 1 | Request totals | Total, successful and failed requests in the selected period |
 | 2 | **Search**, **Institution**, **Task Type**, **Status** | Filter the list. **Institution** is shown to the Admin and Moderator |
 | 3 | **Time range** | Last 1 hour, 24 hours, 7 days or 30 days, or a custom start and end time |
-| 4 | **Auto-refresh** | Loads new requests automatically |
+| 4 | **Auto-refresh** | Off by default. Loads new requests about every 40 seconds while the end time is the present. If the start or end time was changed, click the refresh icon (**Refresh now**) first |
 
 **Reset** clears all filters. Most columns also have a search field under the heading. For Timestamp, Task Type and Institution, use the filters above the list. The Latency field searches only the rows on the current page.
 
@@ -38,13 +38,16 @@ The request list shows the requests of all institutions and can be searched and 
 
 | Shown by default | Available under **Columns** |
 |---|---|
-| Status, Timestamp, Task Type, URL, Institution | Status Code, Error, Model, Latency, Application, API key, End User, Metadata, Method |
+| Status, Timestamp, Task Type, URL, Institution | Status Code, Error (Admin and Moderator only), Model, Latency (ms), Application, End User, Metadata, Method |
 
 ## Key points
 
 - The default time range is the last 30 minutes.
 - For chat requests, applications can send **end user** and **metadata** values. Both values are searchable.
-- A request that is not listed may have been blocked before it reached a service. Review the [response code](../08-rbac/resource-access.md#response-codes-for-blocked-requests) received by the application.
+- Point to a failed status icon to see the status code. An Institution Admin uses the **Status Code** column to identify the cause.
+- **Status Code** accepts several codes, for example `429, 504`. **End User** needs the exact value. If **Too many results** is shown, select a shorter time range or a more specific keyword.
+- The **Institution** filter lists active institutions only. To see the requests of a suspended or deactivated institution, select **All**.
+- A request that is not listed may have been blocked because of an invalid key or a limit. Review the [response code](../08-rbac/resource-access.md#response-codes-for-blocked-requests) received by the application.
 
 ## Outcome and next step
 

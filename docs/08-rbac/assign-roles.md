@@ -50,12 +50,12 @@ For users of the adopter organisation, the Admin can also open **Profile > Roles
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **User** | Selects a user of the adopter organisation |
-| 2 | **Manage Roles** | Shows the available roles. Select a role and click **Save Changes** |
+| 1 | **User** | Selects a user of the adopter organisation. The current role is shown below |
+| 2 | **Manage Roles** | Shows the available roles. Select a different role and click **Save Changes** |
 
 ## Key points
 
-- When the role of an institution user changes, the user is signed out and must sign in again.
+- When the role of an institution user changes, the user is signed out and must sign in again. An adopter user is not signed out, and the new role applies within 60 minutes.
 - Self-registered users are assigned the User role by default. The Admin can change it later.
 
 ## Troubleshooting

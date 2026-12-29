@@ -21,8 +21,8 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 1. In the left navigation, under **Catalog**, click **Models** to open Model Management. Click **Create Model** to open the form.
 2. Under **Upload Model Definition**, find the template for the model type and click its **Sample JSON** button. For a large language model, use the LLM template (OpenAI specification). For every other task type, use the NLP (natural language processing) template (ULCA specification). JSON is the structured text format of the file.
-3. Enter the required model information in the downloaded JSON file, then save the file. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. The platform checks the file against the required schema and shows an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
-4. Review the model details shown under **Review Model**, such as the model name, version and task type. Then click **Create Model**.
+3. Enter the required model information in the downloaded JSON file, then save the file. Lines that start with `//` are help text and can stay in the file. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. The platform checks the file against the required schema and shows an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
+4. Review the model details shown under **Review Model**, such as the model name, version and task type. Then click **Create Model**. The panel shows **Created Model Data**. Click **Copy** to keep a record, or **Upload Another Model** to continue.
 
 > [!NOTE]
 > If the same model (same name and version) runs on more than one machine, register it only once. Then create one service for each machine, each with the endpoint of that machine. See [Create a service](../04-service-management/create-a-service.md).
@@ -54,24 +54,27 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 | Name | 5-100 characters. Letters, numbers, hyphens and forward slashes. Spaces are not allowed |
 | Version | 1-20 characters, for example v1 or v2.0 |
 | Description | 25-1000 characters |
-| Task type | One of the [supported task types](../09-ai-ml-model-types/README.md) |
+| Task type | The [value in the model file](../09-ai-ml-model-types/README.md) of one of the supported task types, for example `nmt` |
 | Domain | Required. At least one value in the list |
 | License | Required. Allowed values are listed in the template |
 | Training data | Required. The `description` within `trainingDataset` must be completed |
-| Submitter | Required. The `name` within `submitter` must be completed |
-| Languages | Required for translation and transliteration. Optional for other task types |
+| Submitter | Required. The `name` within `submitter` has 3-50 characters |
+| `classInstance` | Required for every task type except LLM. It must match the task type, for example `NMTTaskService` for `nmt`. The template lists all values |
+| `schema` | Required to create a service for the model later. Complete `taskType` (the same as the task type), `model_name`, `request` and `response` |
+| `adapterConfig` | LLM: `model_name` must be the exact name of the model on its server. Other task types: complete `version`, `inputs` and `outputs` |
+| Languages | Optional. If they are included for translation, transliteration or LLM, complete every field of each language pair: code, name and script code of the source and the target |
 
 ## Key points
 
 - A registered model cannot be edited. To correct its details, register it again with a new version.
-- Keep the structure of the template. If the file includes the optional `adapterConfig` section, complete its `inputs` and `outputs`. If it includes the optional `schema` section, complete its `model_name`.
+- Keep the structure of the template.
 - An Admin or a Moderator can create a service for the model. Only an Admin can create a tier.
 
 ## Troubleshooting
 
 | Issue | Resolution |
 |---|---|
-| Validation errors are shown after the upload | Review **Field requirements**, correct the file and upload it again |
+| Errors are shown after the upload or after **Create Model** | Review **Field requirements** and correct the file. Then click **Clear & Upload New File** |
 | The name and version are already registered | Enter a new version |
 | The limit of active versions is reached | [Deprecate](model-status.md) an earlier version. The default limit is five active versions for each model |
 

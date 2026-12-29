@@ -19,7 +19,7 @@ Revoking a key stops it immediately and permanently. The unused budget of the ke
 
 ## Procedure
 
-1. In API Key Management, click the **Revoke key** icon next to the key.
+1. In API Key Management, click the **Revoke key** icon next to the key. During a rotation, the icon is on the **New Key** row.
 2. In the confirmation dialog, review the **Total Allocated**, **Already Consumed** and **Unused** amounts. The unused amount returns to the application.
 3. Click **Revoke API Key** to confirm.
 
@@ -35,6 +35,7 @@ Revoking a key stops it immediately and permanently. The unused budget of the ke
 ## Key points
 
 - For a rotated key, revoking stops both the current and previous keys.
+- An expired key keeps its budget allocation until it is revoked.
 - Deactivating an institution automatically revokes all its keys.
 
 ## Troubleshooting

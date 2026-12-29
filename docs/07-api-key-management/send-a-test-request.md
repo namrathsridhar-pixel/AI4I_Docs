@@ -44,7 +44,7 @@ curl https://platform.example.org/api/v1/chat/completions \
 
 ```json
 {
-  "model": "sample-llm-8b/gpu-1",
+  "model": "sample-llm-8b",
   "choices": [
     {
       "message": {
@@ -61,7 +61,7 @@ curl https://platform.example.org/api/v1/chat/completions \
 }
 ```
 
-`usage` shows the tokens that count against the quota and budget.
+`model` shows the name of the model, not the Service ID. `usage` shows the tokens that count against the quota and budget.
 
 ## Sample: translation (NMT)
 
@@ -127,7 +127,7 @@ A blocked request returns a status code and a message. For example, an invalid A
 | `403` | `BUDGET_EXPIRED` | The Admin extends the [end date of the budget](../05-multi-tenancy/assign-tier-and-budget.md#change-an-assignment) |
 | `403` | The service is not available for the quota | The Admin maps the tier of the institution to the [service](../04-service-management/edit-a-service.md) |
 | `404` | The service is not found | Check the Service ID, and that the service is published |
-| `429` | `BUDGET_EXHAUSTED` | Increase the budget of the key, the application or the institution |
+| `429` | `BUDGET_EXHAUSTED` | [Increase the budget of the API key](edit-an-api-key.md). If its application has no unallocated budget, increase the budget of the application first, and if needed the budget of the institution |
 | `429` | `QUOTA_EXCEEDED` | Wait until the quota resets on the first day of the next month, or ask the Admin for a different tier |
 | `429` | The rate limit is reached | Wait one minute, then send fewer requests per minute. The limit covers all API keys of the institution, so requests from its other applications also count |
 | `502`, `503` | The service is unavailable | Send the request again later. Set a [service fallback](../06-applications/service-fallback.md) to reduce the effect |
@@ -136,7 +136,7 @@ A blocked request returns a status code and a message. For example, an invalid A
 
 - The request path depends on the task type. For the other OpenAI-compatible endpoints, see [AI/ML Model types](../09-ai-ml-model-types/README.md#openai-compatible-endpoints).
 - A test request counts against the quota and budget in the same way as any other request.
-- Requests that are blocked before they reach a service are not listed in the Logs Dashboard.
+- Requests that are blocked because the key is invalid, or because a rate limit, budget or quota is reached, are not listed in the Logs Dashboard.
 
 ## Outcome and next step
 

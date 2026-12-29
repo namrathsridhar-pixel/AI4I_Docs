@@ -29,7 +29,7 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 
 1. **Admin:** In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Click **Create Institution** to open the form. Enter the institution name under **Organisation**, then the **Contact Name** and **Email**. Add a **Phone Number** if available. Review the Terms of Service and Privacy Policy, select the agreement checkbox and click **Create Institution**. The institution appears in the list with **Pending Activation** status.
 2. **Primary contact:** Open the activation email from AI4I Orchestrate and click **Set Your Password**.
-3. **Primary contact:** Enter a password that meets the requirements shown. Enter it again in **Confirm Password**, then click **Set Password**. Once the password is set, click **Go to sign in**. A confirmation email includes the institution name and sign-in email address. Keep it for reference.
+3. **Primary contact:** Enter a password that meets the requirements shown. Enter it again in **Confirm Password**, then click **Set Password**. Once the password is set, click **Go to sign in**. A confirmation email includes the sign-in email address. Keep it for reference.
 
 > [!NOTE]
 > The person entered as the contact becomes the default Institution Admin of the institution.

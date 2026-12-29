@@ -29,6 +29,8 @@ The following terms are used throughout this documentation.
 | Term | Definition |
 |---|---|
 | **Model** | An AI model hosted by the adopter and registered on the platform |
+| **LLM** | Large language model. Generates text, such as answers, summaries and translations. Measured in tokens |
+| **NLP model** | A model for one language, speech or image task, such as translation, speech recognition, text to speech or text extraction (OCR) |
 | **Model task type** | The type of task a model performs, such as translation or speech recognition |
 | **Service** | A registered model hosted on a specific machine and made available through the endpoint of that machine, with its own pricing and the tiers allowed to use it. A model can have more than one service |
 | **Endpoint** | The address where a model is hosted on a specific machine |
@@ -38,9 +40,9 @@ The following terms are used throughout this documentation.
 | Term | Definition |
 |---|---|
 | **Tier** | A named set of usage limits assigned to an institution, with quotas for the model task types it covers and a configurable request rate limit. Tiers allow the adopter to share its model capacity fairly, giving each institution capacity matched to its use case, criticality and scale |
-| **Quota** | The maximum usage allowed each month for a model task type, set on the tier and measured in the unit of that task type, for example tokens for LLMs. Quotas reset automatically at the start of each month. When the quota of one task type is used, that task type is blocked for the rest of the month while other task types keep working |
+| **Quota** | The maximum usage allowed each month for a model task type, set on the tier and measured in the unit of that task type, for example tokens for LLM, characters for translation and audio minutes for speech recognition. Quotas reset automatically at the start of each month. When the quota of one task type is used, that task type is blocked for the rest of the month while other task types keep working |
 | **Rate limit** | The maximum number of requests allowed per minute (RPM), set on the tier and applied to each institution. Requests from all API keys of the institution are counted together. The count resets every minute. The rate limit protects the platform from request bursts |
-| **Budget** | A monetary spending limit assigned to an institution along with its tier. The *Effective From* and *Effective To* dates define when it applies. The budget limits spend independently of the remaining quota |
+| **Budget** | A monetary spending limit assigned to an institution along with its tier. The *Effective From* and *Effective To* dates define when it applies. The budget is shared between the applications of the institution and their API keys, and is checked for each key. It limits spend independently of the remaining quota |
 | **Pricing** | The price of a service per unit size, set when the service is created. LLM services are priced in tokens, with three prices (input, cached input and output). Other task types are priced in their own unit, for example characters for translation. A price change applies from the moment it is saved |
 | **Metering** | The recording of model usage across institutions, including the combined usage of each institution's applications. Usage is tracked against the assigned budget |
 

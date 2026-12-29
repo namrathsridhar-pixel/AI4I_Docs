@@ -16,7 +16,7 @@ This page lists the issues described in this documentation, grouped by section. 
 
 | Issue | Page |
 |---|---|
-| Validation errors are shown after the upload | [Register a model](../02-model-management/register-a-model.md#troubleshooting) |
+| Errors are shown after the upload or after **Create Model** | [Register a model](../02-model-management/register-a-model.md#troubleshooting) |
 | The name and version are already registered | [Register a model](../02-model-management/register-a-model.md#troubleshooting) |
 | The limit of active versions is reached | [Register a model](../02-model-management/register-a-model.md#troubleshooting) |
 | An error is shown for the version | [Model versioning](../02-model-management/model-versioning.md#troubleshooting) |
@@ -59,7 +59,7 @@ This page lists the issues described in this documentation, grouped by section. 
 | **Activate** is not available for a deactivated institution | [Institution status](../05-multi-tenancy/institution-status.md#troubleshooting) |
 | Applications cannot connect after activation | [Institution status](../05-multi-tenancy/institution-status.md#troubleshooting) |
 | An error is shown for the email address | [Institution users](../05-multi-tenancy/institution-users.md#troubleshooting) |
-| An Institution Admin cannot be suspended, deleted or assigned another role | [Institution users](../05-multi-tenancy/institution-users.md#troubleshooting) |
+| An Institution Admin cannot be deleted or assigned another role | [Institution users](../05-multi-tenancy/institution-users.md#troubleshooting) |
 | The activation email is not received | [Institution users](../05-multi-tenancy/institution-users.md#troubleshooting) |
 | The tier is not listed | [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md#troubleshooting) |
 | **Budget expired** is shown | [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md#troubleshooting) |
@@ -119,14 +119,17 @@ This page lists the issues described in this documentation, grouped by section. 
 | Issue | Page |
 |---|---|
 | An error is shown at sign-in | [Authentication](../14-orchestrate-portal/authentication.md#troubleshooting) |
+| An error is shown for Google or Guest sign-in | [Authentication](../14-orchestrate-portal/authentication.md#troubleshooting) |
 | The email address is already registered | [Authentication](../14-orchestrate-portal/authentication.md#troubleshooting) |
 | The verification link has expired | [Authentication](../14-orchestrate-portal/authentication.md#troubleshooting) |
 | The reset link has expired | [Password management](../14-orchestrate-portal/password-management.md#troubleshooting) |
 | The email is not received | [Password management](../14-orchestrate-portal/password-management.md#troubleshooting) |
+| **Too many reset requests** is shown | [Password management](../14-orchestrate-portal/password-management.md#troubleshooting) |
 | An error is shown for the new password | [Password management](../14-orchestrate-portal/password-management.md#troubleshooting) |
 | The account cannot be deleted | [Profile](../14-orchestrate-portal/profile.md#troubleshooting) |
 | **Sign in required** is shown | [Playground](../14-orchestrate-portal/playground.md#troubleshooting) |
 | No service is listed | [Playground](../14-orchestrate-portal/playground.md#troubleshooting) |
+| The **Translate** button is disabled | [Playground](../14-orchestrate-portal/playground.md#troubleshooting) |
 | An error is shown for the input | [Playground](../14-orchestrate-portal/playground.md#troubleshooting) |
 | An error is shown at sign-in | [Platform monitoring](../14-orchestrate-portal/platform-monitoring.md#troubleshooting) |
 | A dashboard shows no data | [Platform monitoring](../14-orchestrate-portal/platform-monitoring.md#troubleshooting) |

@@ -41,7 +41,7 @@ A tier is a named set of usage limits. Each institution is assigned one tier, wh
 | 3 | **Activate** | Makes the tier available for use |
 | 4 | **Delete** | Permanently removes a deactivated tier |
 
-Search by tier name, or filter by task type or status. Select a tier name to view its limits.
+Search by tier name, or filter by task type or status. The **Services** and **Institutions** columns show how many use the tier. Select a tier name to view its rate limit, quotas, **Upcoming changes**, mapped services and assigned institutions.
 
 ## Key points
 

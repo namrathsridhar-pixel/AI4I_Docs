@@ -8,9 +8,9 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 
 | Role | Responsibilities |
 |---|---|
-| **Admin** | Registers models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages users, applications and API keys for any institution<br/>Configures alerts, and monitors platform health, usage and budgets |
+| **Admin** | Registers models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages the users and applications of any institution, and views, rotates or revokes its API keys<br/>Configures alerts, and monitors platform health, usage and budgets |
 | **Moderator** | Registers models and their versions, and deprecates earlier versions<br/>Creates, edits, publishes, unpublishes and deletes services<br/>Reviews request logs for all institutions |
-| **Usage Viewer** | Reviews usage and spending for all institutions |
+| **Usage Viewer** | Reviews usage and spending for all institutions<br/>Receives the scheduled usage report by email |
 | **User** (Adopter User) | Explores available models through the portal. Added by the Admin, or self-registered |
 
 ## Institution roles
@@ -24,8 +24,8 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 
 | Type | Definition |
 |---|---|
-| **Guest** | A shared account with access to LLM, ASR, TTS and NMT services by default |
-| **Visitor** | An unauthenticated user with access to LLM services |
+| **Guest** | A user of the shared guest account. Can explore the published LLM, ASR, TTS and NMT services in the Playground, with up to 10 requests per hour for each service. The limit is the same for LLM and NLP services |
+| **Anonymous user** | A user who is not signed in. Can explore one published service (LLM by default) in the Playground, with up to 5 requests per hour. The limit is the same for LLM and NLP services |
 
 ## Key points
 

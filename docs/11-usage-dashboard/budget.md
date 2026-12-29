@@ -13,7 +13,7 @@ The **Budget** tab reports allocated, spent and remaining amounts at three level
 
 ## Procedure
 
-1. Click the **Budget** tab. **Budget Overview** shows the **Total Allocated Budget**, the amount **Spent to Date**, the **Remaining Budget** and the percentage used.
+1. Click the **Budget** tab. **Budget Overview** shows the **Total Allocated Budget** of all institutions (**Allocated Budget** for one institution or application), the amount **Spent to Date**, the **Remaining Budget** and the percentage used.
 2. Review the budget risk:
    - **Admin and Usage Viewer:** Review **Institution Budget Risk**. Institutions are grouped by how much of their budget they have used. Click **View in table** under a budget status to see the institutions in that group.
    - **Institution Admin:** Review **Application Budget Risk**, which groups the applications of the institution in the same way.
@@ -21,8 +21,9 @@ The **Budget** tab reports allocated, spent and remaining amounts at three level
    - **Admin and Usage Viewer:** In **Budget Utilisation by Institution**, review the tier, allocated budget, and the amount used and remaining for each institution. Use the status and tier filters to narrow the list, or click **Reset** to clear them.
    - **Institution Admin:** In **Budget Utilisation by Application**, use **Search applications** or the **All Budget Statuses** filter to find an application.
 4. Open the next level of detail:
-   - **Admin and Usage Viewer:** Click an institution to see its **Budget Overview**, **Application Budget Risk** and **Spending Activity**.
-   - **All roles:** Click an application to see its own **Budget Overview** and **API Key Budget Risk**.
+   - **Admin and Usage Viewer:** Click an institution to see its **Budget Overview**, **Application Budget Risk**, **Spending Activity** and **Budget Utilisation by Application**.
+   - **All roles:** Click an application to see its **Budget Overview**, **API Key Budget Risk**, **Spending Activity** and **API Key Budgets**.
+5. In **Spending Activity**, review the **Total Spend in Period**, the **Average per day** and the **Highest day**. The chart shows the spend by hour, day or week.
 
 > [!NOTE]
 > **Spent to Date** is the total spent against the allocated budget so far. It is different from **Total Spend in Period** in Spending Activity, which covers only the selected date range.
@@ -40,7 +41,11 @@ The **Budget** tab reports allocated, spent and remaining amounts at three level
 | 3 | **Spending Activity** | Total spending, daily average and highest day | Yes |
 | 4 | **Budget Utilisation** | One row for each institution, application or API key | **Spend in Period** column only |
 
-Select an institution to see its applications, and an application to see its API keys. For an Institution Admin, the report starts at application level.
+Select an institution to see its applications, and an application to see its API keys. For an Institution Admin, the report starts at application level. If an institution used more than one tier in the period, click the number of tiers to see the spend under each tier.
+
+## API key budgets
+
+**API Key Budgets** shows the allocated, spent and remaining budget and the budget status of each key, and how much of the application's budget is assigned to keys. Budget that is not assigned cannot be used by any key. If a message states that the key budgets exceed the budget of the application, reduce the allocation of a key or increase the budget of the application.
 
 ## Budget status
 

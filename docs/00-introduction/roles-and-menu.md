@@ -4,7 +4,7 @@
 
 AI4I Orchestrate has two levels of access. The adopter governs the platform, and each institution uses it within the limits the adopter sets.
 
-![Roles by level. Adopter: Admin, Moderator, Usage Viewer and User. Institution: Institution Admin and User. Without a personal account: guest and visitor.](../assets/pic-role-levels.svg)
+![Roles by level. Adopter: Admin, Moderator, Usage Viewer and User. Institution: Institution Admin and User. Without a personal account: guest and anonymous user.](../assets/pic-role-levels.svg)
 
 ## Roles and responsibilities
 
@@ -31,7 +31,7 @@ In the portal, the role of both Adopter Users and Institution Users is named **U
 | **Usage Viewer** | **Monitor:** Usage |
 | **User** | **Try:** Explore |
 
-**Profile**, **Onboarding guide** and **Sign out** are available in the menu in the top-right corner.
+**Profile** and **Sign out** are available to every signed-in user in the menu in the top-right corner. The Admin and the Institution Admin also have **Onboarding guide**, which opens the guide for their role.
 
 ## Key points
 

@@ -31,15 +31,15 @@ The model list shows every model registered on the platform, with its version, s
 | 1 | **Search** | Finds a model by name |
 | 2 | **Status** and **Task type** | Filter the list |
 | 3 | **Columns** | Selects the columns to see |
-| 4 | **Actions** | Deprecates or activates a model. **NA** indicates that the model has no service |
+| 4 | **Actions** | Deprecates or activates a model. **NA** indicates an Active model without a service |
 
-Select a model to view its complete details.
+Select a model to view its Model ID, version, status, task type, description, license, source, languages, domain, training dataset, adapter configuration and schema. The Admin and Moderator can also click **Create Service** or change the status here. For the Institution Admin, the panel is marked **Read-only**.
 
 ## Key points
 
 - Each version of a model is listed in a separate row.
 - The **Status**, **Created At** and **No. of Services** columns are hidden by default. Select them under **Columns**.
-- A model without a service shows **NA** in the **Actions** column. The number of services is shown in **No. of Services**.
+- An Active model without a service shows **NA** in the **Actions** column. The number of services is shown in **No. of Services**.
 
 ## Outcome and next step
 

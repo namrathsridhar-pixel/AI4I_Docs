@@ -2,7 +2,7 @@
 
 # Platform monitoring
 
-Two preconfigured Grafana dashboards report the health of the whole platform and each of its services, for the requests of all institutions: response time, error rate and resource utilisation. They are available to the Admin only.
+Two preconfigured Grafana dashboards report the health of the platform across all institutions: the response time, error rate and size of **LLM requests**, and the CPU, memory and disk usage of each service. They are available to the Admin only.
 
 | | |
 |---|---|
@@ -32,7 +32,7 @@ Two preconfigured Grafana dashboards report the health of the whole platform and
 
 | Dashboard | Purpose |
 |---|---|
-| **AI4ICore LLM Operations Dashboard** | Analyse response times and failed requests |
+| **AI4ICore LLM Operations Dashboard** | Analyse response times and failed LLM requests |
 | **Pod Resources — Service-aware** | Assess CPU, memory and disk utilisation for each service |
 
 ## Key points

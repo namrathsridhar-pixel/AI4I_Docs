@@ -11,7 +11,7 @@ The Admin has access to all institutions. An Institution Admin has view-only acc
 
 ## Admin view
 
-![Institution Management. A list of institutions with contact, email, status, tier and actions.](../assets/screen-institution-list.svg)
+![Institution Management. A list of institutions with contact, email, status, tier, onboarding date and actions.](../assets/screen-institution-list.svg)
 
 *Illustrative screen with sample data.*
 
@@ -23,7 +23,15 @@ The Admin has access to all institutions. An Institution Admin has view-only acc
 | 4 | **Assign Tier** icon | Assigns the [tier and budget](assign-tier-and-budget.md). After a tier is assigned, the icon is named **Manage Tier** |
 | 5 | **Actions** dropdown | Shows **Suspend**, **Activate** and **Deactivate**, depending on the [status](institution-status.md). While the institution is Pending Activation, it also shows **Resend verification email** |
 
-Select an institution to open its **Overview**, **Users** and **Applications** tabs.
+The list shows the institution, contact, email address, status, tier and onboarding date (**Onboarded**). A dash in **Tier** means that no tier is assigned. The adopter organisation is marked **Default**.
+
+Select an institution to open its page:
+
+| Tab | Content |
+|---|---|
+| **Overview** | Institution ID, status, contact name, email address, phone number, tier, creation date, allocated budget and budget period |
+| **Users** | Add and [manage the users](institution-users.md) of the institution |
+| **Applications** | Create and manage its [applications](../06-applications/README.md), budgets and service fallbacks |
 
 ## Institution Admin view
 
@@ -31,7 +39,7 @@ Select an institution to open its **Overview**, **Users** and **Applications** t
 
 *Illustrative screen with sample data.*
 
-The **My Institution** tab shows the institution ID, status, contact name, email address, phone number and creation date, and the tier, budget, budget period, rate limit and monthly quotas. To request a different tier or a larger budget, contact the Admin.
+The **My Institution** tab shows the institution ID, status, contact name, email address, phone number and creation date, and the tier, budget, budget period, rate limit and monthly quotas. To request a different tier or a larger budget, contact the Admin. Use the **Users** tab to [manage users](institution-users.md) and the **Applications** tab to [manage applications](../06-applications/README.md).
 
 ## Editable details
 
@@ -42,6 +50,8 @@ The **My Institution** tab shows the institution ID, status, contact name, email
 | Contact. Click **Change contact** in the edit form and select another active Institution Admin | While the institution is Active |
 
 Click **Save Changes** to save the details.
+
+When the contact is changed, the contact name and email address change immediately, and no email is sent. The phone number does not change, so update it if needed. If **Change contact** is not available, first [add another Institution Admin](institution-users.md) who has set a password. The *default organisation* cannot be renamed, and its contact cannot be changed.
 
 ## Key points
 

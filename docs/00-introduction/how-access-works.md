@@ -14,12 +14,12 @@ Six components define which models an institution can use, how much it can use a
 | **Tier** | A named set of usage limits | Monthly quota for each task type, and rate limit |
 | **Service** | A registered model connected to its endpoint | Price, and the tiers allowed to use it |
 | **Institution** | An organisation with one tier and one budget | Accessible services and total spending |
-| **Application** | A solution built by the institution | Budget allocation within the institution |
+| **Application** | A solution built by the institution | Budget allocation within the institution, and service fallbacks |
 | **API key** | The credential an application sends with each request | Budget allocation within the application, and allowed task types |
 
 ## Usage limits
 
-![Three separate limits. Rate limit: requests per minute across all API keys of the institution, set on the tier. Quota: units per month for each task type, set on the tier. Budget: amount in rupees, set on the institution.](../assets/pic-limits.svg)
+![Three separate limits. Rate limit: requests per minute across all API keys of the institution, set on the tier. Quota: units per month for each task type, set on the tier. Budget: amount in rupees, set on the institution and shared with its applications and API keys.](../assets/pic-limits.svg)
 
 The three limits are independent. A request is blocked when any one of them is reached.
 
@@ -35,7 +35,7 @@ AI4I Orchestrate validates each API request in the following order.
 
 - A model can have multiple services, for example one for each machine on which it is hosted.
 - When the quota for a task type is exhausted, only requests for that task type are blocked. Other task types remain available.
-- When the institution's budget is exhausted, all requests are blocked until the budget is increased.
+- The budget is shared in three levels: institution, application and API key. When an API key has used its allocation, only the requests of that key are blocked, and other keys keep working. To unblock the key, [increase its budget](../07-api-key-management/edit-an-api-key.md). When the whole budget of the institution is used, all its keys are blocked.
 - The rate limit is defined on the tier. It applies to each institution as a whole: requests from all its API keys are counted together. The count resets every minute.
 
 ## Next step

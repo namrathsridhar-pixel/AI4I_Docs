@@ -2,7 +2,7 @@
 
 # Edit a tier
 
-An active tier can be edited. A change applies to every institution assigned to the tier. A quota change takes effect at the start of the next month, so that the capacity of the current month is unaffected.
+A tier can be edited in any status. A change applies to every institution assigned to the tier. A quota change takes effect at the start of the next month, so that the capacity of the current month is unaffected.
 
 | | |
 |---|---|
@@ -44,6 +44,9 @@ To change the **Tier Name**, **Description** or **Rate Limit (per minute)**, upd
 > [!NOTE]
 > A scheduled quota change takes effect at the start of the next month.
 
+> [!IMPORTANT]
+> Make all other changes to the tier first, and schedule quota changes last. **Save Changes** sets the scheduled quotas back to the current values. After **Confirm Schedule**, close the form with **Cancel**, click the name of the tier and check **Upcoming changes**.
+
 ## Field reference
 
 ![The Schedule quota change dialog shows the current quota and asks for the new limit.](../assets/screen-schedule-quota.svg)
@@ -63,7 +66,7 @@ The Standard tier has a quota of 1M translation characters a month. On 10 Jan 20
 
 - To replace a scheduled change, repeat steps 2 and 3 with the new limit. To cancel it, click the name of the tier, find the task type under **Upcoming changes** and click **Cancel**. The current quota then stays in effect.
 - Institutions assigned to the tier are notified of the change according to the [notification settings](../12-alerts-and-notifications/alert-catalogue.md).
-- The edit screen lists the mapped services and assigned institutions. To move a service, click **Reassign Tier** next to it. To move an institution, click **Change Tier** next to it. In the dialog, select a tier under **Move to tier** and click **Set target**. Then click **Save Changes** in the edit form. The move is not saved until you do.
+- The edit screen lists the mapped services and assigned institutions. To move a service, open the **⋮** menu next to it and click **Reassign Tier**. To move an institution, open its **⋮** menu and click **Change Tier**. In the dialog, select a tier under **Move to tier** and click **Set target**. The row shows **Moving to** and the name of the tier. Click **Undo** to cancel the move, or **Save Changes** in the edit form to save it.
 
 ## Troubleshooting
 

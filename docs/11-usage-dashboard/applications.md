@@ -45,6 +45,8 @@ Select an application to see the following reports.
 ## Key points
 
 - Filter the table by applications with requests, without requests, or with failed requests only.
+- **Only failed requests** next to an application means that none of its requests succeeded in the period. Investigate these applications first. **Created after period** means that the application did not exist in the selected period.
+- Revoked and expired API keys are also listed, with a badge, if they were used in the period.
 - A high fallback rate indicates that the primary service is frequently unavailable. The Admin or a Moderator can review its availability in the [Service registry](../04-service-management/service-registry.md).
 
 ## Outcome and next step

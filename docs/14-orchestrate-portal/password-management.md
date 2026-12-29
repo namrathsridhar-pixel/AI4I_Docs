@@ -43,7 +43,7 @@ Each requirement turns green when it is met.
 ## Key points
 
 - The reset link can be used once and is valid for 30 minutes.
-- After a password change, the user's other sessions are signed out.
+- After a password change, the user's other sessions are signed out. An email confirms each password change. If you did not make the change, contact the Admin or Institution Admin immediately.
 - Accounts created through Google sign-in do not have a platform password.
 
 ## Troubleshooting
@@ -51,7 +51,8 @@ Each requirement turns green when it is met.
 | Issue | Resolution |
 |---|---|
 | The reset link has expired | Repeat step 1 to request a new link |
-| The email is not received | Verify the address and check the spam folder. For security, the portal shows the same message for registered and unregistered addresses |
+| The email is not received | Verify the address and check the spam folder. For security, the portal shows the same message for registered and unregistered addresses. No email is sent if the account was created with Google sign-in, is not activated, or is suspended |
+| **Too many reset requests** is shown | Wait one hour, then request a new link |
 | An error is shown for the new password | The password does not meet all requirements. When you change a password, it must also differ from the current one |
 
 ## Outcome and next step

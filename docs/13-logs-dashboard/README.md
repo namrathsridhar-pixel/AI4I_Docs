@@ -27,7 +27,7 @@ The following overview shows the complete investigation. The steps are described
 ## Key points
 
 - The Usage Dashboard reports totals and trends. The Logs Dashboard reports individual requests.
-- Requests blocked before they reach a service are not listed, for example when the API key is invalid or the budget is exhausted. The application receives a [response code](../08-rbac/resource-access.md#response-codes-for-blocked-requests).
+- Requests are not counted or listed if they are blocked because the API key is invalid, or because the rate limit, budget or quota is reached. Requests that fail a later check are counted as **failed**: an invalid request format (`400`), a service that is not mapped to the tier (`403`), or a service that does not exist or is not published (`404`). In each case, the application receives a [response code](../08-rbac/resource-access.md#response-codes-for-blocked-requests).
 
 ---
 

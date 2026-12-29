@@ -16,7 +16,8 @@ Register an application under an institution so that it can receive API keys and
 | Condition | If it is not met |
 |---|---|
 | The application name is unique within the institution | An error is shown. Enter another name |
-| To allocate a budget: the institution has a budget, and enough of it is unallocated | An error is shown. The application can be created without a budget allocation and updated later |
+| To allocate a budget: the institution has a budget | The percentage is saved without an amount, and API keys cannot be created. Leave the field blank, and [allocate the budget](edit-an-application.md) after the Admin assigns one |
+| To allocate a budget: enough of the institution's budget is unallocated | An error is shown. Enter a lower percentage |
 | To configure a service fallback: the tier includes at least two published services of the same model task type | A fallback is not possible. Click **Skip for now**. See [Service fallback](service-fallback.md#conditions) |
 
 ## Process flow

@@ -12,9 +12,11 @@ Every task page follows the same structure, and every flowchart uses the same no
 | **Role** | The role authorised to perform the task |
 | **Navigation** | The menu path, for example **Catalog > Models** |
 | **Prerequisites** | The conditions that must be met before the task starts |
+| **Conditions** | What must be true for the task to succeed, and what happens if it is not |
 | **Process flow** | A flowchart of the task, including validation and exceptions |
 | **Procedure** | The numbered steps |
 | **Field reference** | Each field, whether it is required, and what it accepts |
+| **Key points** | Rules and limits to remember |
 | **Troubleshooting** | Common issues and their resolution |
 | **Outcome and Next** | The result of the completed task, and the page to continue with |
 

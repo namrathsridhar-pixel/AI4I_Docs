@@ -17,8 +17,10 @@ Add users to an institution and assign the role that each user requires.
 |---|---|
 | To add a user: the institution is **Active** | The user cannot be added. Activate the institution first |
 | The email address is not used by any other user on the platform | An error is shown. Enter another email address |
-| To suspend, delete or change the role of an Institution Admin: another Institution Admin is active | The action is not allowed. Assign the role to another user first |
-| The Institution Admin is not the primary contact of the institution | The action is not allowed. The Admin must use **Change contact** first |
+| To delete an Institution Admin or change their role: another Institution Admin is active | The action is not allowed. Assign the role to another user first |
+| To change the role of an Institution Admin: the user is not the primary contact of the institution | The action is not allowed. The Admin must use **Change contact** first |
+| To suspend an Institution Admin: the user is not signed in with the same account | Institution Admins cannot suspend their own account |
+| To suspend or delete an Admin of the adopter organisation: another Admin is active | The action is not allowed. Assign the Admin role to another user first |
 
 ## Process flow
 
@@ -52,9 +54,11 @@ Add users to an institution and assign the role that each user requires.
 | 4 | **Phone Number** | No | Include the country code |
 | 5 | **Terms of Service and Privacy Policy** | Yes | Select only after the user has accepted both documents |
 
+The username is created from the email address and can be changed later. When the Admin adds a user, the **Institution** field shows the selected institution and cannot be changed.
+
 ## Add adopter users
 
-The Admin adds users of the adopter organisation in the same way: open **Manage > Institutions**, select *default organisation* and open the **Users** tab. The available roles are Admin, Moderator, Usage Viewer and User.
+The Admin adds users of the adopter organisation in the same way: open **Manage > Institutions**, select *default organisation* and open the **Users** tab. The available roles are Admin, Moderator, Usage Viewer and User. In this organisation, the **Registration Method** column and filter show whether a user signed up (**Self-registration**) or was added by the Admin (**Admin registration**).
 
 Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign-up). They are assigned the User role by default, and the Admin can [change it later](../08-rbac/assign-roles.md).
 
@@ -66,7 +70,8 @@ Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign
 
 | To | Do this |
 |---|---|
-| Find a user | Use the search box and the **Status** and **Role** filters |
+| Find a user | Search by username, email address or full name, or use the **Status** and **Role** filters |
+| View a user | Click the user in the list. The panel shows the username, email address, full name, role, phone number, user ID and status |
 | Update a user | Click the edit icon next to the user. Update the **Username**, **Full Name**, **Role** or **Phone Number**, then click **Save Changes**. The username has 3-100 characters. The email address cannot be changed |
 | Suspend a user | Click the dropdown arrow next to the user, then click **Suspend**. In the **Change user status** dialog, check that the new status is **Suspended**, then click **Update** |
 | Restore a suspended user's access | Click the dropdown arrow next to the user, then click **Activate**. In the **Change user status** dialog, check that the new status is **Active**, then click **Update** |
@@ -81,7 +86,9 @@ Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign
 
 - The activation link is valid for 48 hours by default.
 - API keys belong to applications, not to users. Suspending or deleting a user does not affect any API key.
-- An institution must have at least one active Institution Admin. A user cannot be suspended or deleted if this would leave the institution without an active Institution Admin.
+- An institution should always have an active Institution Admin. The only active one cannot be deleted or given another role. The Admin can suspend any Institution Admin, so check first that another one is active.
+- Before you suspend or delete the primary contact, use **Change contact** to select another Institution Admin.
+- A suspended or deleted user can no longer sign in. An existing portal session can remain active for up to 60 minutes. A deleted user receives a confirmation email, and the email address can be used again.
 - A deleted user cannot be restored from the portal.
 
 ## Troubleshooting
@@ -89,7 +96,7 @@ Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign
 | Issue | Resolution |
 |---|---|
 | An error is shown for the email address | The address is registered to another user. Enter a different address |
-| An Institution Admin cannot be suspended, deleted or assigned another role | If the user is the only active Institution Admin, assign the role to another user first. If the user is the institution contact, the Admin must use **Change contact** first |
+| An Institution Admin cannot be deleted or assigned another role | If the user is the only active Institution Admin, assign the role to another user first. To change the role of the institution contact, the Admin must use **Change contact** first |
 | The activation email is not received | Click **Resend setup link**. If email is not configured for your deployment, the Admin activates the account and shares the sign-in credentials directly |
 
 ## Outcome and next step

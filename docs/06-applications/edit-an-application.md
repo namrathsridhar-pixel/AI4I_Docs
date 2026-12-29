@@ -28,9 +28,9 @@ The budget allocation of an application is a percentage of the institution's bud
 
 1. Open the **Applications** tab to view the applications and their budget allocations. Click the **Edit budget** icon next to the application you want to update.
 2. Review the **Allocated**, **Consumed** and **Remaining (Institution)** amounts.
-3. Enter the new percentage within the **Allowed Range**, then click **Save Changes**. The allocation cannot be reduced below what the application has already consumed.
+3. Enter the new percentage within the **Allowed Range**, then click **Save Changes**. The allocation cannot be reduced below the amount already spent, or below the amount allocated to its API keys.
 
-To view the details of an application, click the application in the list. The details show its domain, budget status, allocation, active API keys and service fallbacks. To change the fallbacks from there, click **Edit fallbacks**. To update the name, description or domain, click the edit icon, make the change, then click **Save Changes**. The name must stay unique within the institution. To update the budgets of several applications, click **Bulk Update Budgets**, enter the new percentages, then click **Save All Changes**.
+To view the details of an application, click the application in the list. The details show its name, description, domain, status, budget allocation, number of active API keys and service fallbacks. To change the fallbacks from there, click **Edit fallbacks**. To update the name, description or domain, click the edit icon, make the change, then click **Save Changes**. The name must stay unique within the institution. To update the budgets of several applications, click **Bulk Update Budgets**, enter the new percentages, then click **Save All Changes**.
 
 ## Field reference
 
@@ -49,7 +49,8 @@ To view the details of an application, click the application in the list. The de
 ## Key points
 
 - The minimum value is the greater of the amount already spent and the amount allocated to the application's API keys.
-- **Bulk Update Budgets** saves only the rows that are changed.
+- When the budget of an application changes, the amount of each of its API keys stays the same. Only the percentage is recalculated. To give a key more budget, [edit the key](../07-api-key-management/edit-an-api-key.md).
+- **Bulk Update Budgets** saves only the rows that are changed. **Key preview** shows the new percentage of each API key before you save. The total cannot exceed 100% of the institution's budget.
 
 ## Troubleshooting
 

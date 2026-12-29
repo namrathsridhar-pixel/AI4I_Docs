@@ -20,7 +20,7 @@ Tiers allow the adopter to share its model capacity fairly. Each tier gives an i
 ## Procedure
 
 1. In the left navigation, under **Catalog**, click **Tiers** to open Tier Management. Click **Create Tier** to open the form.
-2. Enter a **Tier Name** and **Description**. Under **Usage limits**, set the **Rate Limit (per minute)**. Under **Quotas**, select the **Model Task Type**, such as LLM. The **Unit** is filled in automatically. In **Limit**, enter the monthly quota: the total usage allowed each month, in the unit shown. To add a quota for another task type, click **Add Quota** and complete the new row.
+2. Enter a **Tier Name** and **Description**. Under **Usage limits**, set the **Rate Limit (per minute)**. Under **Quotas**, select the **Task Type**, such as LLM or NMT. The **Unit** is filled in automatically. In **Limit**, enter the monthly quota: the total usage allowed each month, in the unit shown. To add a quota for another task type, click **Add Quota** and complete the new row.
 3. Click **Create Tier** to save the tier. The new tier appears in the list with **Inactive** status.
 4. Click the **Activate** icon in its **Actions** column. In the confirmation dialog, click **Activate**.
 
@@ -35,8 +35,8 @@ Tiers allow the adopter to share its model capacity fairly. Each tier gives an i
 | 1 | **Tier Name** | Yes | 2-100 characters. Must be unique |
 | 2 | **Description** | No | Intended audience of the tier |
 | 3 | **Rate Limit (per minute)** | No | Maximum number of requests per minute (RPM) for each institution, across all its API keys. Whole number from 1 to 2,147,483,647 (about 2.1B). If empty, the platform default applies |
-| 4 | **Model Task Type** | Yes, at least one | Each task type can be added once |
-| 5 | **Unit** | Automatic | Determined by the task type, for example tokens for LLM |
+| 4 | **Task Type** | Yes, at least one | Each task type can be added once |
+| 5 | **Unit** | Automatic | Determined by the task type, for example tokens for LLM and characters for NMT |
 | 6 | **Limit** | Yes | Monthly quota. Whole number from 1 to 100,000,000,000 (100B) |
 | 7 | **Add Quota** | Optional | Adds a quota for another task type |
 

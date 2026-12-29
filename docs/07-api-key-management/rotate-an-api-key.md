@@ -45,7 +45,7 @@ The new key keeps the application, budget, permissions and expiry date of the pr
 ## Procedure
 
 1. In API Key Management, find the key and click the **Rotate key** icon in its **Actions** column.
-2. In the **Rotate** dialog, select a **Grace period**: 1 day, 3 days, 7 days or 14 days. The old key keeps working for this period, then it stops. Click **Rotate API Key**.
+2. In the **Rotate** dialog, select a **Grace period**: 1 day, 3 days, 7 days (default) or 14 days. The old key keeps working for this period, then it stops. Click **Rotate API Key**.
 3. Copy the new key and store it securely. It is shown only once. The dialog also shows the date and time until which the old key keeps working. Click **I've saved the new key** to close the dialog.
 4. Update the application to use the new key before the grace period ends.
 
@@ -58,18 +58,18 @@ The new key keeps the application, budget, permissions and expiry date of the pr
 
 *Illustrative screen with sample data.*
 
-During the grace period, expand the key in the list to see the new and the old key. The following actions are available:
+During the grace period, the list shows two rows below the key: **New Key** and **Old Key**. The following actions are available:
 
-| Action | Result |
-|---|---|
-| **Extend grace period** | Extends the validity of the old key. Select 24 hours, 48 hours, 7 days or a custom end time, then click **Extend grace period** to confirm |
-| **Revoke old key** | Stops only the old key. Click **Revoke Old Key** to confirm. The new key keeps working |
-| **Revoke API key** | Stops **both** the old and the new key immediately. Click **Revoke API Key** to confirm |
+| Action | Row | Result |
+|---|---|---|
+| **Extend grace period** | **Old Key** | Adds time to the current end of the grace period. Select 24 hours, 48 hours (default), 7 days or a custom end time, then click **Extend grace period** to confirm |
+| **Revoke old key** | **Old Key** | Stops only the old key. Click **Revoke Old Key** to confirm. The new key keeps working |
+| **Revoke API key** | **New Key** | Stops **both** the old and the new key immediately. Click **Revoke API Key** to confirm |
 
 ## Key points
 
 - The grace period cannot extend beyond the expiry date of the key. If more time is required, create a new key before that date.
-- Institution Admins receive an email reminder 10, 5 and 1 days before the old key stops. With a grace period shorter than 10 days, only the remaining reminders are sent.
+- Institution Admins receive an email when a key is rotated, and reminders before the old key stops: 10, 5 and 1 days before with a grace period of 14 days, 5 and 1 days before with 7 days, and 1 day before with 3 days. With a grace period of 1 day, no reminder is sent.
 
 ## Troubleshooting
 

@@ -7,16 +7,16 @@ The Playground allows users to explore and test available models in the browser.
 | | |
 |---|---|
 | **Objective** | Explore the available model task types and try a service directly in the portal. |
-| **Role** | Admin, Moderator, Institution Admin, User, Guest, Visitor |
-| **Navigation** | Admin, Moderator and Institution Admin: **Playground**<br/>User: **Try > Explore**<br/>Visitor: portal home page |
-| **Prerequisites** | At least one service is published. For users of an institution, at least one service is available to its tier. |
+| **Role** | Admin, Moderator, Institution Admin, User, Guest, Anonymous user |
+| **Navigation** | Admin, Moderator and Institution Admin: **Playground**<br/>User and Guest: **Try > Explore**<br/>Anonymous user: portal home page |
+| **Prerequisites** | At least one service is published. |
 
 ## Conditions
 
 | Condition | If it is not met |
 |---|---|
 | At least one service of the task type is published | No service is listed for the task type |
-| The user is signed in, or the service is available to guests or visitors | **Sign in required** is shown |
+| The user is signed in, or the service is available to guests or anonymous users | **Sign in required** is shown |
 | The input is within the [input limits](#input-limits) | An error is shown for the input |
 
 ## Process flow
@@ -29,7 +29,7 @@ The Playground allows users to explore and test available models in the browser.
 
 1. In the left navigation, click **Playground** (for the User role, **Explore**) to open the AI Accessibility Studio, which shows the available model task types. Click **Try it now** on a task type, for example **Large Language Model (LLM)**.
 2. Select an available service from the **LLM Service** dropdown. The service name and description appear below it. Then choose its options, such as the **Source Language** and **Target Language**.
-3. Enter the input for the selected service and run it. For a service set up for translation, enter the **Source Text** and click **Translate**. For other task types, see [Actions by task type](#actions-by-task-type). Review the output, the word counts and the response time. Use the copy icon to copy the output, or click **Clear Results** to clear it.
+3. Enter the input for the selected service and run it. LLM and NMT services are tested with translation: enter the **Source Text** and click **Translate**. For other task types, see [Actions by task type](#actions-by-task-type). Review the output, the word counts and the response time. Use the copy icon to copy the output, or click **Clear Results** to clear it.
 
 ## Task type selection
 
@@ -54,17 +54,19 @@ The following example uses a large language model.
 
 ## Actions by task type
 
-| Task type | Input | Button |
-|---|---|---|
-| **LLM**, **NMT** | Text | **Translate** |
-| **ASR** | Audio, recorded with **Record** or uploaded | **Transcribe** |
-| **TTS** | Text | **Generate Audio** |
-| **OCR** | Image, uploaded or referenced by URL | **Extract Text** |
-| **Transliteration** | Text | **Transliterate** |
-| **NER** | Text | **Detect Entities** |
-| **Text language detection** | Text | **Detect Language** |
-| **Audio language detection** | Audio | **Submit for Detection** |
-| **Speaker diarization**, **Language diarization** | Audio | **Submit for Diarization** |
+| Task type | Options | Input | Button |
+|---|---|---|---|
+| **LLM**, **NMT** | Source and target language | Text | **Translate** |
+| **ASR** | Inference mode, language | Audio, recorded with **Record** or uploaded | **Transcribe** |
+| **TTS** | Language, voice, audio format | Text | **Generate Audio** |
+| **OCR** | - | Image, uploaded or referenced by URL | **Extract Text** |
+| **Transliteration** | Source and target language | Text | **Transliterate** |
+| **NER** | Language | Text | **Detect Entities** |
+| **Text language detection** | - | Text | **Detect Language** |
+| **Audio language detection** | - | Audio | **Submit for Detection** |
+| **Speaker diarization**, **Language diarization** | - | Audio | **Submit for Diarization** |
+
+To use an LLM service for other tasks, such as questions and summaries, [send a request](../07-api-key-management/send-a-test-request.md) with an API key.
 
 ## Input limits
 
@@ -77,7 +79,8 @@ The following example uses a large language model.
 ## Key points
 
 - Playground requests do not use any budget and are not counted in the Usage Dashboard.
-- Text results can be copied. Speech output and transcripts can be downloaded.
+- The Playground lists every published service, for any tier. An API key can use only the services of the tier of its institution.
+- The results of LLM, NMT, ASR and OCR can be copied. Speech output and transcripts can be downloaded.
 - These input limits apply to the Playground only, not to API requests.
 
 ## Troubleshooting
@@ -85,7 +88,8 @@ The following example uses a large language model.
 | Issue | Resolution |
 |---|---|
 | **Sign in required** is shown | The service requires a signed-in user. [Sign in](authentication.md) first |
-| No service is listed | No service of this task type is published, or none is available to the tier of the institution |
+| No service is listed | No service of this task type is published. Ask the Admin or a Moderator to publish one |
+| The **Translate** button is disabled | Select a service, a source language and a different target language, and enter the text |
 | An error is shown for the input | The input exceeds a limit. Reduce the text length or file size |
 
 ## Outcome and next step

@@ -18,11 +18,11 @@ The service registry lists every service on the platform, for all institutions, 
 | # | Element | Description |
 |---|---|---|
 | 1 | **Search** | Finds a service by name |
-| 2 | **Status**, **Task Type** and **Tier** | Filter the list |
-| 3 | **Columns** | Selects the columns to see: status, availability, Service ID, prices, creation date and publication date |
+| 2 | **Status** and **Task Type** | Filter the list. The tiers of each service are shown in the **Tier** column |
+| 3 | **Columns** | Adds columns: Status, Availability, Service ID, prices, Created At and Published On. Service Name, Task Type, Model Name, Tier and Actions are always shown |
 | 4 | **Actions** | Edits, publishes, unpublishes or deletes a service |
 
-Select a service to view its complete configuration.
+Select a service to view its status, model, Service ID, endpoint, hardware, prices and tiers, whether an authentication token is configured, and when it was published, created and updated. The token itself is not shown. The service can also be published or unpublished here.
 
 ## Availability
 
@@ -30,12 +30,12 @@ Select a service to view its complete configuration.
 |---|---|
 | **Online** | The endpoint is responding |
 | **Offline** | The endpoint is not responding |
-| — | The endpoint is not monitored in this deployment |
+| — | The status is not known. Only monitored LLM servers report a status, so this does not mean that the service is offline |
 
 ## Key points
 
 - Availability is informational. It does not change the status of the service.
-- To find out whether a [service fallback](../06-applications/service-fallback.md) is possible, filter by **Tier**, **Task Type** and the **Published** status. At least two services must be listed.
+- To find out whether a [service fallback](../06-applications/service-fallback.md) is possible, filter by **Task Type** and the **Published** status, then check the **Tier** column. At least two services must have the same tier.
 
 ## Next step
 

@@ -7,7 +7,7 @@ An API key is the credential that an application uses to authenticate its reques
 | | |
 |---|---|
 | **Objective** | Create an API key that gives an onboarded application access to models. |
-| **Role** | Admin, Institution Admin |
+| **Role** | Institution Admin: applications of own institution. Admin: applications of the *default organisation* |
 | **Navigation** | **Manage > API Keys > Create API Key** |
 | **Prerequisites** | The application is onboarded and has a budget allocation. The permissions, budget allocation and expiry of the key are decided. |
 
@@ -33,10 +33,13 @@ An API key is the credential that an application uses to authenticate its reques
 2. Enter a **Key Name**, select the **Application** that will use the key, and choose the **Permissions** it needs. **Select All** selects every permission in the list. Check the number of selected permissions.
 3. Enter the required **Budget Allocation** as a percentage of the application's budget. Set the **Expiry (Days)** between 1 and 365.
 4. Click **Create API Key**.
-5. Click **Copy** and store the new API key securely before you close the panel.
+5. The panel stays open and shows the new key at the top. Click **Copy** and store the key securely before you close the panel.
 
 > [!IMPORTANT]
 > The full API key is shown only once and cannot be retrieved later. If it is lost, [rotate the key](rotate-an-api-key.md) to issue a new one. If it was exposed, rotate it and then click **Revoke old key**, so that the old key stops immediately. See [Rotate or revoke](rotate-an-api-key.md#rotate-or-revoke).
+
+> [!NOTE]
+> The **Application** list shows only the applications of your own organisation. Keys for the applications of an institution are created by its Institution Admin.
 
 > [!NOTE]
 > Use a **Key Name** that identifies its purpose, such as Web App or Mobile App for two keys under one application. Each key belongs to the application selected when it is created and cannot be reassigned to another application.
@@ -51,13 +54,14 @@ An API key is the credential that an application uses to authenticate its reques
 |---|---|---|---|
 | 1 | **Key Name** | Yes | Up to 100 characters. Use a name that identifies the purpose of the key |
 | 2 | **Application** | Yes | Cannot be changed after creation |
-| 3 | **Permissions** | Yes, at least one | Allowed task types, such as LLM or ASR. **Language detection** applies to text, and **Audio language detection** to speech |
+| 3 | **Permissions** | Yes, at least one | Allowed task types, such as LLM or ASR. **LANGUAGE-DETECTION** applies to text, and **AUDIO-LANG-DETECTION** to speech. Only the task types enabled in the deployment are listed |
 | 4 | **Budget Allocation** | Yes | Percentage of the application's budget. Must be greater than 0% |
-| 5 | **Expiry (Days)** | Yes | 1-365 |
+| 5 | **Expiry (Days)** | Yes | 1-365. The default is 30. The expiry cannot be changed after the key is created |
 
 ## Key points
 
-- Permissions apply to task types. A key with LLM permission can access every published LLM service in the institution's tier. A permission has no effect if the tier has no quota or no published service for that task type.
+- Institution Admins receive an email 10, 5 and 1 days before an API key expires. The expiry of a key cannot be extended. Create a new key and update the application before that date.
+- Permissions apply to task types. A key with permission for a task type, such as LLM or NMT, can access every published service of that task type in the institution's tier. A permission has no effect if the tier has no quota or no published service for that task type.
 - The total allocation to the keys of an application cannot exceed 100% of its budget.
 
 ## Troubleshooting

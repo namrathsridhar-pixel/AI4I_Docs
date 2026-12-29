@@ -28,7 +28,7 @@ A new version is registered with the **same model name** and a **new version ide
 ## Procedure
 
 1. [Register](register-a-model.md) the new version with the same model name.
-2. [Create and publish a service](../04-service-management/create-a-service.md) for the new version.
+2. In **Catalog > Models**, click the new version, then click **Create Service**. The form opens with this version selected. [Create and publish the service](../04-service-management/create-a-service.md).
 3. **Admin or Moderator:** In **Catalog > Services**, click **Columns** and select **Service ID**. Share the new Service ID with the application teams. **Application teams:** Switch the application to the new Service ID, test it and confirm the change to the Admin or Moderator.
 4. When all applications have switched, [unpublish](../04-service-management/service-status.md) the services of the earlier version.
 5. [Deprecate](model-status.md) the earlier version.

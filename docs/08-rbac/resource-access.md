@@ -19,9 +19,9 @@ Access is checked in layers. Each action in the portal and each API request must
 
 | Reason | Code | Meaning |
 |---|---|---|
-| The API key is missing, invalid, expired or revoked | `401` | Not authenticated |
+| The API key is missing, invalid, expired, revoked or Inactive, for example because the institution is suspended | `401` | Not authenticated |
 | The key has no permission for the task type | `403` | Not allowed |
-| The institution has no tier or no current budget period | `403` | Not allowed |
+| The institution has no tier, its tier is not Active, or its budget period has ended | `403` | Not allowed |
 | The rate limit, budget or quota is reached | `429` | Limit reached |
 | No published service exists for the Service ID | `404` | Service not found |
 | The service is not mapped to the institution's tier | `403` | Not allowed |

@@ -15,7 +15,7 @@ The **Model** tab reports the usage and success rate of each model and service, 
 
 1. Click the **Model** tab to see the **Overall Success Rate** and the **Most Used Model**.
 2. In **Model Consumption**, review the models ranked by request volume to compare demand. Switch between **Top 5** and **Top 10** to change how many are shown.
-3. Scroll down to **Model Consumption Drill Down** to see total requests and success rate for each model and service. Use the **Task Type** filter to narrow the results.
+3. Scroll down to **Model Consumption Drill Down** to see total requests and success rate for each model and service. Use the **Task Type** filter to narrow the results. It applies to both **Model Consumption** and this table, and several task types can be selected.
 4. To see the input, cached input and output tokens of an LLM row, click the arrow (›) at the start of the row to expand it.
 
 > [!NOTE]
@@ -45,13 +45,14 @@ The total of an LLM service is the sum of three types of tokens. Each token is c
 | **Input tokens** | Tokens in the text that the application sends to the model, without the cached tokens | 27.8M (67.5%) |
 | **Cached input tokens** | Tokens in the text sent that the model already processed in an earlier request and uses again. Shown only if there are any | 5.2M (12.6%) |
 | **Output tokens** | Tokens in the text that the model generates | 8.2M (19.9%) |
-| **Total** | Counts against the monthly LLM quota | 41.2M (100%) |
+
+The total, 41.2M in this example, is shown in the LLM row itself. It counts against the monthly LLM quota.
 
 ## Key points
 
-- Consumption is shown in the native unit of the task type, such as tokens or characters.
+- **Total Native Units** shows a number without a unit. The unit depends on the task type, for example tokens for LLM and characters for NMT.
 - **Successful** and **Failed** show the percentage of requests with each result.
-- Use the **Task Type** filter to limit the table to specific task types.
+- **Overall Success Rate** and **Most Used Model** always cover all task types.
 
 ## Outcome and next step
 

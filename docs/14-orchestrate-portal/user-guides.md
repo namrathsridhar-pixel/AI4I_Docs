@@ -6,15 +6,15 @@ The portal provides two illustrated onboarding guides, one for each administrato
 
 | Guide | Audience | Content |
 |---|---|---|
-| **Admin Guide** | Admin | Setup, onboarding, monitoring and platform maintenance |
+| **Adopter Admin Guide** | Admin | Setup, onboarding, monitoring and platform maintenance |
 | **Institution Admin Guide** | Institution Admin | Account activation, applications, API keys, users and usage |
 
 ## Access to the guides
 
 | State | Access |
 |---|---|
-| Not signed in | Links on the portal home page |
-| Signed in | **Onboarding guide** in the menu in the top-right corner |
+| Not signed in | On the portal home page, click **Onboarding guide** in the top-right corner and select a guide |
+| Signed in as Admin or Institution Admin | **Onboarding guide** in the menu in the top-right corner. It opens the guide for the role |
 
 ## Key points
 

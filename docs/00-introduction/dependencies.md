@@ -27,7 +27,7 @@ Each component of the platform depends on others. This page shows what must be i
 | **The budget period ends** | Requests are blocked, and API keys cannot be created. The Admin extends the end date |
 | **An institution is suspended** | Its API keys become Inactive. They return to Active when the institution is reactivated |
 | **An institution is deactivated** | Its API keys are permanently revoked. New keys must be created after reactivation. An institution that was never activated cannot be reactivated |
-| **An API key expires** | The key becomes Inactive and cannot be edited or rotated. Create a new key |
+| **An API key expires** | The key becomes Inactive and cannot be edited or rotated. It keeps its budget allocation. Revoke it to return the unused budget to the application, then create a new key |
 
 ## What has to be removed first
 
@@ -35,7 +35,7 @@ Each component of the platform depends on others. This page shows what must be i
 |---|---|
 | Deprecate a model | Unpublish all its services. A model without a service cannot be deprecated |
 | Delete a service | Unpublish the service |
-| Deactivate a tier | Unmap it from all services, and assign another tier to its institutions |
+| Deactivate a tier | Unmap it from all services, and assign another tier to its institutions, including suspended and deactivated ones |
 | Delete a tier | Deactivate the tier |
 | Suspend or delete the only Institution Admin | Assign the Institution Admin role to another user |
 

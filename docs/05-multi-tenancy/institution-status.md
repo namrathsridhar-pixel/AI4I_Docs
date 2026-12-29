@@ -53,6 +53,18 @@ The status of an institution determines whether its users can sign in and whethe
 1. In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Find the institution and open its **Actions** dropdown.
 2. To suspend the institution, click **Suspend**. In the confirmation dialog, select a reason if needed, then click **Suspend**. The reason is optional. To deactivate the institution, click **Deactivate**, select a **Reason**, then click **Deactivate**. A reason is required before you can deactivate the institution.
 
+**Available reasons**
+
+| Suspend | Deactivate |
+|---|---|
+| Security concern under investigation | Agreement or engagement ended |
+| Suspected policy violation, under review | Confirmed policy violation |
+| Agreement renewal pending | Institution closed or merged |
+| Requested by the Institution | Requested by the Institution |
+| Other (remarks mandatory) | Other (remarks mandatory) |
+
+For **Other**, enter the reason in **Remarks**. A reason can have up to 255 characters.
+
 To reactivate the institution, open its **Actions** dropdown and click **Activate**. In the confirmation dialog, enter a **Reason**, then click **Activate**. A reason is required before you can reactivate the institution.
 
 > [!IMPORTANT]
@@ -69,7 +81,7 @@ To reactivate the institution, open its **Actions** dropdown and click **Activat
 
 - Each status change is recorded in the [audit log](audit-logs.md), including the reason if one is entered.
 - New sign-ins are blocked immediately. An existing portal session can remain active for up to 60 minutes.
-- Activating an institution does not activate users who were suspended individually.
+- While an institution is Suspended or Deactivated, its users are shown as **Suspended**. They become Active again when the institution is activated, except users who were suspended individually.
 
 ## Troubleshooting
 

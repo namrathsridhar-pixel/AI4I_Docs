@@ -2,7 +2,7 @@
 
 # Introduction
 
-AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as a reliable, shared and governed service. It sits between AI models and the applications that use them. Institutions can use AI in a controlled and accountable way, while the adopter keeps central control of access, usage and spending.
+AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as a reliable, shared and governed service. It sits between AI models and the applications that use them, and supports both LLM (large language) and NLP (language, speech and image) models. Institutions can use AI in a controlled and accountable way, while the adopter keeps central control of access, usage and spending.
 
 AI4I Orchestrate has two levels of access. The **adopter** governs the platform, and each **institution** uses it within the limits the adopter sets.
 
@@ -14,7 +14,7 @@ AI4I Orchestrate has two levels of access. The **adopter** governs the platform,
 
 | Capability | What the platform provides |
 |---|---|
-| **[Model registry](../02-model-management/README.md)** | One registry for the models of [11 task types](../09-ai-ml-model-types/README.md), including LLM, translation, speech and OCR. Each model has a version and a status: Active or Deprecated |
+| **[Model registry](../02-model-management/README.md)** | One registry for LLM and NLP models, covering [11 task types](../09-ai-ml-model-types/README.md) such as text generation, translation, speech recognition and text extraction. Each model has a version and a status: Active or Deprecated |
 | **[Service publishing](../04-service-management/README.md)** | Each model is offered as a service with its own endpoint, price and allowed tiers. The Admin or a Moderator publishes and unpublishes it |
 | **[Multi Tenancy](../05-multi-tenancy/README.md)** | Each institution has its own users, applications, API keys, budget, usage data and logs. No institution can see the data of another |
 | **[Role-based access control](../08-rbac/README.md)** | Five predefined roles define what each user can see and do: Admin, Moderator, Usage Viewer, Institution Admin and User |
@@ -25,23 +25,30 @@ AI4I Orchestrate has two levels of access. The **adopter** governs the platform,
 | Capability | What the platform provides |
 |---|---|
 | **[Tiers](../03-tier-management/README.md)** | A monthly quota for each task type, and a limit on requests per minute for each institution. Requests above a limit are blocked |
-| **[Service fallback](../06-applications/service-fallback.md)** | If a service is unavailable, requests are sent to a second service of the same task type. No change is required in the application |
+| **[Service fallback](../06-applications/service-fallback.md)** | An application can have a fallback for each service it uses. If the service is unavailable, its requests are sent to the fallback: another published service of the same task type in the same tier. No change is required in the application |
+
+### Testing and integration
+
+| Capability | What the platform provides |
+|---|---|
+| **[Playground](../14-orchestrate-portal/playground.md)** | Users test each published service in the browser before an application uses it. These tests do not use any budget |
+| **[OpenAI-compatible API](../09-ai-ml-model-types/README.md#openai-compatible-endpoints)** | LLM and speech services accept requests in the OpenAI format. An existing application changes only the platform URL, the API key and the model name |
 
 ### Consumption oversight
 
 | Capability | What the platform provides |
 |---|---|
-| **[Pricing](../04-service-management/create-a-service.md)** | A price for each service, per 1K or 1M units. LLM services have separate prices for input, cached input and output tokens |
-| **[Budgets](how-access-works.md)** | A spending limit at three levels: institution, application and API key. When a budget is exhausted, requests are blocked |
-| **[Usage Dashboard](../11-usage-dashboard/README.md)** | Requests, success rate, consumption and spend across all institutions, with details for each institution, model, application and API key |
+| **[Pricing](../04-service-management/create-a-service.md)** | A price for each service, per 1K or 1M units of its task type, such as tokens, characters, audio minutes or images. LLM services have separate prices for input, cached input and output tokens |
+| **[Budgets](how-access-works.md)** | A spending limit at three levels: institution, application and API key. When an API key has used its budget, its requests are blocked |
+| **[Usage Dashboard](../11-usage-dashboard/README.md)** | Requests, success rate, consumption and spend across all institutions, with details for each institution, model, application and API key. An Institution Admin sees the same areas for their own institution |
 
 ### Operational visibility
 
 | Capability | What the platform provides |
 |---|---|
-| **[Alerts and notifications](../12-alerts-and-notifications/README.md)** | Emails when a quota or budget reaches 70%, 80% or 90% (default values), when error rate or latency exceeds a threshold, and when a tier, budget or API key changes |
-| **[Logs and traces](../13-logs-dashboard/README.md)** | A searchable list of the requests of all institutions, with the status and duration of each processing stage |
-| **[Platform monitoring](../14-orchestrate-portal/platform-monitoring.md)** | Grafana dashboards for the whole platform: latency, error rate, payload size, and CPU, memory and disk usage by service |
+| **[Alerts and notifications](../12-alerts-and-notifications/README.md)** | **Notifications** by email when a tier, budget, quota or API key changes, when a quota or budget is exhausted, and before an API key expires. **Alerts** by email when a quota or budget reaches 70%, 80% or 90% (default values), or when the error rate or latency of a service reaches a threshold |
+| **[Logs and traces](../13-logs-dashboard/README.md)** | A searchable list of requests, with the status and duration of each processing stage. The Admin and Moderator see all institutions, and an Institution Admin sees their own |
+| **[Platform monitoring](../14-orchestrate-portal/platform-monitoring.md)** | Two Grafana dashboards for the Admin. One shows the latency, error rate and payload size of LLM requests. The other shows the CPU, memory and disk usage of each service |
 | **[Audit log](../05-multi-tenancy/audit-logs.md)** | A record of each change to the status of an institution: who made it, when, and the reason |
 
 ## In this section

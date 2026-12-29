@@ -7,7 +7,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 | | |
 |---|---|
 | **Objective** | Rename an API key, change its permissions or adjust its budget. |
-| **Role** | Admin, Institution Admin |
+| **Role** | Institution Admin: keys of own institution. Admin: name and permissions of any key, and budgets of keys of the *default organisation* |
 | **Navigation** | **Manage > API Keys**, **Actions** column |
 | **Prerequisites** | At least one Active API key exists. |
 
@@ -15,7 +15,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 | Condition | If it is not met |
 |---|---|
-| The key is **Active** | The icons are disabled. An expired or revoked key cannot be edited |
+| The key is **Active** | The **Update key**, **Edit Budget** and **Rotate key** icons are disabled. An expired or revoked key cannot be edited |
 | At least one permission stays selected | The changes cannot be saved |
 | The new budget is within the **Allowed Range** | An error is shown, and the budget is not changed |
 
@@ -52,6 +52,8 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 *Illustrative screen with sample data.*
 
+In **Edit Budget**, **Remaining** is the budget of the application that is not allocated to any key. In **Bulk Update Budgets**, **Remaining** is the unused part of the allocation of each key. The **Allowed Range** starts at the amount that the key has already spent.
+
 **Allocated** keeps showing the current allocation of the key until you save, and **Budget (INR)** updates automatically as you change the percentage in **Allocation**.
 
 ## Key points
@@ -63,7 +65,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 | Issue | Resolution |
 |---|---|
-| The icons are disabled | The key is not Active. If its institution is suspended, the key returns to Active when the Admin reactivates the institution. If the key is expired or revoked, create a new key |
+| The icons are disabled | The key is not Active. If its institution is suspended, the key returns to Active when the Admin reactivates the institution. If the key is expired, revoke it to return its unused budget, then create a new key. If it is revoked, create a new key |
 | An error is shown for the budget | The value is outside the **Allowed Range** shown in the dialog |
 
 ## Outcome and next step

@@ -44,7 +44,7 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 
 ## Procedure
 
-1. In the left navigation, under **Catalog**, click **Models** to open Model Management. In the model list, review the name, version, task type and status of each model. Use the search and filters to find a model.
+1. In the left navigation, under **Catalog**, click **Models** to open Model Management. In the model list, review the name, version, task type and status of each model. Use the search and filters to find a model. To see the status, click **Columns** and select **Status**.
 2. Click the **Deprecate model** toggle next to the model.
 3. In the confirmation dialog, click **Confirm**.
 
@@ -56,7 +56,7 @@ To reactivate a deprecated model, click the **Activate model** toggle next to it
 ## Key points
 
 - After activation, the services of the model remain unpublished until they are published again.
-- A model without services shows **NA** instead of a toggle. It is not available to institutions.
+- An Active model without services shows **NA** instead of a toggle. It is not available to institutions. A Deprecated model always has the **Activate model** toggle.
 
 ## Troubleshooting
 

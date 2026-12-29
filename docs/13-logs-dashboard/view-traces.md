@@ -16,18 +16,18 @@ A trace records the complete processing of one request: which institution sent i
 1. In the Logs Dashboard, click a request to open its trace details.
 2. Review the **Trace ID**, service, institution and environment. The environment is the deployment that processed the request.
 3. Review each span: its timestamp, duration, status and attributes.
-4. Under **Span attributes**, the *request* section describes the API call: its status code, method, URL, total time, service, task type, tier and status. The *model* section describes what handled the request: the model and service used, and `is_fallback`, which shows whether a fallback service served the request.
+4. Under **Span attributes**, the *request* section describes the API call: its status code, method, URL, total time, service, task type, tier ID and status. The *model* section describes what handled the request: the model and service used, and `is_fallback`, which shows whether a fallback service served the request.
 
 ## Screen reference
 
-![Trace details: the trace ID, institution, each span with its start time, duration and status, and the span attributes.](../assets/screen-trace.svg)
+![Trace details: the trace ID, institution, each span with its timestamp, duration and status, and the span attributes.](../assets/screen-trace.svg)
 
 *Illustrative screen with sample data.*
 
 | # | Element | Description |
 |---|---|---|
 | 1 | **Trace ID** | Unique identifier of the request. Include it in support requests |
-| 2 | Spans | Start time, duration and status of each processing stage |
+| 2 | Spans | Timestamp, duration and status of each processing stage. The timestamp is the time at which the log was recorded, so compare the stages by **Duration** |
 | 3 | **Span attributes** | Details of the request, and of the model and service that processed it |
 
 ## Trace analysis
@@ -37,7 +37,7 @@ A trace records the complete processing of one request: which institution sent i
 | Identify the stage that failed | **Status** of each span |
 | Identify the cause of a delay | **Duration** of each span |
 | Identify the model and service | Model section of **Span attributes** |
-| Confirm the use of a fallback | `is_fallback` in the model section |
+| Confirm the use of a fallback | The **Fallback** badge next to the span, or `is_fallback: true` in the model section |
 
 ## Key points
 
