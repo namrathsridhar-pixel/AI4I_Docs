@@ -16,7 +16,7 @@ Complete the six steps in order. Select a step to open it.
 
 [![Step 2: Plan and prepare. Readiness checklist and end-to-end setup.](docs/assets/step-2.svg)](docs/00-introduction/before-you-begin.md)
 
-[Readiness checklist](docs/00-introduction/before-you-begin.md) &nbsp;·&nbsp; [End-to-end setup](docs/00-introduction/end-to-end-setup.md)
+[Readiness checklist](docs/00-introduction/before-you-begin.md) &nbsp;·&nbsp; [End-to-end setup](docs/00-introduction/end-to-end-setup.md) &nbsp;·&nbsp; [Dependencies](docs/00-introduction/dependencies.md)
 
 [![Step 3: Set up models, tiers and services. Register models, configure tiers, and create and publish services.](docs/assets/step-3.svg)](docs/02-model-management/README.md)
 
@@ -28,7 +28,7 @@ Complete the six steps in order. Select a step to open it.
 
 [![Step 5: Onboard applications. Create applications, issue API keys and configure service fallbacks.](docs/assets/step-5.svg)](docs/06-applications/README.md)
 
-[Create an application](docs/06-applications/create-an-application.md) &nbsp;·&nbsp; [Create an API key](docs/07-api-key-management/create-an-api-key.md) &nbsp;·&nbsp; [Service fallback](docs/06-applications/service-fallback.md)
+[Create an application](docs/06-applications/create-an-application.md) &nbsp;·&nbsp; [Create an API key](docs/07-api-key-management/create-an-api-key.md) &nbsp;·&nbsp; [Send a test request](docs/07-api-key-management/send-a-test-request.md) &nbsp;·&nbsp; [Service fallback](docs/06-applications/service-fallback.md)
 
 [![Step 6: Monitor and track. Monitor platform performance, and track budget and usage.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
 
@@ -36,7 +36,7 @@ Complete the six steps in order. Select a step to open it.
 
 ## Manage and maintain
 
-After setup, use these pages for day-to-day operations.
+After setup, use these pages for day-to-day operations. To resolve an issue, see [Troubleshooting](docs/00-introduction/troubleshooting.md).
 
 | Area | Tasks |
 |---|---|
@@ -57,6 +57,7 @@ After setup, use these pages for day-to-day operations.
 | **Moderator** | Management of models and services | [Model Management](docs/02-model-management/README.md) → [Service Management](docs/04-service-management/README.md) → [Logs Dashboard](docs/13-logs-dashboard/README.md) |
 | **Institution Admin** | Management of the institution, its applications and API keys | [Account activation](docs/05-multi-tenancy/onboard-an-institution.md#procedure) → [Applications](docs/06-applications/README.md) → [API Key Management](docs/07-api-key-management/README.md) |
 | **Usage Viewer** | Tracking of usage and spend | [Usage Dashboard](docs/11-usage-dashboard/README.md) |
+| **Application team** | Connection of an application to the models | [Send a test request](docs/07-api-key-management/send-a-test-request.md) → [AI/ML Model types](docs/09-ai-ml-model-types/README.md) → [Service fallback](docs/06-applications/service-fallback.md) |
 
 ## All sections
 

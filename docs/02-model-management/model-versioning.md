@@ -9,7 +9,7 @@ A new version is registered with the **same model name** and a **new version ide
 | **Objective** | Release a new version of a model, switch applications to it and deprecate the earlier version. |
 | **Role** | Admin, Moderator |
 | **Navigation** | **Catalog > Models** and **Catalog > Services** |
-| **Prerequisites** | The new version is hosted and running on your infrastructure. |
+| **Prerequisites** | The new version is hosted and running on your servers. |
 
 ## Conditions
 

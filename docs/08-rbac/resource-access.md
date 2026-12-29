@@ -32,7 +32,7 @@ An institution accesses services through its tier. To give an institution access
 
 ## Next step
 
-See the full order of checks in [How access works](../00-introduction/how-access-works.md#request-validation).
+See the full order of checks in [How access works](../00-introduction/how-access-works.md#request-validation), and the format of each error in [Send a test request](../07-api-key-management/send-a-test-request.md#error-responses).
 
 ---
 

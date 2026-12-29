@@ -30,7 +30,7 @@ This procedure covers the complete sequence from a new platform to the first req
 7. **Institution Admin:** [Create an application](../06-applications/create-an-application.md) and allocate a budget to it.
 8. **Institution Admin:** [Create an API key](../07-api-key-management/create-an-api-key.md) for the application.
 9. **Institution Admin:** Give the application team the API key through a secure channel, with the [other information it needs](../07-api-key-management/create-an-api-key.md#information-for-the-application-team).
-10. **Application team:** Send a test request with the API key. When the response is received, confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
+10. **Application team:** [Send a test request](../07-api-key-management/send-a-test-request.md) with the API key. When the response is received, confirm that the request is listed in the [Logs Dashboard](../13-logs-dashboard/README.md).
 
 > [!NOTE]
 > If email is not configured for the deployment, the Admin activates the institution in step 5 and shares the sign-in credentials with the Institution Admin directly.

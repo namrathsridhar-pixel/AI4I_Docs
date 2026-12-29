@@ -83,8 +83,8 @@ An API key is the credential that an application uses to authenticate its reques
 | | |
 |---|---|
 | **Outcome** | The application has an API key with the defined permissions, budget allocation and expiry. |
-| **Next** | Provide the application team with the information listed above, then continue to [Usage Dashboard](../11-usage-dashboard/README.md) to track its usage. |
+| **Next** | Provide the application team with the information listed above, then continue to [Send a test request](send-a-test-request.md). |
 
 ---
 
-← [API Key Management](README.md) &nbsp;|&nbsp; [Edit an API key](edit-an-api-key.md) →
+← [API Key Management](README.md) &nbsp;|&nbsp; [Send a test request](send-a-test-request.md) →

@@ -75,4 +75,4 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 ---
 
-← [Create an API key](create-an-api-key.md) &nbsp;|&nbsp; [Rotate an API key](rotate-an-api-key.md) →
+← [Send a test request](send-a-test-request.md) &nbsp;|&nbsp; [Rotate an API key](rotate-an-api-key.md) →

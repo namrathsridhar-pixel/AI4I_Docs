@@ -9,7 +9,7 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 | **Objective** | Register a hosted model so that a service can be created for it. |
 | **Role** | Admin, Moderator |
 | **Navigation** | **Catalog > Models > Create Model** |
-| **Prerequisites** | The model is hosted and running on your infrastructure. Hosting is managed outside AI4I Orchestrate. |
+| **Prerequisites** | The model is hosted and running on your servers. Hosting is managed outside AI4I Orchestrate. |
 
 ## Process flow
 

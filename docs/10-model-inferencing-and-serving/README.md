@@ -2,6 +2,8 @@
 
 # Model Inferencing and Serving
 
+This section is in preparation. It will cover the following topics.
+
 ## API Gateway
 
 ## Authentication and Authorization

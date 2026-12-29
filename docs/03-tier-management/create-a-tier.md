@@ -2,7 +2,7 @@
 
 # Create a tier
 
-Tiers allow the adopter to share its infrastructure fairly. Each tier gives an institution capacity matched to its use case, criticality and scale, so that no institution can use so much that others lose access.
+Tiers allow the adopter to share its model capacity fairly. Each tier gives an institution capacity matched to its use case, criticality and scale, so that no institution can use so much that others lose access.
 
 | | |
 |---|---|

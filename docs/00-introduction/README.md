@@ -15,7 +15,7 @@ AI4I Orchestrate has two levels of access. The **adopter** governs the platform,
 | Need | Capability |
 |---|---|
 | Offer multiple AI models through one platform | Registered models, made available through services with their own pricing |
-| Share the infrastructure fairly | Tiers with monthly quotas and a rate limit |
+| Share the model capacity fairly | Tiers with monthly quotas and a rate limit |
 | Limit spend | Budgets for institutions, applications and API keys |
 | Keep institutions separate | Users, applications, API keys, usage and logs of each institution are kept separate |
 | Give applications secure access | API keys with permissions, a budget allocation and an expiry |
@@ -32,6 +32,7 @@ AI4I Orchestrate has two levels of access. The **adopter** governs the platform,
 | [End-to-end setup](end-to-end-setup.md) | Follow the full sequence, from model registration to the first request |
 | [Dependencies](dependencies.md) | See what each component requires, and the effect of a change |
 | [Key terms](key-terms.md) | Look up the definition of a term |
+| [Troubleshooting](troubleshooting.md) | Find an issue and its resolution |
 | [Documentation conventions](documentation-conventions.md) | Interpret the flowcharts, screens and page structure |
 
 ---

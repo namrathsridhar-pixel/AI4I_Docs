@@ -26,6 +26,7 @@ An API key is a credential that an application uses to authenticate its requests
 | Page | Purpose |
 |---|---|
 | [Create an API key](create-an-api-key.md) | Give an application access to models |
+| [Send a test request](send-a-test-request.md) | Confirm that the key works, with sample requests and responses |
 | [Edit an API key](edit-an-api-key.md) | Update the name, permissions or budget |
 | [Rotate an API key](rotate-an-api-key.md) | Replace a key without downtime |
 | [Revoke an API key](revoke-an-api-key.md) | Stop a key permanently |

@@ -57,4 +57,4 @@ Return to the [Introduction](README.md).
 
 ---
 
-← [Key terms](key-terms.md) &nbsp;|&nbsp; [Model Hosting](../01-model-hosting/README.md) →
+← [Troubleshooting](troubleshooting.md) &nbsp;|&nbsp; [Model Hosting](../01-model-hosting/README.md) →

@@ -37,7 +37,7 @@ The following terms are used throughout this documentation.
 
 | Term | Definition |
 |---|---|
-| **Tier** | A named set of usage limits assigned to an institution, with quotas for the model task types it covers and a configurable request rate limit. Tiers allow the adopter to share its infrastructure fairly, giving each institution capacity matched to its use case, criticality and scale |
+| **Tier** | A named set of usage limits assigned to an institution, with quotas for the model task types it covers and a configurable request rate limit. Tiers allow the adopter to share its model capacity fairly, giving each institution capacity matched to its use case, criticality and scale |
 | **Quota** | The maximum usage allowed each month for a model task type, set on the tier and measured in the unit of that task type, for example tokens for LLMs. Quotas reset automatically at the start of each month. When the quota of one task type is used, that task type is blocked for the rest of the month while other task types keep working |
 | **Rate limit** | The maximum number of requests allowed per minute (RPM), set on the tier and applied to each API key. Each API key has its own counter, which resets every minute. The rate limit protects the platform from request bursts |
 | **Budget** | A monetary spending limit assigned to an institution along with its tier. The *Effective From* and *Effective To* dates define when it applies. The budget limits spend independently of the remaining quota |
@@ -54,7 +54,7 @@ The following terms are used throughout this documentation.
 
 ## Key points
 
-- Quota is an infrastructure protection mechanism. It ensures that no single institution exhausts platform capacity.
+- Quota protects the capacity of the platform. It ensures that no single institution exhausts platform capacity.
 - Quota limits total monthly usage. The rate limit controls how quickly requests are sent.
 - AI4I Orchestrate calculates spend only. Invoicing and payment collection happen outside AI4I Orchestrate.
 
@@ -64,4 +64,4 @@ See [How access works](how-access-works.md) for the relationship between these t
 
 ---
 
-← [Dependencies](dependencies.md) &nbsp;|&nbsp; [Documentation conventions](documentation-conventions.md) →
+← [Dependencies](dependencies.md) &nbsp;|&nbsp; [Troubleshooting](troubleshooting.md) →
