@@ -41,13 +41,13 @@ An institution requires a tier and a budget before its applications can use any 
 
 ## Change an assignment
 
-Click **Manage Tier** next to the institution.
+Click the **Manage Tier** icon next to the institution.
 
-| Change | Action | Effective |
+| To change | Do this | Takes effect |
 |---|---|---|
-| Tier | Select another active tier | Immediately. The budget and the amount spent are unchanged |
-| Budget | Enter the amount to add | Immediately. A budget can be increased but not reduced |
-| End date | Select a later date | Immediately |
+| Tier | Click **Change Tier**, select another active tier, then click **Change Tier** to save | Immediately. The budget and the amount spent do not change |
+| Budget | Under **Top-up Budget**, enter the amount to add, then click **Apply** | Immediately. A budget can be increased, not reduced |
+| End date | Select a later **Budget Effective To** date, then click **Apply** | Immediately |
 
 ## Key points
 

@@ -33,9 +33,9 @@ The total allocation to applications cannot exceed 100% of the institution's bud
 
 | # | Action | Description |
 |---|---|---|
-| 1 | **Edit** | Updates the name, description or domain |
-| 2 | **Edit budget** | Updates the budget allocation |
-| 3 | **Service fallbacks** | Configures fallback services |
+| 1 | Edit icon | Updates the name, description or domain |
+| 2 | **Edit budget** icon | Updates the budget allocation |
+| 3 | **Service fallbacks** icon | Sets the fallback services |
 
 Search by name or domain. Select an application to view its details, budget, active API keys and fallbacks.
 

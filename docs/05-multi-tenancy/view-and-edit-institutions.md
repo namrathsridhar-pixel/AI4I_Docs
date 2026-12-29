@@ -19,9 +19,9 @@ The Adopter Admin has access to all institutions. An Institution Admin has view-
 |---|---|---|
 | 1 | **Search** | Finds an institution by name or ID |
 | 2 | **Status** and **Tier** | Filter the list, including institutions without a tier |
-| 3 | **Edit** | Updates the institution details |
-| 4 | **Assign Tier** or **Manage Tier** | Assigns or changes the [tier and budget](assign-tier-and-budget.md) |
-| 5 | Status menu | Changes the [status](institution-status.md) or resends the activation email |
+| 3 | Edit icon | Opens the institution details. Update them, then click **Save Changes** |
+| 4 | **Assign Tier** icon | Assigns the [tier and budget](assign-tier-and-budget.md). After a tier is assigned, the icon is named **Manage Tier** |
+| 5 | **Actions** dropdown | Shows **Suspend**, **Activate** and **Deactivate**, depending on the [status](institution-status.md). While the institution is Pending Activation, it also shows **Resend verification email** |
 
 Select an institution to open its **Overview**, **Users** and **Applications** tabs.
 
@@ -38,8 +38,10 @@ The **My Institution** tab shows the contact, tier, budget, rate limit and month
 | Detail | Condition |
 |---|---|
 | Organisation, contact name, phone number | At any time |
-| Email, through **Correct email** | While the institution is in Pending Activation |
-| Contact, through **Change contact** | While the institution is Active. Select another active Institution Admin |
+| Email. Click **Correct email** in the edit form | While the institution is Pending Activation |
+| Contact. Click **Change contact** in the edit form and select another active Institution Admin | While the institution is Active |
+
+Click **Save Changes** to save the details.
 
 ## Key points
 

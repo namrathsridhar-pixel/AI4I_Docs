@@ -52,8 +52,8 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 
 | Issue | Resolution |
 |---|---|
-| The activation link has expired | Click **Resend verification email** next to the institution. The contact can also request a new link on the expired page. The previous link becomes invalid |
-| The email address is incorrect | While the institution is in Pending Activation, edit it and select **Correct email**. A new activation link is sent |
+| The activation link has expired | Open the **Actions** dropdown of the institution and click **Resend verification email**. The contact can also request a new link on the expired page. The previous link becomes invalid |
+| The email address is incorrect | While the institution is in Pending Activation, click the edit icon, click **Correct email**, enter the address and click **Save Changes**. A new activation link is sent |
 | An error is shown for the email address | The address is registered to another user. Enter a different address |
 
 ## Outcome and next step

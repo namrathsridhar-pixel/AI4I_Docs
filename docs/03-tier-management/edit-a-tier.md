@@ -55,7 +55,7 @@ The Standard tier has a quota of 1M translation characters a month. On 10 Jan 20
 
 - A scheduled change can be replaced or cancelled before its effective date. The most recent value applies.
 - Institutions assigned to the tier are notified of the change according to the [notification settings](../12-alerts-and-notifications/alert-catalogue.md).
-- The edit screen lists the mapped services and assigned institutions. Use **Reassign Tier** to move a service and **Change Tier** to move an institution.
+- The edit screen lists the mapped services and assigned institutions. To move a service to another tier, click **Reassign Tier** next to it. To move an institution, click **Change Tier** next to it. Select the new tier, then click **Save Changes**.
 
 ## Troubleshooting
 

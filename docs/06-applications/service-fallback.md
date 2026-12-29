@@ -66,7 +66,7 @@ No change is required in the application. It continues to call the primary servi
 |---|---|
 | **Save changes** is disabled | Select both a primary and a fallback service for every fallback |
 | No fallback service is listed | The tier includes only one published service of this task type |
-| A saved fallback is marked as unavailable | Its service is unpublished or no longer mapped to the tier. Replace or remove the fallback, then save |
+| A saved fallback is marked as unavailable | Its service is unpublished or no longer mapped to the tier. Select another service or click **Remove**, then click **Save changes** |
 
 ## Outcome and next step
 

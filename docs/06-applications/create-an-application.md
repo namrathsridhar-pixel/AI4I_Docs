@@ -22,7 +22,7 @@ Register an application so that it can receive API keys and a budget allocation.
 1. Institution Admin: in the left navigation, under **Manage**, click **Institution**. Adopter Admin: click **Institutions** and open the institution. Click the **Applications** tab to see its applications and budget allocation, then click **Create Application**.
 2. Enter the **Application name**. The name must be unique within the institution. Add a **Description**, **Domain** and **Budget allocation** if needed.
 3. Click **Create Application**.
-4. Configure [service fallbacks](service-fallback.md) for the application, or skip this step.
+4. The portal asks whether to set up service fallbacks. Click **Configure fallbacks** to set up a [service fallback](service-fallback.md), or click **Skip for now**.
 
 > [!NOTE]
 > Budget allocation is optional and is a percentage of the institution's budget. If it is blank, no separate spending ceiling applies to the application, and the institution's budget still applies. The allocation can be set or changed later.

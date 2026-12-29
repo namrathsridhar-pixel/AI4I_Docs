@@ -13,27 +13,30 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 ## Process flow
 
-![Edit an API key: find the key, select the required action, update the values and save. The key value does not change.](../assets/flow-edit-an-api-key.svg)
+![Edit an API key: find the key, open it with the Update key icon, the Edit Budget icon or Bulk Update Budgets, make the change and click Save Changes or Save All Changes. The key value does not change.](../assets/flow-edit-an-api-key.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
 1. In the left navigation, under **Manage**, click **API Keys**. Use the search box and the application, permission and status filters to find the key.
-2. Click the action you need. **Update key** changes the **Key Name** or **Permissions**. **Edit budget** changes the budget of one key. **Bulk Update Budgets** changes the budgets of several keys of one application.
-3. Update the values and save. For a budget, review the **Allocated**, **Consumed** and **Remaining** amounts and enter the new percentage within the **Allowed Range**.
+2. To rename the key or change its permissions, click the **Update key** icon next to it. To change its budget, click the **Edit Budget** icon next to it. To change the budgets of several keys of one application, click **Bulk Update Budgets** at the top of the page.
+3. Make the change and save it:
+   - **Name or permissions:** update the **Key Name** or **Permissions**, then click **Save Changes**.
+   - **Budget of one key:** review the **Allocated**, **Consumed** and **Remaining** amounts. Enter the new allocation as a percentage of the application's budget, within the **Allowed Range**, then click **Save Changes**.
+   - **Budgets of several keys:** select the **Application**. For each key to update, enter the new percentage in **Allocation**, then click **Save All Changes**.
 
 > [!NOTE]
 > The application and expiry of a key cannot be changed. Create a new key instead.
 
 ## Field reference
 
-| Setting | Action | Requirement |
-|---|---|---|
-| Name or permissions | **Update key** | At least one permission is required |
-| Budget of one key | **Edit budget** | Cannot be lower than the amount already spent |
-| Budgets of several keys | **Bulk Update Budgets** | Active keys of one application |
-| Application or expiry | Not editable | Create a new key |
+| To change | Open with | Save with | Requirement |
+|---|---|---|---|
+| Name or permissions | **Update key** icon | **Save Changes** | At least one permission is required |
+| Budget of one key | **Edit Budget** icon | **Save Changes** | Cannot be lower than the amount already spent |
+| Budgets of several keys | **Bulk Update Budgets** button | **Save All Changes** | Active keys of one application |
+| Application or expiry | Cannot be changed | - | Create a new key |
 
 **Bulk Update Budgets**
 
@@ -41,7 +44,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 *Illustrative screen with sample data.*
 
-Select the application and enter the new percentage under **Allocation** for each key. The amount is calculated automatically. Click **Save All Changes** to apply the update.
+**Allocated** keeps showing the current allocation of the key until you save, and **Budget (INR)** updates automatically as you change the percentage in **Allocation**.
 
 ## Key points
 
@@ -52,8 +55,8 @@ Select the application and enter the new percentage under **Allocation** for eac
 
 | Issue | Resolution |
 |---|---|
-| The actions are disabled | The key is expired or revoked. Create a new key |
-| An error is shown for the budget | The value is outside the **Allowed range** shown in the dialog |
+| The icons are disabled | The key is expired or revoked. Create a new key |
+| An error is shown for the budget | The value is outside the **Allowed Range** shown in the dialog |
 
 ## Outcome and next step
 

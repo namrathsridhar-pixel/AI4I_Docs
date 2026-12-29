@@ -21,7 +21,7 @@ An Institution Admin manages the optional alerts and notifications of the instit
 
 1. Open **Govern > Alerts & Notifications** and find the item.
 2. If the item is optional, click **Subscribe** to receive it.
-3. Under **Also Notify In Your Org**, add recipients if required.
+3. To add recipients, click **Add people** under **Also Notify In Your Org**, select the users, then click **Done**.
 4. Click **Submit**.
 
 ## Field reference

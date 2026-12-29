@@ -17,7 +17,7 @@ The profile contains the account details of a user, the password settings and th
 
 *Illustrative screen with sample data.*
 
-Click **Edit** to update the full name, phone number or timezone. The timezone determines the format of dates and times. The username and email address cannot be changed.
+Click **Edit** to update the full name, phone number or timezone, then click **Save**. The timezone determines the format of dates and times. The username and email address cannot be changed.
 
 ## Process flow
 

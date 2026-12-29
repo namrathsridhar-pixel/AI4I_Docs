@@ -21,7 +21,7 @@ Two preconfigured Grafana dashboards report the health of the platform and its s
 
 1. Open the Grafana link shared by the implementation team. Enter the credentials, then click **Log in**.
 2. Click **Dashboards** to see the available dashboards.
-3. Click **AI4ICore LLM Operations Dashboard** to view latency, errors and payload size for LLM requests across the platform. Choose the time range and refresh interval. To view CPU, memory and disk usage by service, return to the dashboard list and click **Pod Resources (Service-aware)**.
+3. Click **AI4ICore LLM Operations Dashboard** to view latency, errors and payload size for LLM requests across the platform. Choose the time range and refresh interval. To view CPU, memory and disk usage by service, return to the dashboard list and click **Pod Resources — Service-aware**.
 
 > [!NOTE]
 > The implementation team sets up Grafana and the default dashboards, then shares the access link and sign-in credentials with the Adopter Admin. Additional metrics and dashboards can be configured directly in Grafana.
@@ -33,7 +33,7 @@ Two preconfigured Grafana dashboards report the health of the platform and its s
 | Dashboard | Purpose |
 |---|---|
 | **AI4ICore LLM Operations Dashboard** | Analyse response times and failed requests |
-| **Pod Resources (Service-aware)** | Assess CPU, memory and disk utilisation for each service |
+| **Pod Resources — Service-aware** | Assess CPU, memory and disk utilisation for each service |
 
 ## Key points
 

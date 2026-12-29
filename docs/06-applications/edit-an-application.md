@@ -23,7 +23,7 @@ The budget allocation of an application is a percentage of the institution's bud
 2. Review the **Allocated**, **Consumed** and **Remaining (Institution)** amounts.
 3. Enter the new percentage within the **Allowed Range**, then click **Save Changes**. The allocation cannot be reduced below what the application has already consumed.
 
-To view the details of an application, click the application in the list. The details show its domain, budget status, allocation, active API keys and service fallbacks. To update the name, description or domain, click the edit icon. To update several allocations in one operation, click **Bulk Update Budgets**.
+To view the details of an application, click the application in the list. The details show its domain, budget status, allocation, active API keys and service fallbacks. To update the name, description or domain, click the edit icon, make the change, then click **Save Changes**. To update the budgets of several applications, click **Bulk Update Budgets**, enter the new percentages, then click **Save All Changes**.
 
 ## Field reference
 
@@ -36,7 +36,7 @@ To view the details of an application, click the application in the list. The de
 | 1 | **Allocated** | Current allocation of the application |
 | 2 | **Consumed** | Amount spent to date |
 | 3 | **Remaining (Institution)** | Unallocated budget of the institution |
-| 4 | **Allowed range** | Minimum and maximum allowed values |
+| 4 | **Allowed Range** | Minimum and maximum allowed values |
 | 5 | **New allocation** | New percentage. The corresponding amount is calculated automatically |
 
 ## Key points

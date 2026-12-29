@@ -21,7 +21,7 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 
 1. In the left navigation, under **Catalog**, click **Models** to open Model Management. Click **Create Model** to open the form.
 2. Under **Upload Model Definition**, find the template for the model type and click its **Sample JSON** button: the NLP template (ULCA spec) for NLP models, or the LLM template (OpenAI spec) for LLMs.
-3. Enter the required model information in the downloaded JSON file and save it. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. The platform checks the file against the required schema and shows an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
+3. Enter the required model information in the downloaded JSON file, then save the file. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. The platform checks the file against the required schema and shows an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
 4. Review the model details shown under **Review Model**, such as the model name, version and task type. Then click **Create Model**.
 
 > [!NOTE]

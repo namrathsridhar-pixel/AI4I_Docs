@@ -19,9 +19,9 @@ Users with an email and password account can reset a forgotten password or chang
 
 ## Procedure
 
-1. Click **Forgot Password?** on the sign-in page and enter the email address.
+1. Click **Forgot Password?** on the sign-in page. Enter the email address, then click **Send Reset Link**.
 2. Open the link in the email.
-3. Enter and confirm the new password, then save it.
+3. Enter the new password and enter it again to confirm it. Then click **Reset Password**.
 
 ## Password requirements
 
@@ -37,7 +37,7 @@ Each requirement turns green when it is met.
 
 1. Open the menu in the top-right corner and click **Profile**.
 2. Select the **Change Password** tab.
-3. Enter the current password, then enter and confirm the new password.
+3. Enter the **Current Password** and **New Password**, then enter the new password again in **Confirm New Password**.
 4. Click **Update Password**.
 
 ## Key points

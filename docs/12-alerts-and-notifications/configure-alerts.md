@@ -21,9 +21,9 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 
 1. Open **Alerts & Notifications** and select the **Metering** tab. Select **Notifications Catalog** or **Alerts Catalog**.
 2. Set the **Scope** of each item to **Global** or **Institution**.
-3. For alerts, enable the required thresholds and set their values.
-4. Select **Adopter Admin** to receive a copy. This option applies to items with Global scope.
-5. Click **Submit**.
+3. For an alert, click the **Edit thresholds** icon. Enable the required thresholds, set their values, then click **Apply**.
+4. Under **Recipient**, select **Adopter Admin** to receive a copy. This option applies to items with Global scope.
+5. Click **Submit**. If an item changed to Institution scope, click **Submit** again in the confirmation dialog.
 
 ## Field reference
 
@@ -45,7 +45,7 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 1. Select the **Monitoring** tab.
-2. Enable the required thresholds and set their values.
+2. Click the **Edit thresholds** icon of an alert. Enable the required thresholds, set their values, then click **Apply**.
 3. Select the recipients of each alert: Adopter Admin, Moderator or both.
 4. Click **Submit**.
 

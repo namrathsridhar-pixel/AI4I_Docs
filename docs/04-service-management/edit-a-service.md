@@ -48,7 +48,7 @@ If the authentication token field is left empty, the saved token is kept.
 
 | Issue | Resolution |
 |---|---|
-| The changes are not saved | The new endpoint did not respond. Verify the address and save again |
+| The changes are not saved | The new endpoint did not respond. Check the endpoint, then click **Save Changes** again |
 | A different model or Service ID is required | These values are not editable. [Create a new service](create-a-service.md) |
 
 ## Outcome and next step

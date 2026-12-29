@@ -30,7 +30,7 @@ A service is either **Unpublished** or **Published**. Institutions can use a ser
 | Published | Unpublished | The service is unpublished. New requests are blocked immediately |
 | Unpublished | Deleted | The service is deleted |
 
-To publish or unpublish a service, click the corresponding icon in the **Actions** column, then click **Confirm**.
+To publish or unpublish a service, click the publish or unpublish icon in the **Actions** column, then click **Confirm** in the confirmation dialog.
 
 ## Process flow
 
@@ -43,7 +43,7 @@ The following flow applies to the deletion of a service.
 ## Procedure
 
 1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click the unpublish icon next to the service. In the confirmation dialog, click **Confirm** to unpublish the service.
-2. Click the delete icon next to the service and confirm.
+2. Click the delete icon next to the service. In the confirmation dialog, click **Confirm**.
 
 > [!IMPORTANT]
 > Unpublishing a service immediately stops access for institutions and their applications. They can use it again once it is published. Deletion cannot be undone.

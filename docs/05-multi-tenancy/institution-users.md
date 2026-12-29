@@ -21,7 +21,7 @@ Add users to an institution and assign the role that each user requires.
 
 1. Open the **Users** tab of the institution, then click **Add User**.
 2. Enter the **Email** and **Full Name** of the user, and select their **Role**. Add a **Phone Number** if available. Select the checkbox to agree to the Terms of Service and Privacy Policy, then click **Add User**. The user appears with **Pending Activation** status.
-3. The user receives an activation email to verify their email address and set their password.
+3. The new user opens the activation email, clicks **Set Your Password**, enters and confirms a password, then clicks **Set Password**.
 
 > [!NOTE]
 > Select **User** for a user who needs to explore available models. Select **Institution Admin** for a user who needs the same administrative access as an Institution Admin.
@@ -55,15 +55,14 @@ Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign
 
 *Illustrative screen with sample data.*
 
-| Action | Result |
+| To | Do this |
 |---|---|
-| **Edit** | Updates the username, full name, role or phone number |
-| **Suspend** | Blocks the user from signing in |
-| **Activate** | Restores the access of a suspended user |
-| **Delete** | Permanently removes the user. The email address can be registered again |
-| **Resend setup link** | Sends a new activation link to a user in Pending Activation |
-
-To suspend or activate a user, verify the new status in the dialog and click **Update**.
+| Find a user | Use the search box and the **Status** and **Role** filters |
+| Update a user | Click the edit icon next to the user. Update the **Username**, **Full Name**, **Role** or **Phone Number**, then click **Save Changes**. The email address cannot be changed |
+| Suspend a user | Click the dropdown arrow next to the user, then click **Suspend**. In the **Change user status** dialog, check that the new status is **Suspended**, then click **Update** |
+| Restore a suspended user's access | Click the dropdown arrow next to the user, then click **Activate**. In the **Change user status** dialog, check that the new status is **Active**, then click **Update** |
+| Delete a user | Click the dropdown arrow next to the user, then click the delete icon. In the **Delete user** dialog, click **Delete** |
+| Send a new activation link | Click the dropdown arrow next to a user in Pending Activation, then click **Resend setup link** |
 
 ## Status transitions
 
