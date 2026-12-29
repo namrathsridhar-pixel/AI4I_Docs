@@ -2,7 +2,7 @@
 
 # Alert and notification catalogue
 
-The catalogue lists every alert and notification. The entries are predefined. Scope, thresholds and recipients are configurable.
+The catalogue lists every alert and notification. The entries are predefined. Scope, threshold values and recipients are configurable.
 
 | | |
 |---|---|

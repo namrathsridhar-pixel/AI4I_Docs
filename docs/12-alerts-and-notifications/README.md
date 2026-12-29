@@ -24,13 +24,13 @@ AI4I Orchestrate notifies administrators by email when a configuration changes, 
 | Page | Purpose |
 |---|---|
 | [Alert and notification catalogue](alert-catalogue.md) | Review every available alert and notification |
-| [Configure alerts and notifications](configure-alerts.md) | Define thresholds, recipients and scope |
+| [Configure alerts and notifications](configure-alerts.md) | Define threshold values, recipients and scope |
 | [Subscribe to notifications](subscribe.md) | Manage the subscriptions of an institution |
 | [Email delivery rules](delivery.md) | Understand when an email is sent and repeated |
 
 ## Key points
 
-All alert thresholds are **disabled** by default. No alert is sent until the Admin enables at least one threshold.
+Each alert has three predefined thresholds. The Admin can change the value of each threshold. Thresholds cannot be added, removed or turned off.
 
 ---
 

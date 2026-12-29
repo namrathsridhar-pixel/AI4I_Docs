@@ -34,7 +34,7 @@ An Institution Admin manages the optional alerts and notifications of the instit
 |---|---|---|
 | 1 | **My emails** | Subscribes or unsubscribes. Mandatory items cannot be unsubscribed |
 | 2 | **Also Notify In Your Org** | Adds other active users of the institution as recipients |
-| 3 | **Threshold Values** | Shows the thresholds defined by the Admin |
+| 3 | **Threshold Values** | Shows the three threshold values set by the Admin |
 
 ## Key points
 
