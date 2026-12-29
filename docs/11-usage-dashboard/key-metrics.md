@@ -32,7 +32,7 @@ Seven platform-wide indicators summarise adoption and growth. They are shown und
 | **Budget-Exhausted Institutions** | Institutions that have spent 100% of their budget | Current |
 | **Total Models** | Models registered on the platform | Current |
 | **Active Models** | Models with at least one request | Last 30 days |
-| **Model Usage Growth** | Percentage change in model usage | Last 30 days compared with the previous 30 days |
+| **Model Usage Growth** | Percentage change in the number of LLM requests | Last 30 days compared with the previous 30 days |
 
 ## Key points
 

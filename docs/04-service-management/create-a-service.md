@@ -23,7 +23,7 @@ A service is a registered model hosted on a specific machine and made available 
 
 ## Process flow
 
-![Create a service: choose the model, enter the Service ID and endpoint, set the price and tiers, create it, then publish it.](../assets/flow-create-a-service.svg)
+![Create a service: choose the model, enter the Service ID and endpoint, and a Service Name except for LLM, set the price and tiers, create it, then publish it.](../assets/flow-create-a-service.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -31,8 +31,8 @@ A service is a registered model hosted on a specific machine and made available 
 
 1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click **Create Service** to open the form.
 2. Select the **Model Task Type**, such as LLM, and the **Model Name**. The **Model ID** and **Model Submission Date** are filled in automatically.
-3. The **Service ID** starts with the model name, which is filled in automatically. Complete it with the machine name or other details that identify this service, then enter a **Service Description**. Enter the **Endpoint** where the model is hosted, for example `https://host.example/v1/completions`. The endpoint is required for every model task type, including NLP. For LLM services, if the endpoint requires authentication, also enter its **Authentication Token**. Leave the token blank if the endpoint does not require authentication. Add a **Hardware Description**, such as NVIDIA: RTX 3090.
-4. Under **Pricing & Access**, the **Unit Type** is filled in automatically for the selected task type, such as tokens for LLM. Select the **Unit Size**. For LLM services, enter the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for that unit size. All three prices are required and can be zero. For other task types, enter the **Price per unit size**. Select the **Currency**. Under **Tier**, select at least one tier that should have access to the service. Select tiers that have a quota for this model task type.
+3. The **Service ID** starts with the model name, which is filled in automatically. Complete it with the machine name or other details that identify this service, then enter a **Service Description**. For task types other than LLM, also enter a **Service Name**. Enter the **Endpoint** where the model is hosted, for example `https://host.example/v1/completions`. The endpoint is required for every model task type, including NLP. If the endpoint requires authentication, also enter its **Authentication Token**. Otherwise, leave the token blank. Add a **Hardware Description**, such as NVIDIA: RTX 3090.
+4. Under **Pricing & Access**, the **Unit Type** is filled in automatically for the selected task type, such as tokens for LLM. Select the **Unit Size**. For LLM services, enter the **Input Token Price**, **Cached Input Token Price** and **Output Token Price** for that unit size. All three prices are required and can be zero. For other task types, enter the **Price per unit size**. The default **Currency** is INR. Under **Tier**, select at least one tier that should have access to the service. Select tiers that have a quota for this model task type.
 5. Click **Create Service**. The platform tests the endpoint before it saves the service.
 6. In Services Management, click the publish icon next to the new service, then click **Confirm** in the confirmation dialog.
 
@@ -49,15 +49,15 @@ A service is a registered model hosted on a specific machine and made available 
 |---|---|---|---|
 | 1 | **Model Task Type** | Yes | Determines the models listed in the next field |
 | 2 | **Model Name** | Yes | Lists active models only. The Model ID and submission date are completed automatically |
-| 3 | **Service ID** | Yes | Prefilled with the model name. Complete it with the machine name or another identifier. Must be unique. Cannot be changed after creation |
+| 3 | **Service ID** | Yes | Prefilled with the model name. Complete it with the machine name or another identifier. 5-255 characters: letters, numbers, hyphens and forward slashes. Underscores are allowed except for LLM. Must be unique. Cannot be changed after creation |
 | 4 | **Service Description** | No | 25-1000 characters |
 | 5 | **Endpoint** | Yes | The endpoint where the model is hosted, for example `https://host.example/v1/completions`. Required for every model task type, including NLP |
-| 6 | **Authentication Token** | No | For LLM services, if the endpoint requires authentication. Leave it blank if the endpoint does not require authentication |
+| 6 | **Authentication Token** | No | Required only if the endpoint requires authentication. Otherwise, leave it blank |
 | 7 | **Hardware Description** | No | 5-100 characters, for example NVIDIA: RTX 3090 |
 | 8 | **Unit Type** | Automatic | Determined by the task type, for example tokens for LLM |
 | 9 | **Unit Size** | Yes | Number of units covered by one price: 1,000 (1K) or 1,000,000 (1M) |
-| 10 | **Currency** | Yes | INR |
-| 11 | **Price** | Yes | LLM: separate prices for input, cached input and output tokens. Other task types: one price. Zero is allowed |
+| 10 | **Currency** | Yes | INR is selected by default |
+| 11 | **Price** | Yes | LLM: separate prices for input, cached input and output tokens. Other task types: one price. Each price is from ₹0 to ₹1Cr for the selected unit size |
 | 12 | **Tier** | Yes, at least one | Lists active tiers only |
 
 For task types other than LLM, a **Service Name** is also required: 5-100 characters, using letters, numbers, hyphens and forward slashes.

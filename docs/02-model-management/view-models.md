@@ -38,14 +38,15 @@ Select a model to view its complete details.
 ## Key points
 
 - Each version of a model is listed in a separate row.
-- The **Status** column can be hidden. Enable it under **Columns**.
+- The **Status**, **Created At** and **No. of Services** columns are hidden by default. Select them under **Columns**.
+- A model without a service shows **NA** in the **Actions** column. The number of services is shown in **No. of Services**.
 
 ## Outcome and next step
 
 | | |
 |---|---|
 | **Outcome** | The details of the registered models can be reviewed. |
-| **Next** | Continue to [Model versioning](model-versioning.md) or [Model status](model-status.md). |
+| **Next** | Admin and Moderator: continue to [Model versioning](model-versioning.md) or [Model status](model-status.md). Institution Admin: contact the Admin about a change to a model. |
 
 ---
 

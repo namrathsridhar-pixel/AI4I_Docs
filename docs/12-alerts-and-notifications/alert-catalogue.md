@@ -21,7 +21,7 @@ The catalogue lists every alert and notification. The entries are predefined. Sc
 | **Quota Exhausted** | 100% of a monthly quota is used | Global |
 | **Budget Exhausted** | 100% of a budget is used | Global |
 | **Key Rotated** | An API key is rotated | Global (fixed) |
-| **Grace Period Ending** | 10, 5 and 1 days before a rotated key expires | Global (fixed) |
+| **Grace Period Ending** | 10, 5 and 1 days before the old key stops after a rotation | Global (fixed) |
 | **API Key Expiring** | 10, 5 and 1 days before an API key expires | Global (fixed) |
 
 ## Metering alerts
@@ -45,8 +45,10 @@ The catalogue lists every alert and notification. The entries are predefined. Sc
 
 | Scope | Recipients |
 |---|---|
-| **Global** | All Institution Admins. Delivery is mandatory |
-| **Institution** | Institutions that subscribe |
+| **Global** | The Institution Admins of the institution that the event concerns. The subscription is mandatory for every institution |
+| **Institution** | The Institution Admins of the institution that the event concerns, if the institution is subscribed |
+
+An institution receives only its own alerts and notifications. Monitoring alerts have no scope. They are sent to the selected recipients: Admin, Moderator or both.
 
 ## Key points
 

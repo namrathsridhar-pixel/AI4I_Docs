@@ -2,7 +2,7 @@
 
 # Audit logs
 
-The audit log records every change to the status of an institution: the user who made the change, the date and time, and the reason.
+The audit log records changes to the status of an institution: the user who made the change, the date and time, and the reason.
 
 | | |
 |---|---|
@@ -24,7 +24,9 @@ The audit log records every change to the status of an institution: the user who
 
 ## Key points
 
-The audit log covers the suspension, deactivation and activation of institutions. To review API requests, use the [Logs Dashboard](../13-logs-dashboard/README.md).
+- The audit log covers the suspension, deactivation and activation of institutions.
+- Records can be requested for one institution, one type of change or one time period. The newest records are listed first.
+- To review API requests, use the [Logs Dashboard](../13-logs-dashboard/README.md).
 
 ## Next step
 

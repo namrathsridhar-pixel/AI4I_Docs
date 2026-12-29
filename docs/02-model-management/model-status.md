@@ -25,7 +25,7 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 | From | To | Condition |
 |---|---|---|
 | New | Active | The model is registered |
-| Active | Deprecated | None of its services is published |
+| Active | Deprecated | The model has at least one service, and none of its services is published |
 | Deprecated | Active | The model has fewer than five active versions (default limit) |
 
 ## Conditions
@@ -38,7 +38,7 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 
 ## Process flow
 
-![Deprecate a model: find it, confirm that none of its services is published, turn off its toggle and confirm.](../assets/flow-deprecate-a-model.svg)
+![Deprecate a model. If the model has no service, NA is shown and it cannot be deprecated. If a service is published, the toggle is disabled until the service is unpublished. Otherwise, click the Deprecate model toggle and confirm.](../assets/flow-deprecate-a-model.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 

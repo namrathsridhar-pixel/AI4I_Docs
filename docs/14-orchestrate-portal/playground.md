@@ -7,9 +7,9 @@ The Playground allows users to explore and test available models in the browser.
 | | |
 |---|---|
 | **Objective** | Explore the available model task types and try a service directly in the portal. |
-| **Role** | Admin, Moderator, Institution Admin, User, Guest |
-| **Navigation** | **Playground**, or **Try > Explore** |
-| **Prerequisites** | At least one service is published. |
+| **Role** | Admin, Moderator, Institution Admin, User, Guest, Visitor |
+| **Navigation** | Admin, Moderator and Institution Admin: **Playground**<br/>User: **Try > Explore**<br/>Visitor: portal home page |
+| **Prerequisites** | At least one service is published. For users of an institution, at least one service is available to its tier. |
 
 ## Conditions
 
@@ -27,9 +27,9 @@ The Playground allows users to explore and test available models in the browser.
 
 ## Procedure
 
-1. In the left navigation, click **Playground** to open the AI Accessibility Studio, which shows the available model task types. Click **Try it now** on a task type, for example **Large Language Model (LLM)**.
+1. In the left navigation, click **Playground** (for the User role, **Explore**) to open the AI Accessibility Studio, which shows the available model task types. Click **Try it now** on a task type, for example **Large Language Model (LLM)**.
 2. Select an available service from the **LLM Service** dropdown. The service name and description appear below it. Then choose its options, such as the **Source Language** and **Target Language**.
-3. Enter the input for the selected service and run it. For a service set up for translation, enter the **Source Text** and click **Translate**. Other services can require different inputs. Review the output, the word counts and the response time. Use the copy icon to copy the output, or click **Clear Results** to clear it.
+3. Enter the input for the selected service and run it. For a service set up for translation, enter the **Source Text** and click **Translate**. For other task types, see [Actions by task type](#actions-by-task-type). Review the output, the word counts and the response time. Use the copy icon to copy the output, or click **Clear Results** to clear it.
 
 ## Task type selection
 
@@ -50,7 +50,21 @@ The following example uses a large language model.
 | 1 | **LLM Service** | Selects the service to test |
 | 2 | **Source Language** and **Target Language** | Define the languages |
 | 3 | **Source Text** | Accepts the input text. Click **Translate** to submit it |
-| 4 | Result | Shows the output, word count and response time |
+| 4 | **Output** | Shows the result, the word counts of the request and response, and the response time. Use the copy icon to copy the result, or **Clear Results** to clear it |
+
+## Actions by task type
+
+| Task type | Input | Button |
+|---|---|---|
+| **LLM**, **NMT** | Text | **Translate** |
+| **ASR** | Audio, recorded with **Record** or uploaded | **Transcribe** |
+| **TTS** | Text | **Generate Audio** |
+| **OCR** | Image, uploaded or referenced by URL | **Extract Text** |
+| **Transliteration** | Text | **Transliterate** |
+| **NER** | Text | **Detect Entities** |
+| **Text language detection** | Text | **Detect Language** |
+| **Audio language detection** | Audio | **Submit for Detection** |
+| **Speaker diarization**, **Language diarization** | Audio | **Submit for Diarization** |
 
 ## Input limits
 
@@ -71,7 +85,7 @@ The following example uses a large language model.
 | Issue | Resolution |
 |---|---|
 | **Sign in required** is shown | The service requires a signed-in user. [Sign in](authentication.md) first |
-| No service is listed | No service of this task type is published |
+| No service is listed | No service of this task type is published, or none is available to the tier of the institution |
 | An error is shown for the input | The input exceeds a limit. Reduce the text length or file size |
 
 ## Outcome and next step
@@ -79,7 +93,7 @@ The following example uses a large language model.
 | | |
 |---|---|
 | **Outcome** | The output of the selected service is shown and can be reviewed in the portal. |
-| **Next** | To integrate the service into an application, continue to [Create an API key](../07-api-key-management/create-an-api-key.md). |
+| **Next** | To integrate the service into an application, the Admin or Institution Admin continues to [Create an API key](../07-api-key-management/create-an-api-key.md). Other roles ask one of them for a key. |
 
 ---
 

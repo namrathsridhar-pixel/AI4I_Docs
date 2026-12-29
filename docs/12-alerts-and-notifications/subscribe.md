@@ -20,7 +20,7 @@ An Institution Admin manages the optional alerts and notifications of the instit
 ## Procedure
 
 1. Open **Govern > Alerts & Notifications** and find the item.
-2. If the item is optional, click **Subscribe** to receive it.
+2. If the item is optional, click **Subscribe**, then click **Subscribe** in the confirmation dialog. **Add people** is available only for mandatory and subscribed items.
 3. To add recipients, click **Add people** under **Also Notify In Your Org**, select the users, then click **Done**.
 4. Click **Submit**.
 
@@ -33,12 +33,14 @@ An Institution Admin manages the optional alerts and notifications of the instit
 | # | Element | Description |
 |---|---|---|
 | 1 | **My emails** | Subscribes or unsubscribes. Mandatory items cannot be unsubscribed |
-| 2 | **Also Notify In Your Org** | Adds other active users of the institution as recipients |
+| 2 | **Also Notify In Your Org** | Adds other active users of the institution as recipients. No email is sent to them while the item is unsubscribed |
 | 3 | **Threshold Values** | Shows the three threshold values set by the Admin |
 
 ## Key points
 
 - Every Institution Admin of the institution receives all mandatory and subscribed items.
+- To unsubscribe from an optional item, click **Subscribed**, click **Unsubscribe** in the confirmation dialog, then click **Submit**. The Institution Admins and the added recipients no longer receive the item. The added recipients are saved for a later subscription.
+- To change the added recipients, click the number of recipients, for example **2 added**, change the selection, click **Done**, then click **Submit**.
 - Filter the list by **Mandatory**, **Subscribed** or **Unsubscribed** to review the current settings.
 
 ## Troubleshooting

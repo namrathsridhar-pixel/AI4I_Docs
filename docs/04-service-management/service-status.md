@@ -26,7 +26,7 @@ A service is either **Unpublished** or **Published**. Institutions can use a ser
 | From | To | Condition |
 |---|---|---|
 | New | Unpublished | The service is created |
-| Unpublished | Published | The service is published, and its model is Active |
+| Unpublished | Published | The Admin or a Moderator publishes the service. Its model is Active |
 | Published | Unpublished | The service is unpublished. New requests are blocked immediately |
 | Unpublished | Deleted | The service is deleted |
 
@@ -37,6 +37,7 @@ To publish or unpublish a service, click the publish or unpublish icon in the **
 | Condition | If it is not met |
 |---|---|
 | To publish: the model of the service is **Active** | The service cannot be published. Activate the model first |
+| For use after publication: the endpoint responds, and the mapped tier has a quota for the task type | The service is published, but requests fail or are blocked |
 | To delete: the service is **Unpublished** | The service cannot be deleted. Unpublish it first |
 | To delete a service of a tier that you plan to deactivate: the service is first [reassigned to another tier](../03-tier-management/edit-a-tier.md) | The service is deleted, but the tier cannot be deactivated |
 
@@ -50,7 +51,7 @@ The following flow applies to the deletion of a service.
 
 ## Procedure
 
-1. In the left navigation, under **Catalog**, click **Services** to open Services Management. Click the unpublish icon next to the service. In the confirmation dialog, click **Confirm** to unpublish the service.
+1. In the left navigation, under **Catalog**, click **Services** to open Services Management. If the service is **Published**, click the unpublish icon next to it, then click **Confirm** in the confirmation dialog. If it is already **Unpublished**, continue with step 2.
 2. Click the delete icon next to the service. In the confirmation dialog, click **Confirm**.
 
 > [!IMPORTANT]
@@ -73,7 +74,7 @@ The following flow applies to the deletion of a service.
 | | |
 |---|---|
 | **Outcome** | Publishing makes the service available for access. Unpublishing stops access. A deleted service is removed permanently. |
-| **Next** | Continue to [Edit a service](edit-a-service.md) to update its configuration. |
+| **Next** | After a deletion, return to the [Service registry](service-registry.md). To update an existing service, continue to [Edit a service](edit-a-service.md). |
 
 ---
 

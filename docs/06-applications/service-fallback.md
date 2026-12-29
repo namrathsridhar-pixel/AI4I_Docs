@@ -29,11 +29,11 @@ A service fallback keeps an application working when one of its services is unav
 | NMT | `indic-translate/v2`, published | No. The tier has only one published NMT service |
 | ASR | `speech-recogniser/1`, unpublished | No. The tier has no published ASR service |
 
-To make a fallback possible, the Admin [creates and publishes](../04-service-management/create-a-service.md) a second service of the same task type and maps it to the tier.
+To make a fallback possible, the Admin [creates and publishes](../04-service-management/create-a-service.md) enough services of the same task type and maps them to the tier. In this example, NMT needs one more published service and ASR needs two.
 
 ## How it works
 
-![How a fallback works. The application sends a request. AI4I Orchestrate sends it to the primary service. If that service responds, the application receives the response. If not, AI4I Orchestrate sends the request to the fallback service. If the fallback service also fails, the application receives an error.](../assets/flow-how-a-fallback-works.svg)
+![How a fallback works. The application sends a request to the primary service. If the response is successful, the application receives it. If the service times out, is unreachable or returns a server error, and a valid fallback is set, the request is sent to the fallback service. In all other cases, the application receives an error.](../assets/flow-how-a-fallback-works.svg)
 
 *Each column identifies who performs the action.*
 
@@ -41,7 +41,7 @@ No change is required in the application. It continues to call the primary servi
 
 ## Process flow
 
-![Set a service fallback. A fallback is possible only if the tier includes another published service of the same model task type. If it does, add a fallback, select the primary and fallback services, and save.](../assets/flow-set-a-fallback.svg)
+![Set a service fallback. A fallback is possible only if the tier includes another published service of the same model task type. If it does, add a fallback, select the primary and fallback services, and save. The dialog shows whether both services use the same model.](../assets/flow-set-a-fallback.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -78,6 +78,7 @@ No change is required in the application. It continues to call the primary servi
 ## Key points
 
 - Fallbacks are optional.
+- The fallbacks of an inactive application are not used until the application is active again.
 - A fallback does not guarantee that every request succeeds. The request fails if the fallback service is also unavailable.
 
 ## Troubleshooting
@@ -85,8 +86,9 @@ No change is required in the application. It continues to call the primary servi
 | Issue | Resolution |
 |---|---|
 | **Save changes** is disabled | Select both a primary and a fallback service for every fallback |
-| No service is listed, or the portal shows “No other service is available in this Tier” | The tier has only one published service for each task type. Ask the Admin to publish a second service of the same task type and map it to the tier |
-| A saved fallback is marked as unavailable | Its service is unpublished or no longer mapped to the tier. Select another service or click **Remove**, then click **Save changes** |
+| No service is listed, or the portal shows “No other service is available in this Tier” | The tier has fewer than two published services of the same task type. Ask the Admin to publish and map the missing services |
+| The services cannot be loaded | Click **Retry** |
+| A saved fallback is marked as unavailable | Its service is unpublished or no longer mapped to the tier. Select another service or click **Remove them**, then click **Save changes** |
 
 ## Outcome and next step
 

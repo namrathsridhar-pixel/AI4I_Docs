@@ -19,8 +19,14 @@ The Usage Dashboard reports platform usage, request performance and budget consu
 |---|---|---|
 | 1 | **Platform Overview** | Platform-wide indicators. Shown to the Admin and Usage Viewer |
 | 2 | Date range | Reporting period: Today, Yesterday, Last 7 Days, Last 30 Days or Custom Range |
-| 3 | **Institution** | Filters the data by institution. Shown to the Admin and Usage Viewer |
+| 3 | **Institution** | Select one institution, or **All Institutions** for the platform totals. Shown to the Admin and Usage Viewer |
 | 4 | Tabs | Detailed reports by institution, model, budget and application |
+
+## Set the reporting period
+
+Select a preset period, or click **Custom Range**, select a start and end date up to today, then click **Apply**. To remove the range, click **Clear custom range**. The dates are calendar days in India Standard Time (IST).
+
+**Last refreshed** shows when the data was loaded. Click **Refresh** to load it again.
 
 ## In this section
 
@@ -34,7 +40,7 @@ The Usage Dashboard reports platform usage, request performance and budget consu
 
 ## Drill-down paths
 
-Select a name in a table to open the next level of detail.
+On the **Budget** and **Applications** tabs, select a name in a table to open the next level of detail. On the **Model** tab, click the arrow (›) of an LLM row to see its tokens.
 
 ![How to drill down. Budget: institutions, one institution, one application, its API keys. Model: models, one model, its services and tokens. Applications: applications, one application, its API keys.](../assets/drill-usage.svg)
 

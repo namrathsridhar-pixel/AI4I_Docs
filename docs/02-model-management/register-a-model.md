@@ -20,7 +20,7 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 ## Procedure
 
 1. In the left navigation, under **Catalog**, click **Models** to open Model Management. Click **Create Model** to open the form.
-2. Under **Upload Model Definition**, find the template for the model type and click its **Sample JSON** button: the NLP template (ULCA spec) for NLP models, or the LLM template (OpenAI spec) for LLMs.
+2. Under **Upload Model Definition**, find the template for the model type and click its **Sample JSON** button. For a large language model, use the LLM template (OpenAI specification). For every other task type, use the NLP (natural language processing) template (ULCA specification). JSON is the structured text format of the file.
 3. Enter the required model information in the downloaded JSON file, then save the file. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. The platform checks the file against the required schema and shows an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
 4. Review the model details shown under **Review Model**, such as the model name, version and task type. Then click **Create Model**.
 
@@ -55,12 +55,17 @@ Register a model by completing a JSON template and uploading it. AI4I Orchestrat
 | Version | 1-20 characters, for example v1 or v2.0 |
 | Description | 25-1000 characters |
 | Task type | One of the [supported task types](../09-ai-ml-model-types/README.md) |
-| Domain, license, training data, submitter | Required. Allowed values are listed in the template |
+| Domain | Required. At least one value in the list |
+| License | Required. Allowed values are listed in the template |
+| Training data | Required. The `description` within `trainingDataset` must be completed |
+| Submitter | Required. The `name` within `submitter` must be completed |
 | Languages | Required for translation and transliteration. Optional for other task types |
 
 ## Key points
 
 - A registered model cannot be edited. To correct its details, register it again with a new version.
+- Keep the structure of the template. If the file includes the optional `adapterConfig` section, complete its `inputs` and `outputs`. If it includes the optional `schema` section, complete its `model_name`.
+- Only the Admin can create a tier or a service. A Moderator informs the Admin when the model is registered.
 
 ## Troubleshooting
 

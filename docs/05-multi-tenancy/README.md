@@ -13,7 +13,7 @@ One AI4I Orchestrate instance serves multiple organisations. Each organisation i
 
 ## Institution lifecycle
 
-![Institution status. A new institution is Pending Activation. It becomes Active when its contact sets a password. An active institution can be suspended or deactivated. A suspended or deactivated institution can be activated again.](../assets/state-institution.svg)
+![Institution status. A new institution is Pending Activation. It becomes Active when its contact sets a password. An active institution can be suspended or deactivated, and activated again. An institution that is deactivated while it is Pending Activation cannot be activated again.](../assets/state-institution.svg)
 
 ## In this section
 

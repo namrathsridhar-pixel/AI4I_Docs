@@ -16,7 +16,7 @@ An active tier can be edited. A quota change takes effect at the start of the ne
 | Change | Effective |
 |---|---|
 | Name or description | Immediately |
-| Rate limit | Immediately. If the field is cleared, the platform default applies |
+| Rate limit | Immediately. Whole number from 1 to 2,147,483,647 (about 2.1B). If the field is cleared, the platform default applies |
 | Quota | First day of the next month |
 
 ## Conditions
@@ -61,9 +61,9 @@ The Standard tier has a quota of 1M translation characters a month. On 10 Jan 20
 
 ## Key points
 
-- A scheduled change can be replaced or cancelled before its effective date. The most recent value applies.
+- To replace a scheduled change, repeat steps 2 and 3 with the new limit. To cancel it, click the name of the tier, find the task type under **Upcoming changes** and click **Cancel**. The current quota then stays in effect.
 - Institutions assigned to the tier are notified of the change according to the [notification settings](../12-alerts-and-notifications/alert-catalogue.md).
-- The edit screen lists the mapped services and assigned institutions. To move a service to another tier, click **Reassign Tier** next to it. To move an institution, click **Change Tier** next to it. Select the new tier, then click **Save Changes**.
+- The edit screen lists the mapped services and assigned institutions. To move a service, click **Reassign Tier** next to it. To move an institution, click **Change Tier** next to it. In the dialog, select a tier under **Move to tier** and click **Set target**. Then click **Save Changes** in the edit form. The move is not saved until you do.
 
 ## Troubleshooting
 

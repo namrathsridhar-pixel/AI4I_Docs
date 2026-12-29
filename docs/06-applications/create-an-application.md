@@ -21,7 +21,7 @@ Register an application so that it can receive API keys and a budget allocation.
 
 ## Process flow
 
-![Create an application: enter its name and an optional budget allocation, and create it. A service fallback can be configured only if the tier includes two published services of the same model task type. Otherwise, skip it.](../assets/flow-create-an-application.svg)
+![Create an application: enter its name and an optional budget allocation, and create it. If the tier includes two published services of the same model task type, a service fallback can be configured. Otherwise, click Skip for now. A budget is required before an API key can be created.](../assets/flow-create-an-application.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -50,7 +50,7 @@ Register an application so that it can receive API keys and a budget allocation.
 
 ## Key points
 
-- A budget allocation is required before an API key can be created for the application.
+- A budget allocation greater than 0% is required before an API key can be created for the application.
 - The Admin registers the adopter's own applications under *default organisation*.
 
 ## Troubleshooting
@@ -65,7 +65,7 @@ Register an application so that it can receive API keys and a budget allocation.
 | | |
 |---|---|
 | **Outcome** | The application is onboarded under the institution, with a budget allocation if one was entered. |
-| **Next** | Continue to [Create an API key](../07-api-key-management/create-an-api-key.md). |
+| **Next** | If a budget is allocated, continue to [Create an API key](../07-api-key-management/create-an-api-key.md). If not, [allocate a budget](edit-an-application.md) first. |
 
 ---
 

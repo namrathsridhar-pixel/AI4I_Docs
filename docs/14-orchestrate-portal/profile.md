@@ -9,7 +9,7 @@ The profile contains the account details of a user, the password settings and th
 | **Objective** | Update profile details, or delete an account. |
 | **Role** | All users with a personal account |
 | **Navigation** | Menu in the top-right corner, **Profile** |
-| **Prerequisites** | The user is signed in. |
+| **Prerequisites** | The user is signed in. To delete an account: the user is not an Admin and is not the only active Institution Admin. |
 
 ## Account details
 
@@ -17,35 +17,34 @@ The profile contains the account details of a user, the password settings and th
 
 *Illustrative screen with sample data.*
 
-Click **Edit** to update the full name, phone number or timezone, then click **Save**. The timezone determines the format of dates and times. The username and email address cannot be changed.
+Click **Edit** to update the full name, phone number or timezone, then click **Save**. The timezone determines the local time in which dates and times are shown. It does not affect the [Custom Range](../11-usage-dashboard/README.md#set-the-reporting-period) of the Usage Dashboard, which uses India Standard Time (IST). The username and email address cannot be changed.
 
 ## Process flow
 
 The following flow applies to the deletion of an account.
 
-![Delete an account: open Profile, click Delete Account, select each confirmation and confirm. A sole Institution Admin must assign the role to another user first.](../assets/flow-delete-your-account.svg)
+![Delete an account: open Profile, click Delete Account, select each confirmation and confirm. An Admin account, or the account of the only active Institution Admin, cannot be deleted.](../assets/flow-delete-your-account.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
 1. Open the menu in the top-right corner, then click **Profile**. On the **User Details** tab, scroll to **Delete Account** and click **Delete Account**.
-2. Read the confirmation and select each acknowledgement checkbox.
+2. Read the confirmation and select each acknowledgement checkbox only if you agree. The profile, sign-in credentials and activity history are permanently deleted. Access to all features and services ends. Some account data may be kept for audit and legal compliance.
 3. Click **Delete Account**.
 
 > [!NOTE]
-> An account can be deleted only if the institution has another active Institution Admin. If the user is the only Institution Admin, assign that role to another active user first.
+> An Institution Admin can delete their account only if the institution has another active Institution Admin. If there is no other, assign that role to another active user first. An Admin account cannot be deleted from this page.
 
 ## Key points
 
 - A deleted account cannot be restored. The email address can be registered again.
-- an Admin account cannot be deleted from this page.
 
 ## Troubleshooting
 
 | Issue | Resolution |
 |---|---|
-| The account cannot be deleted | The user is the only active Institution Admin. [Assign the role](../08-rbac/assign-roles.md) to another user first |
+| The account cannot be deleted | If the user is the only active Institution Admin, [assign the role](../08-rbac/assign-roles.md) to another user first. An Admin account cannot be deleted from this page |
 
 ## Outcome and next step
 

@@ -63,7 +63,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 
 | Issue | Resolution |
 |---|---|
-| The icons are disabled | The key is expired or revoked. Create a new key |
+| The icons are disabled | The key is not Active. If its institution is suspended, the key returns to Active when the Admin reactivates the institution. If the key is expired or revoked, create a new key |
 | An error is shown for the budget | The value is outside the **Allowed Range** shown in the dialog |
 
 ## Outcome and next step

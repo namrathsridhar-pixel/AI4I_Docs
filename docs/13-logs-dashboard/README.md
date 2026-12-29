@@ -13,9 +13,11 @@ The Logs Dashboard lists the requests processed by each service, with the comple
 
 ## Investigation process
 
+The following overview shows the complete investigation. The steps are described in [View and filter logs](view-and-filter-logs.md) and [View traces](view-traces.md).
+
 ![Investigate a request: set the time range, filter the list, open the request and read its trace. If the cause is not identified, refine the search.](../assets/flow-investigate-a-request.svg)
 
-*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
+*Each column identifies who performs the action.*
 
 ## In this section
 

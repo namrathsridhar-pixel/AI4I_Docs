@@ -13,7 +13,7 @@ An API key is a credential that an application uses to authenticate its requests
 
 ## API key lifecycle
 
-![API key status: a new key is Active. It becomes Inactive when it expires, or while its institution is suspended. It becomes Revoked when it is revoked or its institution is deactivated.](../assets/state-api-key.svg)
+![API key status: a new key is Active. It becomes Inactive when it expires, or while its institution is suspended. It returns to Active when the institution is activated. It becomes Revoked when it is revoked, or when its institution is deactivated, also from suspension.](../assets/state-api-key.svg)
 
 | Status | Definition |
 |---|---|
@@ -37,6 +37,8 @@ An API key is a credential that an application uses to authenticate its requests
 *Illustrative screen with sample data.*
 
 Search by key name, or filter by application, permission or status. Key values are masked.
+
+Select a key to view its details: application, permissions, budget, status, **Created At**, **Expires At** and **Last Used**. The key value stays masked.
 
 ## Key points
 

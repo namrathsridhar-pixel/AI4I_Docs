@@ -27,7 +27,7 @@ A service makes a registered model available to institutions. It connects the mo
 ## Key points
 
 - A model can have multiple services. Create one service for each machine on which the model is hosted.
-- Access to services is granted through the tier. An institution can use every published service mapped to its tier.
+- Access to services is granted through the tier. The tier determines which published services are available to an institution. To use a service, the institution also needs a quota for its task type, a current budget and an API key with permission.
 
 ---
 

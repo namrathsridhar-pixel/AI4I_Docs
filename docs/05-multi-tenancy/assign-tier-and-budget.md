@@ -17,7 +17,7 @@ An institution requires a tier and a budget before its applications can use any 
 |---|---|
 | The tier is **Active** | The tier is not listed |
 | The tier has at least one mapped service | The tier cannot be assigned. The portal shows “This Tier has no services mapped” |
-| At least one mapped service is published | The tier can be assigned, but applications have no service to use |
+| At least one mapped service is published, and the tier has a quota for its task type | The tier can be assigned, but applications have no service to use |
 | The **Budget Effective To** date is later than today and at least one day after the start date | An error is shown, and the tier is not assigned |
 
 ## Process flow
@@ -60,9 +60,9 @@ Click the **Manage Tier** icon next to the institution.
 
 ## Key points
 
-- The budget does not reset each month. It remains valid until its end date.
+- The budget does not reset each month. It applies from **Budget Effective From** to **Budget Effective To**. If the start date is in the future, send test requests only after that date.
 - After a tier change, only the services of the new tier are available. [Service fallbacks](../06-applications/service-fallback.md) that use other services are no longer used and must be replaced.
-- Quota usage is counted separately for each tier. After a tier change, usage starts from zero on the new tier. If the institution returns to its previous tier in the same month, the earlier count resumes.
+- Quota usage is counted separately for each tier. On a tier that the institution has not used this month, usage starts from zero. If the institution returns to its previous tier in the same month, the earlier count resumes.
 
 ## Troubleshooting
 

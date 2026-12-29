@@ -18,7 +18,7 @@ The service registry lists every service on the platform, with its task type, ti
 | # | Element | Description |
 |---|---|---|
 | 1 | **Search** | Finds a service by name |
-| 2 | **Status** and **Task Type** | Filter the list |
+| 2 | **Status**, **Task Type** and **Tier** | Filter the list |
 | 3 | **Columns** | Selects the columns to see: status, availability, Service ID, prices, creation date and publication date |
 | 4 | **Actions** | Edits, publishes, unpublishes or deletes a service |
 
@@ -34,7 +34,8 @@ Select a service to view its complete configuration.
 
 ## Key points
 
-Availability is informational. It does not change the status of the service.
+- Availability is informational. It does not change the status of the service.
+- To find out whether a [service fallback](../06-applications/service-fallback.md) is possible, filter by **Tier**, **Task Type** and the **Published** status. At least two services must be listed.
 
 ## Next step
 

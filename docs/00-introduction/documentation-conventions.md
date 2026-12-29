@@ -2,7 +2,7 @@
 
 # Documentation conventions
 
-Every page follows the same structure, and every flowchart uses the same notation.
+Every task page follows the same structure, and every flowchart uses the same notation. Reference pages describe screens, fields and rules, and do not always include a procedure.
 
 ## Page structure
 
@@ -32,7 +32,7 @@ Each step of the implementation path has its own colour. The flowcharts and scre
 
 ## Screens
 
-Screens are illustrations that use sample data. The numbers on a screen correspond to the rows in the table that follows it. All pages use the same sample institution, Department of Agriculture.
+Screens are illustrations that use sample data. Where a screen has numbers, they correspond to the rows of the table that follows it. The main sample institution is Department of Agriculture. Lists and comparisons also show other sample institutions.
 
 ## Number formats
 

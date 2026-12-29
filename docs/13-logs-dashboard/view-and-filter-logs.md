@@ -32,13 +32,13 @@ The request list can be searched and filtered by time, institution, task type, s
 | 3 | **Time range** | Last 1 hour, 24 hours, 7 days or 30 days, or a custom start and end time |
 | 4 | **Auto-refresh** | Loads new requests automatically |
 
-**Reset** clears all filters. Each column also has its own search field.
+**Reset** clears all filters. Most columns also have a search field under the heading. For Timestamp, Task Type and Institution, use the filters above the list. The Latency field searches only the rows on the current page.
 
 ## Columns
 
 | Shown by default | Available under **Columns** |
 |---|---|
-| Status, Timestamp, Task Type, URL, Institution | Status Code, Error, Model, Latency, Application, End User, Metadata, Method |
+| Status, Timestamp, Task Type, URL, Institution | Status Code, Error, Model, Latency, Application, API key, End User, Metadata, Method |
 
 ## Key points
 

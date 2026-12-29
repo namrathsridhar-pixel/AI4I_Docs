@@ -17,22 +17,22 @@ Define the scope, threshold values and recipients of each alert and notification
 |---|---|
 | For a monitoring alert: a recipient is selected | The alert is not sent. No recipient is selected by default |
 | For an item with Institution scope: the institution is subscribed | The institution does not receive the item |
-| The three threshold values of an alert are different from each other. For metering alerts, each value is between 1 and 99 | An error is shown, and the values are not applied |
+| The three threshold values of an alert are different from each other. Metering alerts: whole percentages from 1 to 99. Error rates: greater than 0, up to 100%. Latency: greater than 0 seconds. Error rates and latency can have decimals | An error is shown, and the values are not applied |
 | Email is configured for the deployment | No alert or notification is sent |
 
 ## Process flow
 
-![Configure notifications and usage alerts: set the scope, change the threshold values if required, select whether the Admin receives a copy, and submit.](../assets/flow-configure-metering-alerts.svg)
+![Configure notifications and usage alerts: set the scope, change the threshold values if required, select whether the Admin receives a copy, and submit. If an item changed to Institution scope, submit again in the confirmation dialog.](../assets/flow-configure-metering-alerts.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
 1. Open **Alerts & Notifications** and select the **Metering** tab. Select **Notifications Catalog** or **Alerts Catalog**.
-2. Set the **Scope** of each item to **Global** or **Institution**.
+2. Set the **Scope** to **Global** or **Institution** for each item whose scope can be changed. To find an item, use **Search by name** or the **Scope** filter.
 3. To change the threshold values of an alert, click the **Edit thresholds** icon. Enter the new values, then click **Apply**.
 4. Under **Recipient**, select **Admin** to receive a copy. This option applies to items with Global scope.
-5. Click **Submit**. If an item changed to Institution scope, click **Submit** again in the confirmation dialog.
+5. Click **Submit**. The number shows how many items were changed. If an item changed to Institution scope, review the confirmation dialog and click **Submit** again. To clear the changes instead of saving them, click **Discard changes**.
 
 ## Field reference
 
@@ -78,7 +78,7 @@ Define the scope, threshold values and recipients of each alert and notification
 | Issue | Resolution |
 |---|---|
 | Alerts are not received | For a monitoring alert, confirm that a recipient is selected. For an item with Institution scope, confirm that the institution is subscribed. Also confirm that email is configured for the deployment |
-| An error is shown for a threshold value | The value is a duplicate or outside the allowed range |
+| An error is shown for a threshold value | The value is a duplicate, or outside the range listed under [Conditions](#conditions) |
 
 ## Outcome and next step
 

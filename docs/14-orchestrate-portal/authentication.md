@@ -9,19 +9,20 @@ Users sign in with an email address and password, or with Google single sign-on 
 | **Objective** | Sign in to AI4I Orchestrate with the email address and password of an account, or with Google. |
 | **Role** | All users |
 | **Navigation** | Portal URL provided by the Admin or implementation team |
-| **Prerequisites** | The account is activated and its password is set. To create an account, see [Sign up](#sign-up). |
+| **Prerequisites** | The account is activated. An account with an email address and password also needs a password that is set. To create an account, see [Sign up](#sign-up). |
 
 ## Process flow
 
-![Sign in with email and password or Google. If the credentials are valid and the account and institution are active, the landing page for the role opens.](../assets/flow-sign-in.svg)
+![Sign in with email and password, or with Google. If the credentials are valid and the account and institution are active, the landing page for the role opens.](../assets/flow-sign-in.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
 1. Open the AI4I Orchestrate link. The implementation team shares it with the Admin, and the Admin shares it with each Institution Admin.
-2. On the sign-in page, enter the email address and password. If the account uses the same email address as a Google account, **Sign in with Google** is also available.
-3. Click **Sign In**.
+2. Sign in with one of the following methods:
+   - **Email and password:** enter the **Email** and **Password**, then click **Sign In**.
+   - **Google:** click **Sign in with Google** and select the Google account with the same email address. This method is available if it is enabled for the deployment.
 
 > [!NOTE]
 > The Usage Dashboard is the default home page of the Admin and Institution Admin. On a new deployment, it shows little or no data until institutions start using the platform.
@@ -39,6 +40,7 @@ Users sign in with an email address and password, or with Google single sign-on 
 | 3 | **Sign in with Google** | Single sign-on (SSO) with a Google account, if enabled for the deployment |
 | 4 | **Sign in as Guest** | Opens the [shared guest account](anonymous-access.md) |
 | 5 | **Sign Up** | Creates a new account |
+| 6 | **Remember me** | Keeps the user signed in after the browser is closed. Do not select it on a shared device |
 
 ## Sign up
 
@@ -46,7 +48,7 @@ Users sign in with an email address and password, or with Google single sign-on 
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-1. Open **Sign Up** and enter the full name, email address and password.
+1. Open **Sign Up**. Enter the full name, email address and password, then enter the password again in **Confirm Password**.
 2. Accept the Terms of Service and Privacy Policy and click **Sign Up**.
 3. Open the link in the verification email. The link is valid for 48 hours by default.
 
@@ -61,7 +63,7 @@ Open the menu in the top-right corner and click **Sign out**. This ends the user
 ## Key points
 
 - Concurrent sessions on multiple devices are allowed.
-- A session ends after a fixed duration, or when the browser is closed.
+- A session ends after a fixed duration. If **Remember me** is not selected, it also ends when the browser is closed. On a shared device, click **Sign out** when you finish.
 - If a Google account uses the same email address as an existing account, both methods open the same account.
 
 ## Troubleshooting
@@ -70,7 +72,7 @@ Open the menu in the top-right corner and click **Sign out**. This ends the user
 |---|---|
 | An error is shown at sign-in | Verify the credentials. If they are correct, the account or institution may be suspended. Contact the Admin or Institution Admin |
 | The email address is already registered | Sign in with the existing account, or reset the password |
-| The verification link has expired | On the page that opens, click **Resend verification email** |
+| The verification link has expired | On the page that opens, enter the registered **Email** and click **Resend verification email**. Use the link in the new email |
 
 ## Outcome and next step
 

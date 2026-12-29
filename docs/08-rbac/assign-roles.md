@@ -23,12 +23,14 @@ A role is assigned when a user is added and can be changed later.
 
 | Condition | If it is not met |
 |---|---|
-| Another Institution Admin stays active in the institution | The change is not allowed. Assign the role to another user first |
+| To remove the Institution Admin role from a user: another Institution Admin is active | The change is not allowed. Assign the role to another user first |
+| To remove the Institution Admin role from a user: the user is not the primary contact | The change is not allowed. The Admin clicks **Change contact** in the [institution details](../05-multi-tenancy/view-and-edit-institutions.md#editable-details) and selects another Institution Admin first |
+| To remove the Admin role from a user: another Admin is active | The change is not allowed. Assign the role to another user of the adopter organisation first |
 | The user belongs to the organisation for which the role is available | The role is not listed. See the table above |
 
 ## Process flow
 
-![Change a user role: edit the user, select the new role and save. The change is not allowed if the institution would have no active Institution Admin.](../assets/flow-change-a-role.svg)
+![Change a user role: edit the user, select the new role and save. To remove the Institution Admin role, another Institution Admin must be active and the user must not be the primary contact.](../assets/flow-change-a-role.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -60,7 +62,7 @@ For users of the adopter organisation, the Admin can also open **Profile > Roles
 
 | Issue | Resolution |
 |---|---|
-| The change is not allowed | The institution would have no active Institution Admin. Assign the role to another user first |
+| The change is not allowed | The user is the only active administrator, or the primary contact of the institution. See [Conditions](#conditions) |
 | The user is not listed under **Profile > Roles** | The list contains only users of the adopter organisation. For other users, open the **Users** tab of their institution |
 
 ## Outcome and next step

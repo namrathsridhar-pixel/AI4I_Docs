@@ -33,12 +33,13 @@ The **Model** tab reports the usage and success rate of each model and service.
 | 2 | **Model Consumption** | The 5 or 10 models with the highest request volume |
 | 3 | **Model Consumption Drill Down** | Requests, success rate and units consumed for each model and service |
 
-An Institution Admin also sees **Total Models** and **Active Models**.
+An Institution Admin also sees two totals. **Total Models** counts the registered model versions, including deprecated versions. **Active Models** counts the model versions with requests in the selected period.
 
 ## Key points
 
 - Consumption is shown in the native unit of the task type, such as tokens or characters.
-- Expand an LLM row to see input, cached input and output tokens.
+- Expand an LLM row to see its input and output tokens. Cached input tokens are shown if there are any.
+- **Successful** and **Failed** show the percentage of requests with each result.
 - Use the **Task Type** filter to limit the table to specific task types.
 
 ## Outcome and next step

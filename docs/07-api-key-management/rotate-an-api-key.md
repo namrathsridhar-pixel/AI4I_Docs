@@ -39,7 +39,7 @@ The new key keeps the application, budget, permissions and expiry date of the pr
 4. Update the application to use the new key before the grace period ends.
 
 > [!IMPORTANT]
-> Update your applications to use the new key before the grace period ends. Revoking the key during the grace period stops both the old and the new key immediately.
+> Update your applications to use the new key before the grace period ends. **Revoke API Key** stops both the old and the new key immediately. To stop only the old key, use **Revoke old key**.
 
 ## Field reference
 
@@ -51,14 +51,14 @@ During the grace period, expand the key in the list to see the new and the old k
 
 | Action | Result |
 |---|---|
-| **Extend grace period** | Extends the validity of the old key by 24 hours, 48 hours, 7 days or a custom duration |
-| **Revoke old key** | Stops only the old key |
-| **Revoke API key** | Stops **both** the old and the new key immediately |
+| **Extend grace period** | Extends the validity of the old key. Select 24 hours, 48 hours, 7 days or a custom end time, then click **Extend grace period** to confirm |
+| **Revoke old key** | Stops only the old key. Click **Revoke Old Key** to confirm. The new key keeps working |
+| **Revoke API key** | Stops **both** the old and the new key immediately. Click **Revoke API Key** to confirm |
 
 ## Key points
 
-- The grace period cannot extend beyond the expiry date of the key.
-- Institution Admins receive an email reminder 10, 5 and 1 days before the old key expires.
+- The grace period cannot extend beyond the expiry date of the key. If more time is required, create a new key before that date.
+- Institution Admins receive an email reminder 10, 5 and 1 days before the old key stops. With a grace period shorter than 10 days, only the remaining reminders are sent.
 
 ## Troubleshooting
 

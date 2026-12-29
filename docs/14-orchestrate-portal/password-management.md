@@ -13,15 +13,15 @@ Users with an email and password account can reset a forgotten password or chang
 
 ## Process flow
 
-![Reset a forgotten password: request a link, open it and save a new password. The link must be used within 30 minutes.](../assets/flow-reset-a-password.svg)
+![Reset a forgotten password: request a link, open it within 30 minutes and save a new password. If the link has expired, request a new one.](../assets/flow-reset-a-password.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
 1. Click **Forgot Password?** on the sign-in page. Enter the email address, then click **Send Reset Link**.
-2. Open the link in the email.
-3. Enter the new password and enter it again to confirm it. Then click **Reset Password**.
+2. Open the link in the email. If the link has expired, repeat step 1 and use the link in the new email.
+3. Enter the **New Password** and enter it again in **Confirm Password**. Then click **Reset Password**.
 
 ## Password requirements
 

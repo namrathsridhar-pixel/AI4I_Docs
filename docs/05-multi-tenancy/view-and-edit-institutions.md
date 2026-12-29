@@ -11,7 +11,7 @@ The Admin has access to all institutions. An Institution Admin has view-only acc
 
 ## Admin view
 
-![Institution Management. A list of institutions with contact, email, status, tier, onboarding date and actions.](../assets/screen-institution-list.svg)
+![Institution Management. A list of institutions with contact, email, status, tier and actions.](../assets/screen-institution-list.svg)
 
 *Illustrative screen with sample data.*
 
@@ -31,7 +31,7 @@ Select an institution to open its **Overview**, **Users** and **Applications** t
 
 *Illustrative screen with sample data.*
 
-The **My Institution** tab shows the contact, tier, budget, rate limit and monthly quotas. To request a different tier or a larger budget, contact the Admin.
+The **My Institution** tab shows the institution ID, status, contact name, email address, phone number and creation date, and the tier, budget, budget period, rate limit and monthly quotas. To request a different tier or a larger budget, contact the Admin.
 
 ## Editable details
 
@@ -46,7 +46,7 @@ Click **Save Changes** to save the details.
 ## Key points
 
 - Email addresses are partially masked in the list.
-- Institutions cannot be deleted. To end access permanently, [deactivate](institution-status.md) the institution.
+- Institutions cannot be deleted. To end access, [deactivate](institution-status.md) the institution. This permanently revokes its API keys. An institution that was active before can be reactivated later, and new API keys must then be created.
 
 ## Next step
 

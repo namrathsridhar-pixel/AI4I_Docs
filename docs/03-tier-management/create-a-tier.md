@@ -34,7 +34,7 @@ Tiers allow the adopter to share its infrastructure fairly. Each tier gives an i
 |---|---|---|---|
 | 1 | **Tier Name** | Yes | 2-100 characters. Must be unique |
 | 2 | **Description** | No | Intended audience of the tier |
-| 3 | **Rate Limit (per minute)** | No | Maximum number of requests per minute (RPM). If empty, the platform default applies |
+| 3 | **Rate Limit (per minute)** | No | Maximum number of requests per minute (RPM). Whole number from 1 to 2,147,483,647 (about 2.1B). If empty, the platform default applies |
 | 4 | **Model Task Type** | Yes, at least one | Each task type can be added once |
 | 5 | **Unit** | Automatic | Determined by the task type, for example tokens for LLM |
 | 6 | **Limit** | Yes | Monthly quota. Whole number from 1 to 100,000,000,000 (100B) |

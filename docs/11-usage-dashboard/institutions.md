@@ -15,8 +15,8 @@ The **Institution** tab reports request volume, success rate and quota usage.
 
 1. Use the date range to set the period: **Today**, **Yesterday**, **Last 7 Days**, **Last 30 Days** or **Custom Range**.
 2. Click the **Institution** tab to review **Total Requests**, **Successful Requests**, **Failed Requests** and **Average Requests per Second**.
-3. In **Usage Concentration**, review the institutions ranked by request volume. This shows which institutions account for the most usage. Switch between **Top 10** and **Top 25** to change how many are shown.
-4. To review a single institution, select it in the **Institution** filter.
+3. **Admin and Usage Viewer:** In **Usage Concentration**, review the institutions ranked by request volume. This shows which institutions account for the most usage. Switch between **Top 10** and **Top 25** to change how many are shown. To review a single institution, select it in the **Institution** filter.
+4. **Institution Admin:** Review **Fallback Requests** and their result, then the use of each quota in **Monthly Quota Utilisation**. Only the data of your own institution is shown.
 
 ## Adopter view
 

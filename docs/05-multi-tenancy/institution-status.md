@@ -22,7 +22,7 @@ The status of an institution determines whether its users can sign in and whethe
 
 ## Status transitions
 
-![Institution status. A new institution is Pending Activation. It becomes Active when its contact sets a password. An active institution can be suspended or deactivated. A suspended or deactivated institution can be activated again.](../assets/state-institution.svg)
+![Institution status. A new institution is Pending Activation. It becomes Active when its contact sets a password. An active institution can be suspended or deactivated, and activated again. An institution that is deactivated while it is Pending Activation cannot be activated again.](../assets/state-institution.svg)
 
 | From | To | Condition |
 |---|---|---|
@@ -30,7 +30,7 @@ The status of an institution determines whether its users can sign in and whethe
 | Pending Activation | Active | The contact sets a password. If email is not configured, the Admin [activates the institution](onboard-an-institution.md#procedure) |
 | Active | Suspended | The Admin suspends the institution |
 | Active, Suspended or Pending Activation | Deactivated | The Admin deactivates the institution |
-| Suspended or Deactivated | Active | The Admin activates the institution |
+| Suspended or Deactivated | Active | The Admin activates the institution. Not possible if the institution was deactivated while it was Pending Activation |
 
 ## Conditions
 
@@ -38,6 +38,7 @@ The status of an institution determines whether its users can sign in and whethe
 |---|---|
 | To suspend: the institution is **Active** | **Suspend** is not available |
 | To deactivate: a reason is selected | The **Deactivate** button is disabled |
+| To deactivate an institution in **Pending Activation**: it is no longer required | **Activate** is not available afterwards. To continue the setup instead, [correct the email address or send a new link](onboard-an-institution.md#troubleshooting) |
 | The institution is not the default organisation | The default organisation cannot be suspended or deactivated |
 
 ## Process flow
@@ -51,7 +52,7 @@ The status of an institution determines whether its users can sign in and whethe
 1. In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Find the institution and open its **Actions** dropdown.
 2. To suspend the institution, click **Suspend**. In the confirmation dialog, select a reason if needed, then click **Suspend**. The reason is optional. To deactivate the institution, click **Deactivate**, select a **Reason**, then click **Deactivate**. A reason is required before you can deactivate the institution.
 
-To reactivate the institution, open its **Actions** dropdown and click **Activate**. In the confirmation dialog, click **Activate**.
+To reactivate the institution, open its **Actions** dropdown and click **Activate**. In the confirmation dialog, enter a **Reason** if the field is shown, then click **Activate**.
 
 > [!IMPORTANT]
 > **Suspending** an institution immediately makes its API keys Inactive and blocks requests from its applications. Its Institution Admin and users can no longer sign in to the portal. On reactivation, these keys automatically return to Active. Keys that were revoked are not restored.
@@ -74,6 +75,7 @@ To reactivate the institution, open its **Actions** dropdown and click **Activat
 | Issue | Resolution |
 |---|---|
 | The **Deactivate** button is disabled | Select a reason |
+| **Activate** is not available for a deactivated institution | The institution was deactivated before it was activated for the first time. This cannot be reversed in the portal |
 | Applications cannot connect after activation | If the institution was deactivated, its previous keys are revoked. [Create new API keys](../07-api-key-management/create-an-api-key.md) |
 
 ## Outcome and next step

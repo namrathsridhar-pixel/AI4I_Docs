@@ -14,7 +14,7 @@ A trace records the complete processing of a request. Each processing stage is a
 ## Procedure
 
 1. In the Logs Dashboard, click a request to open its trace details.
-2. Review the **Trace ID**, service, institution and environment.
+2. Review the **Trace ID**, service, institution and environment. The environment is the deployment that processed the request.
 3. Review each span: its timestamp, duration, status and attributes.
 4. Under **Span attributes**, the *request* section describes the API call: its status code, method, URL, total time, service, task type, tier and status. The *model* section describes what handled the request: the model and service used, and `is_fallback`, which shows whether a fallback service served the request.
 
@@ -41,14 +41,16 @@ A trace records the complete processing of a request. Each processing stage is a
 
 ## Key points
 
-In the example above, the request was completed in 247 ms, of which the model accounted for 192 ms. The request was processed by a fallback service.
+- In the example above, the request was completed in 247 ms, of which the model accounted for 192 ms. The spans overlap, so their durations are not added together. The request was processed by a fallback service.
+- A dash (—) under **Status** indicates that the span does not report a status.
+- The example shows a selection of the attributes. A trace contains more, such as the method and URL.
 
 ## Outcome and next step
 
 | | |
 |---|---|
 | **Outcome** | The request can be traced, and its timing reviewed, when an application issue is investigated. |
-| **Next** | If a service fails repeatedly, review it in the [Service registry](../04-service-management/service-registry.md) or configure a [Service fallback](../06-applications/service-fallback.md). |
+| **Next** | If a service fails repeatedly, the Admin or a Moderator reviews it in the [Service registry](../04-service-management/service-registry.md). The Admin or Institution Admin can configure a [Service fallback](../06-applications/service-fallback.md). |
 
 ---
 

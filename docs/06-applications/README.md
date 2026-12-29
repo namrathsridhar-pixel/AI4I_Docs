@@ -39,6 +39,8 @@ The total allocation to applications cannot exceed 100% of the institution's bud
 
 Search by name or domain. Select an application to view its details, budget, active API keys and fallbacks.
 
+**No ceiling** indicates that no budget is allocated to the application. Click the **Edit budget** icon and allocate a budget before you create an API key for it.
+
 ## Key points
 
 The Admin manages the adopter's own applications under *default organisation*.

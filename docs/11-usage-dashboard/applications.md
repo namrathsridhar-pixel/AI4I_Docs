@@ -14,7 +14,7 @@ The **Applications** tab reports the activity, request health and fallback usage
 ## Procedure
 
 1. Click the **Applications** tab. **Total Applications** shows how many applications are registered, and **Active Applications** shows how many made requests in the selected period.
-2. Review **Applications with Requests**, which shows how many applications made at least one request on each day.
+2. Review **Applications with Requests**, which shows how many applications made at least one request. For one day, each bar is one hour. For up to 31 days, each bar is one day. For a longer period, each bar is one week. The last bar can cover only a part of its period.
 3. Scroll down to **Applications** to see the institution, total requests, percentage of all requests and request health of each application. Use the search box or the **All Applications** filter to narrow the list.
 4. Click an application to see its **Request Performance** and **API Key Performance**.
 
@@ -27,7 +27,7 @@ The **Applications** tab reports the activity, request health and fallback usage
 | # | Element | Definition |
 |---|---|---|
 | 1 | Summary metrics | Registered applications, and applications with at least one request in the selected period |
-| 2 | **Applications with Requests** | Number of active applications for each day |
+| 2 | **Applications with Requests** | Number of applications with at least one request, by hour, day or week |
 | 3 | **Applications** | Requests, request health and fallback rate for each application |
 
 **Top Applications by Requests** lists the 5 or 10 applications with the highest request volume.
@@ -38,20 +38,20 @@ Select an application to see the following reports.
 
 | Report | Content |
 |---|---|
-| **Request Performance** | Total, successful and fallback requests, and active API keys |
-| **API Key Performance** | Requests, request health and budget status for each API key |
+| **Request Performance** | Total, successful and fallback requests, and **Active API Keys**: the current keys with at least one request in the selected period |
+| **API Key Performance** | Requests, request health and budget status for each API key. Use **Search API Keys**, **Request Activity** or **Budget Status** to narrow the list. The budget status is based on the total spend, not on the selected period |
 
 ## Key points
 
 - Filter the table by applications with requests, without requests, or with failed requests only.
-- A high fallback rate indicates that the primary service is frequently unavailable. Review its availability in the [Service registry](../04-service-management/service-registry.md).
+- A high fallback rate indicates that the primary service is frequently unavailable. The Admin or a Moderator can review its availability in the [Service registry](../04-service-management/service-registry.md).
 
 ## Outcome and next step
 
 | | |
 |---|---|
 | **Outcome** | The performance of each application and its API keys can be reviewed. |
-| **Next** | Continue to the [Logs Dashboard](../13-logs-dashboard/README.md) to investigate failed requests. |
+| **Next** | Admin and Institution Admin: continue to the [Logs Dashboard](../13-logs-dashboard/README.md) to investigate failed requests. Usage Viewer: give the Admin the names of the institution and application, and the time period. |
 
 ---
 

@@ -17,19 +17,20 @@ Add users to an institution and assign the role that each user requires.
 |---|---|
 | To add a user: the institution is **Active** | The user cannot be added. Activate the institution first |
 | The email address is not used by any other user on the platform | An error is shown. Enter another email address |
+| Email is configured for the deployment | No activation email is sent. The Admin activates the account and shares the credentials directly |
 | To suspend, delete or change the role of an Institution Admin: another Institution Admin is active | The action is not allowed. Assign the role to another user first |
 | The Institution Admin is not the primary contact of the institution | The action is not allowed. The Admin must use **Change contact** first |
 
 ## Process flow
 
-![Add a user: the Admin or Institution Admin enters the details, the new user receives an email, sets a password and becomes Active.](../assets/flow-add-a-user.svg)
+![Add a user. The Admin or Institution Admin enters the details. If email is configured, the new user sets a password from the activation email. If not, the Admin activates the account and shares the credentials. The user is then Active.](../assets/flow-add-a-user.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
 1. Open the **Users** tab of the institution, then click **Add User**.
-2. Enter the **Email** and **Full Name** of the user, and select their **Role**. Add a **Phone Number** if available. Select the checkbox to agree to the Terms of Service and Privacy Policy, then click **Add User**. The user appears with **Pending Activation** status.
+2. Enter the **Email** and **Full Name** of the user, and select their **Role**. Add a **Phone Number** if available. Confirm that the user has accepted the Terms of Service and Privacy Policy through the agreed process of your organisation. Then select the agreement checkbox and click **Add User**. The user appears with **Pending Activation** status.
 3. The new user opens the activation email, clicks **Set Your Password**, enters and confirms a password, then clicks **Set Password**.
 
 > [!NOTE]
@@ -47,7 +48,7 @@ Add users to an institution and assign the role that each user requires.
 | # | Field | Required | Requirement |
 |---|---|---|---|
 | 1 | **Email** | Yes | Must be unique across the platform. Cannot be changed after creation |
-| 2 | **Full Name** | Yes | 2-80 characters |
+| 2 | **Full Name** | Yes | 2-80 characters: letters, spaces, hyphens and apostrophes |
 | 3 | **Role** | Yes | **User**: explores available models. **Institution Admin**: has administrative access to the institution |
 | 4 | **Phone Number** | No | Include the country code |
 | 5 | **Terms of Service and Privacy Policy** | Yes | Select only after the user has accepted both documents |
@@ -67,7 +68,7 @@ Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign
 | To | Do this |
 |---|---|
 | Find a user | Use the search box and the **Status** and **Role** filters |
-| Update a user | Click the edit icon next to the user. Update the **Username**, **Full Name**, **Role** or **Phone Number**, then click **Save Changes**. The email address cannot be changed |
+| Update a user | Click the edit icon next to the user. Update the **Username**, **Full Name**, **Role** or **Phone Number**, then click **Save Changes**. The username has 3-100 characters. The email address cannot be changed |
 | Suspend a user | Click the dropdown arrow next to the user, then click **Suspend**. In the **Change user status** dialog, check that the new status is **Suspended**, then click **Update** |
 | Restore a suspended user's access | Click the dropdown arrow next to the user, then click **Activate**. In the **Change user status** dialog, check that the new status is **Active**, then click **Update** |
 | Delete a user | Click the dropdown arrow next to the user, then click the delete icon. In the **Delete user** dialog, click **Delete** |
