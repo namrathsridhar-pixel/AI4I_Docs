@@ -4,11 +4,11 @@
 
 AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as a reliable, shared and governed service. It sits between AI models and AI-powered applications, and supports both LLM (large language) and NLP (language, speech and image) models. Institutions use AI in a controlled and accountable way, with centralised governance, operational visibility and consumption oversight across all institutions and applications.
 
-| Who | What changes |
-|---|---|
-| **Model providers** | Publish once |
-| **Applications** | Integrate once |
-| **Nation or organisation** | Governs AI through one common operational layer |
+| | Without AI4I Orchestrate | With AI4I Orchestrate |
+|---|---|---|
+| **Model provider** | Gives access to its model separately to each institution or application | The model is registered and published as a service one time. Every institution whose tier includes the service can use it |
+| **Application** | Needs a separate integration and separate credentials for each model provider | Connects to one API with one API key. To use another model of the same task type, it changes only the Service ID |
+| **Nation or organisation** | Cannot see in one place who uses AI, how much is used and what it costs | Decides which services each institution can use, sets its limits and budget, and tracks usage and spend in one dashboard |
 
 ## Where AI4I Orchestrate sits
 
