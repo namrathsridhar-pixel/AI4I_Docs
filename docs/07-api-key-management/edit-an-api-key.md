@@ -2,59 +2,59 @@
 
 # Edit an API key
 
-Change a key's name, permissions or budget. The application keeps using the same key, so nothing changes on its side.
+Update the name, permissions or budget of an API key. The key value does not change, and no update is required in the application.
 
 | | |
 |---|---|
-| **Who** | Institution Admin, Adopter Admin |
-| **Where** | **Manage > API Keys**, in the **Actions** column |
-| **Before you start** | The key is Active |
-| **Result** | The change applies, and the key keeps working |
+| **Role** | Institution Admin, Adopter Admin |
+| **Navigation** | **Manage > API Keys**, **Actions** column |
+| **Prerequisites** | The key is Active |
+| **Outcome** | The updated settings are in effect |
 
-## Flow
+## Process flow
 
-![Edit an API key: find the key, choose the right action, make the change and save it. The application keeps using the same key.](../assets/flow-edit-an-api-key.svg)
+![Edit an API key: locate the key, select the required action, update the values and save. The key value does not change.](../assets/flow-edit-an-api-key.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Find the key in **Manage > API Keys**.
-2. Click **Update key** for its name or permissions, **Edit budget** for its budget, or **Bulk Update Budgets** for several keys.
-3. Make the change and save it.
+1. Locate the key in **Manage > API Keys**.
+2. Select the action: **Update key** for the name or permissions, **Edit budget** for its budget, or **Bulk Update Budgets** for several keys.
+3. Update the values and save.
 
-## Fields
+## Field reference
 
-| To change | Use | Rule |
+| Setting | Action | Validation rule |
 |---|---|---|
-| Name or permissions | **Update key** | Keep at least one permission |
-| The budget of one key | **Edit budget** | Not below what the key has already spent |
-| The budgets of several keys | **Bulk Update Budgets** | For the active keys of one application |
-| Application or expiry | Cannot be changed | Create a new key |
+| Name or permissions | **Update key** | At least one permission is required |
+| Budget of one key | **Edit budget** | Cannot be lower than the amount already spent |
+| Budgets of several keys | **Bulk Update Budgets** | Active keys of one application |
+| Application or expiry | Not editable | Create a new key |
 
 **Bulk Update Budgets**
 
 ![The Bulk Update Budgets dialog lists the keys of one application with their allocated, consumed and remaining budget, and a field for each new percentage.](../assets/screen-bulk-budgets.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-Select the application, then change the percentage under **Allocation** for each key you need. The amount updates as you type. Click **Save All Changes** when you are done.
+Select the application and enter the new percentage under **Allocation** for each key. The amount is calculated automatically. Click **Save All Changes** to apply the update.
 
-## Good to know
+## Key points
 
-- Only the keys you change are saved. The others keep their budgets.
-- The total does not have to reach 100%.
+- Only the keys that are changed are saved.
+- The total allocation can be lower than 100%.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The actions are disabled | The key is expired or revoked. Create a new one |
-| The budget is refused | It is outside the **Allowed range** shown in the dialog |
+| The actions are disabled | The key is expired or revoked. Create a new key |
+| The budget is rejected | The value is outside the **Allowed range** displayed in the dialog |
 
-## Next
+## Next step
 
-[Rotate the key](rotate-an-api-key.md) on a regular schedule to keep it safe.
+[Rotate the key](rotate-an-api-key.md) on a regular schedule.
 
 ---
 

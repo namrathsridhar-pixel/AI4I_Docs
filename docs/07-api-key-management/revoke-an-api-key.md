@@ -2,49 +2,49 @@
 
 # Revoke an API key
 
-Revoking stops a key at once and for good. Use it when access must end now.
+Revocation invalidates an API key immediately and permanently. Use it when access must be terminated without delay.
 
 | | |
 |---|---|
-| **Who** | Institution Admin, Adopter Admin |
-| **Where** | **Manage > API Keys**, then the **Revoke key** icon |
-| **Before you start** | You are sure that the application no longer needs this key |
-| **Result** | Requests with the key fail, and its unused budget returns to the application |
+| **Role** | Institution Admin, Adopter Admin |
+| **Navigation** | **Manage > API Keys**, **Revoke key** icon |
+| **Prerequisites** | The application no longer requires the key |
+| **Outcome** | Requests that use the key are rejected, and its unused budget is returned to the application |
 
-## Flow
+## Process flow
 
-![Revoke an API key: click Revoke key, review its budget and confirm. The key stops at once and the unused budget returns to the application.](../assets/flow-revoke-an-api-key.svg)
+![Revoke an API key: click Revoke key, review its budget and confirm. The key is rejected immediately and the unused budget is returned to the application.](../assets/flow-revoke-an-api-key.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Click the **Revoke key** icon next to the key.
 2. Review **Total Allocated**, **Already Consumed** and **Unused**.
 3. Click **Revoke API Key**.
 
-## Fields
+## Field reference
 
 ![The Revoke dialog shows the total allocated, already consumed and unused budget before you confirm.](../assets/screen-revoke-key.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-## Good to know
+## Key points
 
-- A revoked key cannot be brought back.
-- If the key is in a grace period, both the old and the new key stop.
-- When an institution is deactivated, all its keys are revoked automatically.
+- Revocation is irreversible.
+- If a grace period is in progress, both the old and the new key are revoked.
+- Deactivating an institution automatically revokes all its keys.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The application still needs access | [Create a new key](create-an-api-key.md) and update the application |
-| You only want to replace the key | [Rotate it](rotate-an-api-key.md) instead, so the application does not stop |
+| The application still requires access | [Create a new key](create-an-api-key.md) and update the application |
+| The key must be replaced without interruption | [Rotate the key](rotate-an-api-key.md) instead |
 
-## Next
+## Next step
 
-[Create a new key](create-an-api-key.md), or go back to [API Key Management](README.md).
+[Create a new key](create-an-api-key.md), or return to [API Key Management](README.md).
 
 ---
 

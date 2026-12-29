@@ -2,43 +2,43 @@
 
 # Service registry
 
-The service registry lists every service on the platform, with its status and price.
+The service registry lists every service on the platform, with its task type, tiers, status and price.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin, Moderator |
-| **Where** | **Catalog > Services** |
+| **Role** | Adopter Admin, Moderator |
+| **Navigation** | **Catalog > Services** |
 
-## On screen
+## Screen reference
 
 ![Services Management, the service registry. A list of services with their task type, tiers, status, availability and actions.](../assets/screen-service-list.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | **Search** | Finds a service by name |
-| 2 | **Status** and **Task Type** | Narrow the list |
-| 3 | **Columns** | Chooses which columns are shown, such as status, availability, Service ID, prices and publish date |
-| 4 | **Actions** | Edit, publish or unpublish, and delete |
+| 1 | **Search** | Locates a service by name |
+| 2 | **Status** and **Task Type** | Filter the list |
+| 3 | **Columns** | Selects the columns to display: status, availability, Service ID, prices, creation date and publication date |
+| 4 | **Actions** | Edits, publishes, unpublishes or deletes a service |
 
-Click a service to see its full configuration.
+Select a service to view its complete configuration.
 
 ## Availability
 
-| Shows | Meaning |
+| Value | Definition |
 |---|---|
-| **Online** | The model's endpoint is responding |
-| **Offline** | The model's endpoint is not responding |
-| A dash | Your deployment does not monitor this endpoint |
+| **Online** | The endpoint is responding |
+| **Offline** | The endpoint is not responding |
+| — | The endpoint is not monitored in this deployment |
 
-## Good to know
+## Key points
 
-Availability is for information. It does not publish or unpublish a service.
+Availability is informational. It does not change the status of the service.
 
-## Next
+## Next step
 
-[Change a service's status](service-status.md) or [edit a service](edit-a-service.md).
+[Change the service status](service-status.md) or [edit the service](edit-a-service.md).
 
 ---
 

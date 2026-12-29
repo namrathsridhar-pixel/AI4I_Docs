@@ -1,0 +1,59 @@
+[Home](../../README.md) › [Introduction](README.md) › Documentation conventions
+
+# Documentation conventions
+
+Every page follows the same structure, and every flowchart uses the same notation.
+
+## Page structure
+
+| Element | Content |
+|---|---|
+| **Role** | The role authorised to perform the task |
+| **Navigation** | The menu path, for example **Catalog > Models** |
+| **Prerequisites** | The conditions that must be met before you start |
+| **Outcome** | The result of the completed task |
+| **Process flow** | A flowchart of the task, including validation and exceptions |
+| **Procedure** | The numbered steps |
+| **Field reference** | Each field, whether it is required, and its validation rule |
+| **Troubleshooting** | Common issues and their resolution |
+
+## Flowchart notation
+
+![Flowchart legend. White with a number: user action. Yellow: decision or validation. Green: successful outcome. Orange: action required. Red: error or irreversible outcome. Grey: pending or inactive. White: platform action. Navy: start or next task.](../assets/pic-legend.svg)
+
+Each column identifies who performs the action. The numbers correspond to the steps of the procedure.
+
+## Colour coding
+
+![Implementation path, step 3 of 6: Configure the AI service catalogue.](../assets/strip-3.svg)
+
+Each step of the implementation path has its own colour. The flowcharts and screens of a section use the colour of its step. The strip at the top of a section shows the current step.
+
+## Screens
+
+Screens are illustrations that use sample data. The numbers on a screen correspond to the rows in the table that follows it. All pages use the same sample institution, Department of Agriculture.
+
+## Number formats
+
+| Value | Format | Example |
+|---|---|---|
+| **Usage** | K (thousand), M (million), B (billion), followed by the unit | 6.2M of 10M tokens |
+| **Requests** | Full number with separators | 48,200 |
+| **Amounts of ₹1 lakh or more** | L (lakh = 100,000) and Cr (crore = 10,000,000) | ₹10L, ₹2.4Cr |
+| **Amounts below ₹1 lakh** | Full number with separators | ₹80,000 |
+| **Percentages** | One decimal place at most | 98.4% |
+| **Dates and times** | Day, month, year and 24-hour time | 15 Jan 2027, 09:58 |
+
+Input fields accept full numbers only. For example, enter `10000000` for 10M.
+
+## Key points
+
+Values described as *default* are configurable for each deployment. Confirm the values that apply to your deployment with the implementation team.
+
+## Next step
+
+Return to the [Introduction](README.md).
+
+---
+
+← [Key terms](key-terms.md) &nbsp;|&nbsp; [Model Hosting](../01-model-hosting/README.md) →

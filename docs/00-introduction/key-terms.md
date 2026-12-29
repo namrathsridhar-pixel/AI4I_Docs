@@ -2,61 +2,62 @@
 
 # Key terms
 
-Short definitions of the words used across this documentation.
+Definitions of the terms used throughout this documentation.
 
-## People and organisations
+## Organisations
 
-| Term | Meaning |
+| Term | Definition |
 |---|---|
-| **Adopter** | The organisation that runs AI4I Orchestrate. It hosts models and onboards institutions |
-| **Institution** | An organisation onboarded by the adopter to use its models. Also called a tenant |
-| **Default institution** | The adopter's own space on the platform. The portal shows it as *default organisation* |
+| **Adopter** | The organisation that deploys and governs an AI4I Orchestrate instance. It hosts models and onboards institutions |
+| **Institution** | An organisation onboarded by the adopter to use its hosted models. Also referred to as a tenant |
+| **Default organisation** | The adopter's own organisation on the platform. It contains the adopter's users |
 | **Application** | A solution built by an institution that uses models through an API key |
 
 ## Models and services
 
-| Term | Meaning |
+| Term | Definition |
 |---|---|
 | **Model** | An AI model registered on the platform |
-| **Model task type** | The kind of work a model does, such as translation or speech to text |
-| **Service** | A registered model on a specific machine, available through its endpoint, with its own price and tiers |
-| **Endpoint** | The address where a model is hosted |
-| **Service fallback** | A backup service, used when an application's main service is unavailable |
+| **Model task type** | The category of task a model performs, such as translation or speech recognition |
+| **Service** | A registered model hosted on a specific machine and available through its endpoint, with its own price and permitted tiers |
+| **Endpoint** | The network address at which a model is hosted |
+| **Service fallback** | A secondary service that receives an application's requests when the primary service is unavailable |
 
-## Limits and money
+## Limits and pricing
 
-| Term | Meaning |
+| Term | Definition |
 |---|---|
 | **Tier** | A named set of usage limits assigned to an institution |
-| **Quota** | The most an institution can use of one task type in a month. Set on the tier. Starts again on the 1st |
-| **Rate limit** | The most requests allowed per minute (RPM). Set on the tier. Each API key has its own count |
-| **Budget** | The most an institution, application or API key can spend |
-| **Price** | What a service charges for each unit size, for example for 1,000,000 tokens |
-| **Metering** | Recording how much is used and what it costs |
+| **Quota** | The maximum monthly usage for a task type. Defined on the tier. Resets on the first day of each month |
+| **Rate limit** | The maximum number of requests per minute (RPM). Defined on the tier and counted separately for each API key |
+| **Budget** | The maximum amount that an institution, application or API key can spend |
+| **Price** | The charge for each unit size of a service, for example for 1M tokens |
+| **Metering** | The recording of usage and charges for each institution |
 
 ## Access
 
-| Term | Meaning |
+| Term | Definition |
 |---|---|
-| **API key** | The credential an application sends with each request |
-| **Key rotation** | Replacing an API key with a new one without stopping the application |
-| **Grace period** | How long the old key keeps working after a rotation |
+| **API key** | The credential that authenticates an application's requests |
+| **Key rotation** | The replacement of an API key with a new key, without interruption to the application |
+| **Grace period** | The period after a rotation during which both the old and the new key are valid |
 
-## Monitoring
+## Observability
 
-| Term | Meaning |
+| Term | Definition |
 |---|---|
-| **Trace** | The step-by-step record of one request |
-| **Monitoring** | Following the platform's health: response time, errors, CPU, memory and disk use |
+| **Trace** | The complete record of the processing stages of a request |
+| **Span** | One processing stage within a trace |
+| **Monitoring** | The measurement of platform health: response time, error rate, CPU, memory and disk utilisation |
 
-## Good to know
+## Key points
 
-AI4I Orchestrate calculates charges. Invoices and payments are handled outside the platform.
+AI4I Orchestrate calculates charges. Invoicing and payment collection take place outside the platform.
 
-## Next
+## Next step
 
-See how these fit together in [How access works](how-access-works.md).
+See [How access works](how-access-works.md) for the relationship between these terms.
 
 ---
 
-← [End-to-end setup](end-to-end-setup.md) &nbsp;|&nbsp; [Model Hosting](../01-model-hosting/README.md) →
+← [End-to-end setup](end-to-end-setup.md) &nbsp;|&nbsp; [Documentation conventions](documentation-conventions.md) →

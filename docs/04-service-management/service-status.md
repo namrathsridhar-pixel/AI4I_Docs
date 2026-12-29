@@ -2,62 +2,64 @@
 
 # Service status
 
-A service is **Unpublished** or **Published**. Institutions can use it only while it is published.
+A service is either **Unpublished** or **Published**. Institutions can use a service only while it is published.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin, Moderator |
-| **Where** | **Catalog > Services**, in the **Actions** column |
-| **Before you start** | To publish a service, its model must be Active |
-| **Result** | Institutions can use the service, or access stops |
+| **Role** | Adopter Admin, Moderator |
+| **Navigation** | **Catalog > Services**, **Actions** column |
+| **Prerequisites** | To publish a service, its model must be Active |
+| **Outcome** | The service is published, unpublished or deleted |
 
-## Status meaning
+## Status definitions
 
-| Status | Can institutions use it? |
+| Status | Available to institutions |
 |---|---|
-| **Unpublished** | No. Every new service starts here |
-| **Published** | Yes, if their tier includes it |
-| **Deleted** | No. It is removed for good |
+| **Unpublished** | No. Initial status of every new service |
+| **Published** | Yes, for institutions on the mapped tiers |
+| **Deleted** | No. Permanently removed |
 
-## Status changes
+## Status transitions
 
 ![Service status: a new service is Unpublished. Publish makes it available. Unpublish stops it. Only an unpublished service can be deleted.](../assets/state-service.svg)
 
-| From | To | When |
+| From | To | Condition |
 |---|---|---|
 | New | Unpublished | The service is created |
-| Unpublished | Published | You publish it, and its model is Active |
-| Published | Unpublished | You unpublish it. New requests are refused at once |
-| Unpublished | Deleted | You delete it |
+| Unpublished | Published | The service is published, and its model is Active |
+| Published | Unpublished | The service is unpublished. New requests are rejected immediately |
+| Unpublished | Deleted | The service is deleted |
 
-## Flow
+To publish or unpublish a service, click the corresponding icon in the **Actions** column, then click **Confirm**.
 
-This is the flow to delete a service. To publish or unpublish, click the icon and then **Confirm**.
+## Process flow
+
+The following flow applies to the deletion of a service.
 
 ![Delete a service: unpublish it first, then delete it. Deletion is permanent.](../assets/flow-delete-a-service.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Click the unpublish icon next to the service, then click **Confirm**.
 2. Click the delete icon and confirm.
 
-## Good to know
+## Key points
 
-- Unpublishing stops access at once for every application that uses the service. A [service fallback](../06-applications/service-fallback.md) does not take over for an unpublished service.
-- Deleting cannot be undone. The name and Service ID cannot be used again.
+- Unpublishing immediately ends access for every application that uses the service. A [service fallback](../06-applications/service-fallback.md) does not apply to an unpublished service.
+- Deletion is irreversible. The name and Service ID cannot be reused.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The service cannot be published | Its model is Deprecated. [Activate the model](../02-model-management/model-status.md) first |
-| The service cannot be deleted | It is still published. Unpublish it first (step 1) |
+| The service cannot be published | The model is Deprecated. [Activate the model](../02-model-management/model-status.md) first |
+| The service cannot be deleted | The service is Published. Unpublish it first (step 1) |
 
-## Next
+## Next step
 
-[Edit a service](edit-a-service.md) if you only need to change its settings.
+See [Edit a service](edit-a-service.md) to update its configuration.
 
 ---
 

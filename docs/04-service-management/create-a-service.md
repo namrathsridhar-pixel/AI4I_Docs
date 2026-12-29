@@ -2,86 +2,88 @@
 
 # Create a service
 
-You connect a registered model to its endpoint, set the price and select the tiers that can use it. Then you publish it.
+Connect a registered model to its endpoint, define the price and map the permitted tiers. Then publish the service.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin |
-| **Where** | **Catalog > Services > Create Service** |
-| **Before you start** | The model is Active, at least one tier is Active, and the platform can reach the model's endpoint |
-| **Result** | Institutions on the selected tiers can use the service |
+| **Role** | Adopter Admin |
+| **Navigation** | **Catalog > Services > Create Service** |
+| **Prerequisites** | The model is Active, at least one tier is Active, and the platform can reach the endpoint of the model |
+| **Outcome** | Institutions on the mapped tiers can use the service |
 
-## Flow
+## Process flow
 
 ![Create a service: choose the model, enter the Service ID and endpoint, set the price and tiers, create it, then publish it.](../assets/flow-create-a-service.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Open **Catalog > Services** and click **Create Service**.
 2. Select the **Model Task Type**, then the **Model Name**.
 3. Complete the **Service ID** and enter the **Endpoint**.
 4. Set the **Unit Size** and price, and select one or more tiers.
-5. Click **Create Service**. AI4I Orchestrate tests the endpoint before it saves anything.
+5. Click **Create Service**. AI4I Orchestrate verifies the endpoint before it saves the service.
 6. Click the publish icon next to the service, then click **Confirm**.
 
-## Fields
+## Field reference
 
 ![The Create Service panel with the model, Service ID, endpoint, token, hardware, unit size, prices, currency and tiers.](../assets/screen-create-service.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | Field | Required | Rule |
+| # | Field | Required | Validation rule |
 |---|---|---|---|
-| 1 | **Model Task Type** | Yes | Select this first. It decides which models are listed |
-| 2 | **Model Name** | Yes | Only active models are listed. The Model ID and submission date are filled in |
-| 3 | **Service ID** | Yes | Starts with the model name. Complete it with the machine name or another detail. Must be unique and cannot be changed later |
+| 1 | **Model Task Type** | Yes | Determines the models listed in the next field |
+| 2 | **Model Name** | Yes | Lists active models only. The Model ID and submission date are completed automatically |
+| 3 | **Service ID** | Yes | Prefilled with the model name. Complete it with the machine name or another identifier. Must be unique. Cannot be changed after creation |
 | 4 | **Service Description** | No | 25-1000 characters |
-| 5 | **Endpoint** | Yes | The address where the model is hosted, starting with `http://` or `https://`. See [What to enter as the endpoint](#what-to-enter-as-the-endpoint) |
-| 6 | **Authentication Token** | No | Only if the endpoint needs one. It is never shown again |
+| 5 | **Endpoint** | Yes | Base URL of the model host, starting with `http://` or `https://`. See [Endpoint format](#endpoint-format) |
+| 6 | **Authentication Token** | No | Required only when the endpoint enforces authentication. The saved token is never displayed |
 | 7 | **Hardware Description** | No | 5-100 characters, for example NVIDIA: RTX 3090 |
-| 8 | **Unit Type** | Filled in | Depends on the task type, for example tokens for LLM |
-| 9 | **Unit Size** | Yes | The number of units one price covers: 1,000 or 1,000,000 |
+| 8 | **Unit Type** | Automatic | Determined by the task type, for example tokens for LLM |
+| 9 | **Unit Size** | Yes | Number of units covered by one price: 1,000 (1K) or 1,000,000 (1M) |
 | 10 | **Currency** | Yes | INR |
-| 11 | **Price** | Yes | LLM has three prices: input, cached input and output tokens. Other types have one. A price can be zero |
-| 12 | **Tier** | Yes, one or more | Only active tiers are listed |
+| 11 | **Price** | Yes | LLM: separate prices for input, cached input and output tokens. Other task types: one price. Zero is permitted |
+| 12 | **Tier** | Yes, at least one | Lists active tiers only |
 
-For task types other than LLM, you also enter a **Service Name**: 5-100 characters, using letters, numbers, hyphens and slashes.
+For task types other than LLM, a **Service Name** is also required: 5-100 characters, using letters, numbers, hyphens and forward slashes.
 
-## What to enter as the endpoint
+## Endpoint format
 
-| Task type | Enter | Example |
+Enter the base URL only. AI4I Orchestrate appends the path for each request.
+
+| Task type | Enter | Path appended by the platform |
 |---|---|---|
-| **LLM** | The host address only. AI4I Orchestrate adds `/v1/chat/completions` itself | `https://host.example` |
-| **All other types** | The address given by the team that hosts the model | As given |
+| **LLM** | `https://host.example` | `/v1/chat/completions` |
+| **All other task types** | `https://host.example` | `/v2/models/<model_name>/infer` |
 
 ## Example
 
-A translation service costs ₹20 for each 1,000,000 characters.
+A translation service is priced at ₹20 for each 1M characters.
 
 | Request | Calculation | Charge |
 |---|---|---|
-| 50,000 characters | 50,000 ÷ 1,000,000 × ₹20 | ₹1 |
-| 2,000,000 characters | 2,000,000 ÷ 1,000,000 × ₹20 | ₹40 |
+| 50K characters | 50K ÷ 1M × ₹20 | ₹1 |
+| 2M characters | 2M ÷ 1M × ₹20 | ₹40 |
 
-## Good to know
+## Key points
 
-- In an LLM request, each input token is charged either as input or as cached input, never as both.
-- If you want spend to equal the number of units used, set the unit size and every price to 1,000.
+- For LLM services, each input token is charged as either input or cached input, never as both.
+- To make the reported spending equal to the number of units consumed, set the unit size and each price to 1,000.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| **Create Service** is not shown | No tier is active. [Activate a tier](../03-tier-management/create-a-tier.md) first |
-| The endpoint is refused | Check the address, and that the platform can reach it. For LLM, remove any path after the host. If the endpoint needs a token, enter it |
-| The Service ID is refused | It is already used. A deleted service's ID cannot be used again either |
-| The model is not listed | It is Deprecated, or it has another task type |
+| **Create Service** is not displayed | No tier is active. [Activate a tier](../03-tier-management/create-a-tier.md) first |
+| The endpoint is rejected | Confirm that the platform can reach the address and that it contains no path after the host. If the endpoint enforces authentication, enter the token |
+| The Service ID is rejected | The Service ID is already in use. The Service ID of a deleted service cannot be reused |
+| The model is not listed | The model is Deprecated, or belongs to another task type |
 
-## Next
+## Next step
 
-[Onboard an institution](../05-multi-tenancy/onboard-an-institution.md), or check the service in the [service registry](service-registry.md).
+[Onboard an institution](../05-multi-tenancy/onboard-an-institution.md), or review the service in the [Service registry](service-registry.md).
 
 ---
 

@@ -2,33 +2,33 @@
 
 # Audit logs
 
-The audit log records every change to an institution's status: who made it, when and why.
+The audit log records every change to the status of an institution: the user who made the change, the date and time, and the reason.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin |
-| **Where** | Through the platform's API. Ask your implementation team for access |
+| **Role** | Adopter Admin |
+| **Navigation** | Available through the platform API. Request access from the implementation team |
 
-## What each record contains
+## Record contents
 
-| Detail | Example |
+| Field | Example |
 |---|---|
 | Institution | Department of Agriculture |
-| Status before | Active |
-| Status after | Suspended |
-| Reason, if one was given | Agreement renewal pending |
+| Previous status | Active |
+| New status | Suspended |
+| Reason, if specified | Agreement renewal pending |
 | Changed by | The Adopter Admin who made the change |
-| Date and time | 15 January 2027, 10:42 |
+| Date and time | 15 Jan 2027, 10:42 |
 
-*Illustration with sample data.*
+*Illustrative record with sample data.*
 
-## Good to know
+## Key points
 
-The audit log covers changes to an institution's status: suspend, deactivate and activate. To look into requests, use the [Logs Dashboard](../13-logs-dashboard/README.md).
+The audit log covers the suspension, deactivation and activation of institutions. To review API requests, use the [Logs Dashboard](../13-logs-dashboard/README.md).
 
-## Next
+## Next step
 
-Go back to [Institution status](institution-status.md).
+Return to [Institution status](institution-status.md).
 
 ---
 

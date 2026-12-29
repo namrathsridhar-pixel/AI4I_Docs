@@ -2,41 +2,41 @@
 
 # View traces
 
-A trace is the step-by-step record of one request. Each step is called a **span**.
+A trace records the complete processing of a request. Each processing stage is a **span**.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Moderator for all institutions. Institution Admin for their own |
-| **Where** | **Monitor > Logs**, then click a request |
+| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Navigation** | **Monitor > Logs**, select a request |
 
-## On screen
+## Screen reference
 
 ![Trace details: the trace ID, institution, each span with its start time, duration and status, and the span attributes.](../assets/screen-trace.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it tells you |
+| # | Element | Description |
 |---|---|---|
-| 1 | **Trace ID** | The unique number of this request. Share it when you ask for support |
-| 2 | Spans | When each step started, how long it took and whether it worked |
-| 3 | **Span attributes** | Details of the request, and the model and service that handled it |
+| 1 | **Trace ID** | Unique identifier of the request. Include it in support requests |
+| 2 | Spans | Start time, duration and status of each processing stage |
+| 3 | **Span attributes** | Details of the request, and of the model and service that processed it |
 
-## How to read it
+## Trace analysis
 
-| You want to know | Look at |
+| Objective | Reference |
 |---|---|
-| Where the request failed | The **Status** of each span |
-| What made it slow | The **Duration** of each span |
-| Which model and service handled it | The model section of **Span attributes** |
-| Whether a fallback was used | `is_fallback` in the model section |
+| Identify the stage that failed | **Status** of each span |
+| Identify the cause of a delay | **Duration** of each span |
+| Identify the model and service | Model section of **Span attributes** |
+| Confirm the use of a fallback | `is_fallback` in the model section |
 
-## Good to know
+## Key points
 
-In the sample above, the request took 247 ms in total. The model took 192 ms of that, and a fallback service handled it.
+In the example above, the request was completed in 247 ms, of which the model accounted for 192 ms. The request was processed by a fallback service.
 
-## Next
+## Next step
 
-If one service fails often, check it in the [service registry](../04-service-management/service-registry.md) or set a [service fallback](../06-applications/service-fallback.md).
+If a service fails repeatedly, review its availability in the [Service registry](../04-service-management/service-registry.md) and configure a [Service fallback](../06-applications/service-fallback.md).
 
 ---
 

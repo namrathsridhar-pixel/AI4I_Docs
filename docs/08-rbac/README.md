@@ -1,28 +1,30 @@
 [Home](../../README.md) › RBAC
 
+![Implementation path, step 4 of 6: Onboard institutions.](../assets/strip-4.svg)
+
 # RBAC
 
-Role-based access control (RBAC) decides who can see and do what. Every user has one role, and each role comes with a fixed set of permissions.
+Role-based access control (RBAC) determines the pages, actions and data available to each user. Each user has one role, and each role has a predefined set of permissions.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin for everyone. Institution Admin for their own institution |
-| **Where** | The institution's **Users** tab, or **Profile > Roles** for the Adopter Admin |
+| **Role** | Adopter Admin: all users. Institution Admin: users of their own institution |
+| **Navigation** | **Users** tab of the institution, or **Profile > Roles** for the Adopter Admin |
 
 ![Roles by level. Adopter: Adopter Admin, Moderator, Usage Viewer and User. Institution: Institution Admin and User. Without a personal account: guest and visitor.](../assets/pic-role-levels.svg)
 
 ## In this section
 
-| Page | What it helps you do |
+| Page | Purpose |
 |---|---|
 | [Role management](role-management.md) | Understand each role and its responsibilities |
-| [Role and permission mapping](permission-mapping.md) | See exactly what each role can do |
-| [User and role assignment](assign-roles.md) | Give someone a role, or change it |
-| [Resource-level access control](resource-access.md) | Understand how access to services, keys and data is checked |
+| [Role and permission mapping](permission-mapping.md) | Review the permissions of each role |
+| [User and role assignment](assign-roles.md) | Assign or change the role of a user |
+| [Resource-level access control](resource-access.md) | Understand the validation of access to services, keys and data |
 
-## Good to know
+## Key points
 
-Roles control what people do in the portal. API keys control what applications can call. The two are separate.
+Roles govern user access to the portal. API keys govern application access to services. The two are independent.
 
 ---
 

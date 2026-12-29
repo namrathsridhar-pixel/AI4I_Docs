@@ -1,24 +1,24 @@
-[Home](../../README.md) › [Introduction](README.md) › Roles and menu
+[Home](../../README.md) › [Introduction](README.md) › Roles and navigation
 
-# Roles and menu
+# Roles and navigation
 
-The portal shows each person only what their role needs. This page lists the roles and where to find things.
+The portal displays the menu items that each role requires. This page defines the roles and their navigation.
 
 ![Roles by level. Adopter: Adopter Admin, Moderator, Usage Viewer and User. Institution: Institution Admin and User. Without a personal account: guest and visitor.](../assets/pic-role-levels.svg)
 
 ## Roles
 
-| Role | Belongs to | What they do |
+| Role | Organisation | Responsibility |
 |---|---|---|
-| **Adopter Admin** | Adopter | Runs the platform: models, tiers, services, institutions, budgets and alerts |
-| **Moderator** | Adopter | Looks after models and services, and follows request logs |
-| **Usage Viewer** | Adopter | Follows usage and spending across all institutions |
-| **Institution Admin** | Institution | Manages the institution's users, applications and API keys, and follows its usage |
-| **User** | Adopter or institution | Explores and tries the available services |
+| **Adopter Admin** | Adopter | Governs the platform: models, tiers, services, institutions, budgets and alerts |
+| **Moderator** | Adopter | Administers models and services, and reviews request logs |
+| **Usage Viewer** | Adopter | Reviews usage and spending across all institutions |
+| **Institution Admin** | Institution | Administers the institution's users, applications and API keys, and reviews its usage |
+| **User** | Adopter or institution | Explores and evaluates the available services |
 
-People without a personal account can take a first look as a [guest or visitor](../14-orchestrate-portal/anonymous-access.md).
+Access without a personal account is described in [Anonymous access](../14-orchestrate-portal/anonymous-access.md).
 
-## Where to find things
+## Navigation by role
 
 | Role | Menu |
 |---|---|
@@ -28,17 +28,17 @@ People without a personal account can take a first look as a [guest or visitor](
 | **Usage Viewer** | **Monitor:** Usage |
 | **User** | **Try:** Explore |
 
-Your profile, the onboarding guide and **Sign out** are in the menu at the top right.
+**Profile**, **Onboarding guide** and **Sign out** are available in the account menu at the top right.
 
-## Good to know
+## Key points
 
-- A page can have a longer title than its menu item. For example, **Catalog > Models** opens a page titled Model Management.
-- **Playground** and **Explore** are the same place.
+- Page titles can differ from menu labels. For example, **Catalog > Models** opens the Model Management page.
+- **Playground** and **Explore** refer to the same page.
 
-## Next
+## Next step
 
-See the full [role and permission mapping](../08-rbac/permission-mapping.md), or continue with [Before you begin](before-you-begin.md).
+Review the [Role and permission mapping](../08-rbac/permission-mapping.md), or continue with the [Readiness checklist](before-you-begin.md).
 
 ---
 
-← [How access works](how-access-works.md) &nbsp;|&nbsp; [Before you begin](before-you-begin.md) →
+← [How access works](how-access-works.md) &nbsp;|&nbsp; [Readiness checklist](before-you-begin.md) →

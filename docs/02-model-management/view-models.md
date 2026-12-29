@@ -2,36 +2,36 @@
 
 # View models
 
-Use the model list to find a model and check its version, status and details.
+The model list displays every registered model with its version, status, task type and provider.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin, Moderator, Institution Admin (view only) |
-| **Where** | **Catalog > Models** |
+| **Role** | Adopter Admin, Moderator, Institution Admin (view only) |
+| **Navigation** | **Catalog > Models** |
 
-## On screen
+## Screen reference
 
 ![Model Management. A list of models with search, filters, columns and actions.](../assets/screen-model-list.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | **Search** | Finds a model by name |
-| 2 | **Status** and **Task type** | Narrow the list |
-| 3 | **Columns** | Chooses which columns are shown |
-| 4 | **Actions** | Deprecates or activates a model. **NA** means the model has no service yet |
+| 1 | **Search** | Locates a model by name |
+| 2 | **Status** and **Task type** | Filter the list |
+| 3 | **Columns** | Selects the columns to display |
+| 4 | **Actions** | Deprecates or activates a model. **NA** indicates that the model has no service |
 
-Click a model to see its full details.
+Select a model to view its complete details.
 
-## Good to know
+## Key points
 
-- Each version of a model has its own row.
-- If you do not see the status, turn it on under **Columns**.
+- Each version of a model is listed in a separate row.
+- The **Status** column can be hidden. Enable it under **Columns**.
 
-## Next
+## Next step
 
-[Release a new version](model-versioning.md) or [change a model's status](model-status.md).
+[Release a new version](model-versioning.md) or [change the model status](model-status.md).
 
 ---
 

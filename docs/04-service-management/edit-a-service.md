@@ -2,55 +2,55 @@
 
 # Edit a service
 
-You can change a service while it is published. Institutions keep their access while you edit.
+A service can be edited while it is published. Institutions retain access during the update.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin, Moderator |
-| **Where** | **Catalog > Services**, then the edit icon |
-| **Before you start** | If the endpoint changes, the new one is running |
-| **Result** | The service uses the new settings |
+| **Role** | Adopter Admin, Moderator |
+| **Navigation** | **Catalog > Services**, edit icon |
+| **Prerequisites** | If the endpoint changes, the new endpoint is running |
+| **Outcome** | The service uses the updated configuration |
 
-## Flow
+## Process flow
 
 ![Edit a service: click the edit icon, change the settings and save. A new endpoint is tested before it is saved.](../assets/flow-edit-a-service.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Click the edit icon next to the service.
-2. Change the settings you need.
+2. Update the required settings.
 3. Click **Save Changes**.
 
-## Fields
+## Field reference
 
-| Can be changed | Cannot be changed |
+| Editable | Not editable |
 |---|---|
 | Description, endpoint, authentication token, hardware description, unit size, price, tiers | Service name, Service ID, task type, model |
 
-## When a change applies
+## Effective date of changes
 
-| Change | Applies |
+| Change | Effective |
 |---|---|
-| Price | As soon as you save. Earlier requests keep the old price and are never calculated again |
-| Tiers | From the next request. Institutions on a tier you remove lose access |
-| Endpoint | From the next request, after it has been tested |
+| Price | Immediately. Earlier requests retain the previous price and are not recalculated |
+| Tiers | From the next request. Institutions on an unmapped tier lose access |
+| Endpoint | From the next request, after verification |
 
-## Good to know
+## Key points
 
-Leave the authentication token empty to keep the saved one.
+If the authentication token field is left empty, the saved token is retained.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The changes are not saved | The new endpoint did not respond. Check the address and try again |
-| You need another model or Service ID | These cannot be changed. [Create a new service](create-a-service.md) |
+| The changes are not saved | The new endpoint did not respond. Verify the address and save again |
+| A different model or Service ID is required | These values are not editable. [Create a new service](create-a-service.md) |
 
-## Next
+## Next step
 
-Check the result in the [service registry](service-registry.md).
+Review the updated configuration in the [Service registry](service-registry.md).
 
 ---
 

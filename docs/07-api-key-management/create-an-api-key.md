@@ -2,71 +2,70 @@
 
 # Create an API key
 
-Create a key so that an application can call AI services. You choose what the key can call, how much it can spend and when it expires.
+Create an API key to authorise an application to access AI services. The key defines the permitted task types, the budget and the expiry.
 
 | | |
 |---|---|
-| **Who** | Institution Admin, Adopter Admin |
-| **Where** | **Manage > API Keys > Create API Key** |
-| **Before you start** | The institution has a tier and a current budget, and the application has a budget share |
-| **Result** | The application can send requests with the key |
+| **Role** | Institution Admin, Adopter Admin |
+| **Navigation** | **Manage > API Keys > Create API Key** |
+| **Prerequisites** | The institution has a tier and a current budget, and the application has a budget allocation |
+| **Outcome** | The application can authenticate its requests |
 
-## Flow
+## Process flow
 
 ![Create an API key: enter its name, application and permissions, set its budget and expiry, create it and copy it.](../assets/flow-create-an-api-key.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Open **Manage > API Keys** and click **Create API Key**.
-2. Enter a name, then select the application and its permissions.
-3. Set the budget share and the expiry.
+2. Enter the key name, then select the application and the permissions.
+3. Set the budget allocation and the expiry.
 4. Click **Create API Key**.
-5. Click **Copy** and store the key safely before you close the panel.
+5. Click **Copy** and store the key securely before you close the panel.
 
 > [!IMPORTANT]
-> The full key is shown only once.
+> The complete key is displayed only once.
 
-## Fields
+## Field reference
 
 ![The Create API Key panel with key name, application, permissions, budget allocation and expiry in days.](../assets/screen-create-api-key.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | Field | Required | Rule |
+| # | Field | Required | Validation rule |
 |---|---|---|---|
-| 1 | **Key Name** | Yes | Up to 100 characters. Use a name that shows its purpose |
-| 2 | **Application** | Yes | Cannot be changed later |
-| 3 | **Permissions** | Yes, at least one | The task types the key can call, such as LLM or ASR |
-| 4 | **Budget Allocation** | Yes | A percentage of the application's budget. More than 0% |
+| 1 | **Key Name** | Yes | Up to 100 characters. Use a name that identifies the purpose of the key |
+| 2 | **Application** | Yes | Cannot be changed after creation |
+| 3 | **Permissions** | Yes, at least one | Permitted task types, such as LLM or ASR |
+| 4 | **Budget Allocation** | Yes | Percentage of the application's budget. Must be greater than 0% |
 | 5 | **Expiry (Days)** | Yes | 1-365 |
 
-## Good to know
+## Key points
 
-- Permissions are set by task type. A key with LLM permission can call every published LLM service in the institution's tier.
-- The keys of one application can receive up to 100% of its budget together.
+- Permissions apply to task types. A key with LLM permission can access every published LLM service in the institution's tier.
+- The total allocation to the keys of an application cannot exceed 100% of its budget.
+- [Rotate](rotate-an-api-key.md) each key before its expiry date and on a regular schedule.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The application has no budget | [Give it a budget share](../06-applications/edit-an-application.md) first |
-| The institution has no tier, or its budget period has ended | Ask your Adopter Admin to [assign or extend it](../05-multi-tenancy/assign-tier-and-budget.md) |
-| The budget is refused | The application does not have that much left. Enter a smaller percentage |
-| You lost the key | [Rotate it](rotate-an-api-key.md) to get a new one |
+| The application has no budget | [Allocate a budget](../06-applications/edit-an-application.md) to the application first |
+| The institution has no tier, or its budget period has ended | Request the [assignment or extension](../05-multi-tenancy/assign-tier-and-budget.md) from the Adopter Admin |
+| The budget allocation is rejected | The value exceeds the unallocated budget of the application. Enter a lower percentage |
+| The key was not saved | [Rotate the key](rotate-an-api-key.md) to obtain a new one |
 
-## Next
+## Next step
 
-Give the application team what they need to start:
+Provide the application team with the following information:
 
-| They need | Where to get it |
+| Information | Source |
 |---|---|
-| The API key | From step 5 |
-| The platform's address | From your Adopter Admin |
-| The **Service ID** of each service to call | From your Adopter Admin. For LLM, the application can also [list them](../09-ai-ml-model-types/README.md#standard-api-formats) with its key |
-
-Then follow the key's use in the [Usage Dashboard](../11-usage-dashboard/README.md).
+| API key | Step 5 of this procedure |
+| Platform URL | Adopter Admin |
+| **Service ID** of each service | Adopter Admin. For LLM services, the application can also [retrieve the list](../09-ai-ml-model-types/README.md#openai-compatible-endpoints) with its API key |
 
 ---
 

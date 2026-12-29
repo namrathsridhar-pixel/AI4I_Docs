@@ -2,44 +2,46 @@
 
 # How access works
 
-Six building blocks decide who can use which model, how much and at what price. Each one sets a limit for the next.
+Six components determine which institution can use which model, in what quantity and at what price. Each component sets a limit for the next.
 
-![The six building blocks in order: model, tier and service are set by the Adopter Admin; the institution gets a tier and budget; the application and API key are created by the Institution Admin.](../assets/pic-access-chain.svg)
+![The six building blocks in order: model, tier and service are configured by the Adopter Admin; the institution is assigned a tier and budget; the application and API key are created by the Institution Admin.](../assets/pic-access-chain.svg)
 
-## The building blocks
+## Components
 
-| Block | What it is | What it controls |
+| Component | Definition | What it controls |
 |---|---|---|
-| **Model** | An AI model registered on the platform | What can be offered |
-| **Tier** | A named set of usage limits | The monthly quota for each task type, and the rate limit |
-| **Service** | A model connected to the endpoint where it runs | The price, and which tiers can use it |
-| **Institution** | An organisation with one tier and one budget | Which services it can use, and its total spend |
-| **Application** | A solution built by the institution | Its share of the institution's budget |
-| **API key** | The credential an application sends with each request | Its share of the application's budget, and the task types it can call |
+| **Model** | An AI model registered on the platform | Model availability |
+| **Tier** | A named set of usage limits | Monthly quota for each task type, and rate limit |
+| **Service** | A registered model connected to its endpoint | Price, and the tiers permitted to use it |
+| **Institution** | An organisation with one tier and one budget | Accessible services and total spending |
+| **Application** | A solution built by the institution | Budget allocation within the institution |
+| **API key** | The credential an application sends with each request | Budget allocation within the application, and permitted task types |
 
-## Three limits that work together
+## Usage limits
 
-![Three separate limits. Rate limit: requests per minute, set on the tier. Quota: units per month for each task type, set on the tier. Budget: money, set on the institution.](../assets/pic-limits.svg)
+![Three separate limits. Rate limit: requests per minute, set on the tier. Quota: units per month for each task type, set on the tier. Budget: amount in rupees, set on the institution.](../assets/pic-limits.svg)
 
-A request is refused as soon as any one of them is reached, even if the others still have room.
+The three limits are independent. A request is rejected when any one of them is reached.
 
-## What is checked on each request
+## Request validation
 
-![What AI4I Orchestrate checks on each request, in order: the API key, the permission for the task type, the tier and budget period, the rate limit, budget and quota, and the service. If any check fails the request is refused with an error code.](../assets/flow-request-check.svg)
+AI4I Orchestrate validates each API request in the following order.
 
-*Each column shows who acts.*
+![What AI4I Orchestrate checks on each request, in order: the API key, the permission for the task type, the tier and budget period, the rate limit, budget and quota, and the service. If any check fails, the request is rejected with an error code.](../assets/flow-request-check.svg)
 
-## Good to know
+*Each column identifies who performs the action.*
 
-- One model can have several services, for example one for each machine it runs on.
-- When the quota for one task type runs out, only that task type stops. The others keep working.
-- When the budget runs out, every request stops until the budget is increased.
-- The rate limit is set on the tier. Each API key has its own count, which starts again every minute. When it is reached, wait until the next minute and send the request again.
+## Key points
 
-## Next
+- A model can have multiple services, for example one for each machine on which it is hosted.
+- When the quota for a task type is exhausted, only requests for that task type are rejected. Other task types remain available.
+- When the institution's budget is exhausted, all requests are rejected until the budget is increased.
+- The rate limit is defined on the tier. It is counted separately for each API key and resets every minute.
 
-Continue with [Roles and menu](roles-and-menu.md), or go straight to [End-to-end setup](end-to-end-setup.md).
+## Next step
+
+Continue with [Roles and navigation](roles-and-menu.md), or proceed to the [End-to-end setup](end-to-end-setup.md).
 
 ---
 
-← [Introduction](README.md) &nbsp;|&nbsp; [Roles and menu](roles-and-menu.md) →
+← [Introduction](README.md) &nbsp;|&nbsp; [Roles and navigation](roles-and-menu.md) →

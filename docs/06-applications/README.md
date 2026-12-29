@@ -1,43 +1,47 @@
 [Home](../../README.md) › Applications
 
+![Implementation path, step 5 of 6: Enable applications.](../assets/strip-5.svg)
+
 # Applications
 
-An application is a solution an institution builds that uses AI models. Each application has its own API keys, its own share of the budget and its own fallback services.
+An application is a solution built by an institution that uses AI services. Each application has its own API keys, budget allocation and service fallbacks.
 
 | | |
 |---|---|
-| **Who** | Institution Admin for their own institution. Adopter Admin for any, including the adopter's own |
-| **Where** | Institution Admin: **Manage > Institution > Applications** tab<br/>Adopter Admin: **Manage > Institutions**, open the institution, **Applications** tab |
+| **Role** | Institution Admin: own institution. Adopter Admin: any institution, including the default organisation |
+| **Navigation** | Institution Admin: **Manage > Institution > Applications** tab<br/>Adopter Admin: **Manage > Institutions**, select the institution, **Applications** tab |
 
-![How a budget is shared. The institution budget of 10,00,000 rupees gives Farmer Helpline 40 percent and Crop Advisory 30 percent, with 30 percent unallocated. Farmer Helpline gives its two API keys 50 and 30 percent, with 20 percent unallocated.](../assets/pic-budget-sharing.svg)
+## Budget allocation
+
+![Budget allocation. The institution budget of 10,00,000 rupees is allocated 40 percent to Farmer Helpline and 30 percent to Crop Advisory, with 30 percent unallocated. Farmer Helpline allocates 50 and 30 percent to its two API keys, with 20 percent unallocated.](../assets/pic-budget-sharing.svg)
+
+The total allocation to applications cannot exceed 100% of the institution's budget. The total allocation to API keys cannot exceed 100% of the application's budget. A portion can remain unallocated.
 
 ## In this section
 
-| Page | What it helps you do |
+| Page | Purpose |
 |---|---|
-| [Create an application](create-an-application.md) | Add an application and give it a share of the budget |
-| [Edit an application](edit-an-application.md) | Change its details or its budget |
-| [Service fallback](service-fallback.md) | Keep it running when a service is unavailable |
+| [Create an application](create-an-application.md) | Register an application and allocate its budget |
+| [Edit an application](edit-an-application.md) | Update the details or budget allocation |
+| [Service fallback](service-fallback.md) | Maintain availability when a service is unavailable |
 
-## The Applications tab
+## Application list
 
 ![The Applications tab shows how many applications there are, how much of the budget is allocated and available, and a list of applications with actions.](../assets/screen-applications.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Action | Description |
 |---|---|---|
-| 1 | Edit | Changes the name, description or domain |
-| 2 | **Edit budget** | Changes the application's share of the budget |
-| 3 | **Service fallbacks** | Sets backup services |
+| 1 | **Edit** | Updates the name, description or domain |
+| 2 | **Edit budget** | Updates the budget allocation |
+| 3 | **Service fallbacks** | Configures fallback services |
 
-Search by name or domain. Click an application to see its details, budget, active API keys and fallbacks.
+Search by name or domain. Select an application to view its details, budget, active API keys and fallbacks.
 
-## Good to know
+## Key points
 
-- Applications together can receive up to 100% of the institution's budget. API keys together can receive up to 100% of their application's budget.
-- You do not have to allocate everything. You can keep a part for later.
-- The Adopter Admin finds the adopter's own applications under *default organisation*.
+The Adopter Admin manages the adopter's own applications under *default organisation*.
 
 ---
 

@@ -2,44 +2,44 @@
 
 # Applications
 
-This tab shows which applications are active and how well their requests work.
+The **Applications** tab reports the activity, request health and fallback usage of each application.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Usage Viewer for all institutions. Institution Admin for their own |
-| **Where** | **Monitor > Usage > Applications** tab |
+| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Navigation** | **Monitor > Usage > Applications** tab |
 
-## On screen
+## Screen reference
 
 ![The Applications tab: total and active applications, applications with requests by day, and a table with requests and request health for each application.](../assets/screen-usage-applications.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it means |
+| # | Element | Definition |
 |---|---|---|
-| 1 | Summary cards | Applications registered now, and those with at least one request in the period |
-| 2 | **Applications with Requests** | How many applications were active each day |
-| 3 | **Applications** | Requests, success and fallback use for each application |
+| 1 | Summary metrics | Registered applications, and applications with at least one request in the selected period |
+| 2 | **Applications with Requests** | Number of active applications for each day |
+| 3 | **Applications** | Requests, request health and fallback rate for each application |
 
-**Top Applications by Requests** shows the 5 or 10 busiest applications.
+**Top Applications by Requests** lists the 5 or 10 applications with the highest request volume.
 
-## Look into one application
+## Application details
 
-Click an application to see:
+Select an application to display the following reports.
 
-| Section | What it shows |
+| Report | Content |
 |---|---|
 | **Request Performance** | Total, successful and fallback requests, and active API keys |
-| **API Key Performance** | Requests, success and budget status for each key |
+| **API Key Performance** | Requests, request health and budget status for each API key |
 
-## Good to know
+## Key points
 
-- Use the filter to list only applications with requests, without requests, or with only failed requests.
-- A high fallback rate means the main service is often unavailable. Check it in the [service registry](../04-service-management/service-registry.md).
+- Filter the table by applications with requests, without requests, or with failed requests only.
+- A high fallback rate indicates that the primary service is frequently unavailable. Review its availability in the [Service registry](../04-service-management/service-registry.md).
 
-## Next
+## Next step
 
-To see why requests fail, open the [Logs Dashboard](../13-logs-dashboard/README.md).
+To investigate failed requests, open the [Logs Dashboard](../13-logs-dashboard/README.md).
 
 ---
 

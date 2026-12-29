@@ -2,29 +2,29 @@
 
 # Anonymous access
 
-People can take a first look at the platform before they have an account.
+Prospective users can evaluate the platform before they create a personal account, either as a visitor or as a guest.
 
 | | |
 |---|---|
-| **Who** | Visitors and guests |
-| **Where** | Visitor: the portal's home page<br/>Guest: the sign-in page |
+| **Role** | Visitor, Guest |
+| **Navigation** | Visitor: portal home page<br/>Guest: sign-in page |
 
-## Visitor or guest
+## Access types
 
 | | Visitor | Guest |
 |---|---|---|
-| **How** | Open the portal without signing in | Click **Sign in as Guest** |
-| **Can try** | LLM | LLM, ASR, TTS and NMT |
+| **Authentication** | None | Shared account, through **Sign in as Guest** |
+| **Available services** | LLM | LLM, ASR, TTS and NMT |
 | **Limit** | 5 requests per hour | 10 requests per hour for each service |
 
-## Good to know
+## Key points
 
-- These limits and services can be different in your deployment.
-- To try more services, [sign up](authentication.md#sign-up) for an account.
+- The services and limits listed are default values.
+- For access to all available services, [sign up](authentication.md#sign-up) for a personal account.
 
-## Next
+## Next step
 
-See what you can do in the [Playground](playground.md).
+See the available functions in the [Playground](playground.md).
 
 ---
 

@@ -2,59 +2,59 @@
 
 # Password management
 
-Reset a password you forgot, or change the one you have.
+Users with an email and password account can reset a forgotten password or change their current password.
 
 | | |
 |---|---|
-| **Who** | Everyone with an email and password account |
-| **Where** | **Forgot Password?** on the sign-in page |
-| **Before you start** | You can open your email |
-| **Result** | You can sign in with the new password |
+| **Role** | All users with an email and password account |
+| **Navigation** | **Forgot Password?** on the sign-in page |
+| **Prerequisites** | Access to the registered email account |
+| **Outcome** | The user can sign in with the new password |
 
-## Flow
+## Process flow
 
 ![Reset a forgotten password: request a link, open it and save a new password. The link must be used within 30 minutes.](../assets/flow-reset-a-password.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Click **Forgot Password?** on the sign-in page and enter your email address.
+1. Click **Forgot Password?** on the sign-in page and enter the email address.
 2. Open the link in the email.
-3. Enter a new password twice and save it.
+3. Enter and confirm the new password, then save it.
 
-## Password rules
+## Password requirements
 
-| Rule | Value |
+| Requirement | Value |
 |---|---|
 | Length | 8-64 characters |
-| Must have | One uppercase letter, one lowercase letter, one number and one special character |
-| Not allowed | Spaces |
+| Mandatory characters | At least one uppercase letter, one lowercase letter, one number and one special character |
+| Not permitted | Spaces |
 
-Each rule turns green on screen when your password meets it.
+Each requirement turns green when it is met.
 
-## Change your password
+## Change the current password
 
-1. Open the menu at the top right and click **Profile**.
-2. Open the **Change Password** tab.
-3. Enter your current password, then the new one twice.
+1. Open the account menu at the top right and click **Profile**.
+2. Select the **Change Password** tab.
+3. Enter the current password, then enter and confirm the new password.
 4. Click **Update Password**.
 
-## Good to know
+## Key points
 
-- The reset link works once and is valid for 30 minutes.
-- A new password signs you out on your other devices.
-- If you sign in only with Google, you have no password to reset here.
+- The reset link can be used once and is valid for 30 minutes.
+- After a password change, the user's other sessions are signed out.
+- Accounts created through Google sign-in do not have a platform password.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The link has expired | Repeat step 1 to get a new one |
-| No email arrives | Check the address and your spam folder. The portal shows the same message even if no account uses that address |
-| The new password is refused | It does not meet one of the rules. When you change a password, it must also be different from the current one |
+| The reset link has expired | Repeat step 1 to request a new link |
+| The email is not received | Verify the address and check the spam folder. For security, the portal displays the same message for registered and unregistered addresses |
+| The new password is rejected | The password does not meet all requirements. When you change a password, it must also differ from the current one |
 
-## Next
+## Next step
 
 [Sign in](authentication.md) with the new password.
 

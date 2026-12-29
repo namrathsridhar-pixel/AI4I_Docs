@@ -2,57 +2,39 @@
 
 # Role management
 
-AI4I Orchestrate comes with ready-made roles. You assign them to people. You do not need to create or change them.
+AI4I Orchestrate provides predefined roles. Roles are assigned to users and do not require configuration.
 
 ## Adopter roles
 
-**Adopter Admin**
-
-- Onboards institutions, and sets their tier, budget and status
-- Creates tiers, registers models, and creates and prices services
-- Manages users, applications and API keys for any institution
-- Configures alerts, and follows usage and logs for the whole platform
-
-**Moderator**
-
-- Registers models and their versions, and deprecates old ones
-- Edits, publishes, unpublishes and deletes services
-- Follows request logs for all institutions
-
-**Usage Viewer**
-
-- Follows usage and spending for all institutions
-
-**User** (also called Adopter User)
-
-- Explores and tries the available services
+| Role | Responsibilities |
+|---|---|
+| **Adopter Admin** | Onboards institutions and manages their tier, budget and status<br/>Registers models, and creates tiers and services<br/>Manages users, applications and API keys for any institution<br/>Configures alerts, and reviews usage and logs across the platform |
+| **Moderator** | Registers models and their versions, and deprecates earlier versions<br/>Edits, publishes, unpublishes and deletes services<br/>Reviews request logs for all institutions |
+| **Usage Viewer** | Reviews usage and spending for all institutions |
+| **User** (Adopter User) | Explores and evaluates the available services |
 
 ## Institution roles
 
-**Institution Admin**
+| Role | Responsibilities |
+|---|---|
+| **Institution Admin** | Manages the institution's users, applications and API keys<br/>Allocates the institution's budget to applications and API keys<br/>Reviews the institution's usage, budget, quota and logs<br/>Manages optional notification subscriptions |
+| **User** (Institution User) | Explores and evaluates the available services |
 
-- Manages the institution's users, applications and API keys
-- Shares the institution's budget between applications and keys
-- Follows the institution's usage, budget, quota and logs
-- Chooses which optional notifications the institution receives
+## Access without a personal account
 
-**User** (also called Institution User)
+| Type | Definition |
+|---|---|
+| **Guest** | A shared account with access to LLM, ASR, TTS and NMT services by default |
+| **Visitor** | An unauthenticated user with access to LLM services |
 
-- Explores and tries the available services
-
-## Without a personal account
-
-- **Guest:** a shared account for trying some services.
-- **Visitor:** someone who has not signed in. A visitor can take a quick first look.
-
-## Good to know
+## Key points
 
 - Each user has one role at a time.
-- The first Adopter Admin account comes from your implementation team. The first Institution Admin is the contact named when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
+- The implementation team provides the first Adopter Admin account. The first Institution Admin is the contact specified when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
 
-## Next
+## Next step
 
-See the [Role and permission mapping](permission-mapping.md).
+Review the [Role and permission mapping](permission-mapping.md).
 
 ---
 

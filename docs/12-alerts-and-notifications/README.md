@@ -1,34 +1,36 @@
 [Home](../../README.md) › Alerts & Notifications
 
+![Implementation path, step 6 of 6: Monitor and govern.](../assets/strip-6.svg)
+
 # Alerts & Notifications
 
-AI4I Orchestrate sends emails when something changes or when a limit is close.
+AI4I Orchestrate notifies administrators by email when a configuration changes, a limit is approached or service performance degrades.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin configures them. Institution Admin subscribes |
-| **Where** | **Govern > Alerts & Notifications** |
+| **Role** | Adopter Admin: configure. Institution Admin: subscribe |
+| **Navigation** | **Govern > Alerts & Notifications** |
 
-## Three kinds of message
+## Categories
 
-| Kind | Sent when | Example |
+| Category | Trigger | Example |
 |---|---|---|
-| **Notification** | Something happens | A tier is assigned |
-| **Metering alert** | Use reaches a set percentage | 80% of the budget is spent |
-| **Monitoring alert** | A service performs worse than a set level | Too many requests are failing |
+| **Notification** | A configuration or status change | A tier is assigned |
+| **Metering alert** | Usage reaches a defined percentage of a limit | 80% of the budget is spent |
+| **Monitoring alert** | Service performance exceeds a defined threshold | The error rate exceeds 5% |
 
 ## In this section
 
-| Page | What it helps you do |
+| Page | Purpose |
 |---|---|
-| [Alert and notification catalogue](alert-catalogue.md) | See every message the platform can send |
-| [Configure](configure-alerts.md) | Set thresholds, recipients and scope |
-| [Subscribe](subscribe.md) | Choose what your institution receives |
-| [How emails are sent](delivery.md) | Understand when an email is sent, and when it is repeated |
+| [Alert and notification catalogue](alert-catalogue.md) | Review every available alert and notification |
+| [Configure alerts and notifications](configure-alerts.md) | Define thresholds, recipients and scope |
+| [Subscribe to notifications](subscribe.md) | Manage the subscriptions of an institution |
+| [Email delivery rules](delivery.md) | Understand when an email is sent and repeated |
 
-## Good to know
+## Key points
 
-Every alert threshold is **off** at first. No alert is sent until the Adopter Admin turns one on.
+All alert thresholds are **disabled** by default. No alert is sent until the Adopter Admin enables at least one threshold.
 
 ---
 

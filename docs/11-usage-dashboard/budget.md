@@ -2,27 +2,27 @@
 
 # Budget
 
-This tab shows how much is allocated, spent and left, and who is close to the limit.
+The **Budget** tab reports allocated, spent and remaining amounts, and identifies institutions, applications and API keys at risk of exhausting their budget.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Usage Viewer for all institutions. Institution Admin for their own |
-| **Where** | **Monitor > Usage > Budget** tab |
+| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Navigation** | **Monitor > Usage > Budget** tab |
 
-## On screen
+## Screen reference
 
 ![The Budget tab: total allocated, spent and remaining budget, institutions grouped by budget risk, spending activity, and budget use for each institution.](../assets/screen-usage-budget.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it means | Follows the date range? |
+| # | Element | Definition | Date range applies |
 |---|---|---|---|
-| 1 | **Budget Overview** | Allocated, spent to date and remaining | No |
-| 2 | **Budget Risk** | How many are in each budget status. Click **View in table** to list them | No |
-| 3 | **Spending Activity** | Total spend, average per day and highest day | Yes |
-| 4 | **Budget Utilisation** | One row for each institution, application or API key | Only **Spend in Period** |
+| 1 | **Budget Overview** | Allocated, spent and remaining amounts | No |
+| 2 | **Budget Risk** | Count of institutions, applications or API keys by budget status. **View in table** filters the table | No |
+| 3 | **Spending Activity** | Total spending, daily average and highest day | Yes |
+| 4 | **Budget Utilisation** | One row for each institution, application or API key | **Spend in Period** column only |
 
-Click an institution to see its applications. Click an application to see its API keys. An Institution Admin starts at their own applications.
+Select an institution to display its applications, and an application to display its API keys. For an Institution Admin, the report starts at application level.
 
 ## Budget status
 
@@ -33,15 +33,15 @@ Click an institution to see its applications. Click an application to see its AP
 | **Exhausted** | 100% or more |
 | **No Budget** | No current budget |
 
-## Good to know
+## Key points
 
-- **Spent to Date** covers the whole budget. **Total Spend in Period** covers only the dates you select.
-- If spending goes over the budget, the portal shows **Overspent by** and the amount.
-- The 80% level can be different in your deployment.
+- **Spent to Date** covers the entire budget period. **Total Spend in Period** covers the selected date range.
+- If spending exceeds the budget, **Overspent by** displays the excess amount.
+- The 80% threshold is the default value.
 
-## Next
+## Next step
 
-To act on a budget, see [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) or [Edit an application](../06-applications/edit-an-application.md).
+To adjust a budget, see [Assign tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) or [Edit an application](../06-applications/edit-an-application.md).
 
 ---
 

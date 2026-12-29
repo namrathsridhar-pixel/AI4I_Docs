@@ -2,43 +2,43 @@
 
 # View and filter logs
 
-Use the request list to find one request, or a group of requests, by time, task type, status or any word in their details.
+The request list can be searched and filtered by time, institution, task type, status and keyword.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Moderator for all institutions. Institution Admin for their own |
-| **Where** | **Monitor > Logs** |
+| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Navigation** | **Monitor > Logs** |
 
-## On screen
+## Screen reference
 
 ![The Logs Dashboard: total, successful and failed requests, filters, and a list of requests.](../assets/screen-logs.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | Totals | Total, successful and failed requests in the selected time |
-| 2 | **Search**, **Institution**, **Task Type**, **Status** | Narrow the list. **Institution** is for the Adopter Admin and Moderator |
-| 3 | **Time range** | Last 1 hour, 24 hours, 7 days or 30 days, or your own start and end time |
-| 4 | **Auto-refresh** | Keeps loading new requests while you watch |
+| 1 | Request totals | Total, successful and failed requests in the selected period |
+| 2 | **Search**, **Institution**, **Task Type**, **Status** | Filter the list. **Institution** is displayed to the Adopter Admin and Moderator |
+| 3 | **Time range** | Last 1 hour, 24 hours, 7 days or 30 days, or a custom start and end time |
+| 4 | **Auto-refresh** | Loads new requests automatically |
 
-**Reset** clears all filters. You can also search inside a column, using the box under its heading.
+**Reset** clears all filters. Each column also has its own search field.
 
 ## Columns
 
-| Shown at first | Turn on under **Columns** |
+| Displayed by default | Available under **Columns** |
 |---|---|
 | Status, Timestamp, Task Type, URL, Institution | Status Code, Error, Model, Latency, Application, End User, Metadata, Method |
 
-## Good to know
+## Key points
 
-- The list opens on the last 30 minutes.
-- If a request is missing, it may have been refused before it reached a service. Check the [error code](../08-rbac/resource-access.md) in the application.
-- For chat requests, an application can send its own **end user** and **metadata** values. You can search for both here.
+- The default time range is the last 30 minutes.
+- For chat requests, applications can send **end user** and **metadata** values. Both values are searchable.
+- A request that is not listed may have been rejected before it reached a service. Review the [response code](../08-rbac/resource-access.md#response-codes-for-rejected-requests) received by the application.
 
-## Next
+## Next step
 
-Click a request to [view its trace](view-traces.md).
+Select a request to [view its trace](view-traces.md).
 
 ---
 

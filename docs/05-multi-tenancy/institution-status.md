@@ -2,74 +2,74 @@
 
 # Institution status
 
-The status of an institution decides whether its people can sign in and whether its API keys work.
+The status of an institution determines whether its users can sign in and whether its API keys are valid.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin |
-| **Where** | **Manage > Institutions**, in the **Actions** column |
-| **Before you start** | You know whether the change is temporary or permanent |
-| **Result** | Access stops, or starts again |
+| **Role** | Adopter Admin |
+| **Navigation** | **Manage > Institutions**, **Actions** column |
+| **Prerequisites** | The restriction is identified as temporary or permanent |
+| **Outcome** | Access is restricted or restored |
 
-## Status meaning
+## Status definitions
 
-| Status | People | API keys |
+| Status | User access | API keys |
 |---|---|---|
-| **Pending Activation** | The contact has not set a password yet | None yet |
-| **Active** | Can sign in | Work |
-| **Suspended** | Cannot sign in | **Paused.** They work again after activation |
-| **Deactivated** | Cannot sign in | **Revoked for good.** New keys are needed after activation |
+| **Pending Activation** | The contact has not set a password | Not created |
+| **Active** | Permitted | Valid |
+| **Suspended** | Blocked | **Inactive.** Return to Active when the institution is activated |
+| **Deactivated** | Blocked | **Permanently revoked.** New keys are required after activation |
 
-## Status changes
+## Status transitions
 
 ![Institution status. A new institution is Pending Activation. It becomes Active when its contact sets a password. An active institution can be suspended or deactivated. A suspended or deactivated institution can be activated again.](../assets/state-institution.svg)
 
-| From | To | When |
+| From | To | Condition |
 |---|---|---|
 | New | Pending Activation | The institution is created |
-| Pending Activation | Active | The contact sets a password. If email is not set up, the Adopter Admin [activates the institution](onboard-an-institution.md#steps) |
-| Active | Suspended | You suspend it |
-| Active, Suspended or Pending Activation | Deactivated | You deactivate it |
-| Suspended or Deactivated | Active | You activate it |
+| Pending Activation | Active | The contact sets a password. If email is not configured, the Adopter Admin [activates the institution](onboard-an-institution.md#procedure) |
+| Active | Suspended | The Adopter Admin suspends the institution |
+| Active, Suspended or Pending Activation | Deactivated | The Adopter Admin deactivates the institution |
+| Suspended or Deactivated | Active | The Adopter Admin activates the institution |
 
-## Flow
+## Process flow
 
-![Stop access for an institution. If it is temporary, suspend it: keys pause and work again on activation. If it is permanent, deactivate it: keys are revoked and new ones are needed after activation. A reason is optional when you suspend and required when you deactivate.](../assets/flow-change-institution-status.svg)
+![Restrict access for an institution. For a temporary restriction, suspend it: keys become Inactive and return to Active on activation. For a permanent restriction, deactivate it: keys are revoked and new keys are required after activation. A reason is optional when you suspend and required when you deactivate.](../assets/flow-change-institution-status.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Find the institution and open the menu in its **Actions** column.
-2. Click **Suspend** to stop access for a time, or **Deactivate** to end it. Add the reason and confirm.
+1. Locate the institution and open the menu in its **Actions** column.
+2. Click **Suspend** for a temporary restriction or **Deactivate** for a permanent restriction. Specify the reason and confirm.
 
 | Action | Reason |
 |---|---|
 | **Suspend** | Optional |
 | **Deactivate** | Required |
 
-To bring the institution back, click **Activate** in the same menu and confirm.
+To restore access, click **Activate** in the same menu and confirm.
 
 ![Two dialogs. Suspend institution: API keys become Inactive and return to Active on reactivation. The reason is optional. Deactivate institution: API keys are Revoked and new ones must be created. The reason is required.](../assets/screen-institution-status.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-## Good to know
+## Key points
 
-- Each change is saved in the [audit log](audit-logs.md), with the reason if one was given.
-- New sign-ins stop at once. A portal session that is already open can last up to 60 minutes.
-- Activating an institution does not activate users who were suspended one by one.
+- Each status change is recorded in the [audit log](audit-logs.md), including the reason if one is specified.
+- New sign-ins are blocked immediately. An existing portal session can remain active for up to 60 minutes.
+- Activating an institution does not activate users who were suspended individually.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The **Deactivate** button is disabled | Select a reason first |
-| Applications still fail after activation | If the institution was deactivated, its old keys are gone. [Create new keys](../07-api-key-management/create-an-api-key.md) |
+| The **Deactivate** button is disabled | Select a reason |
+| Applications cannot connect after activation | If the institution was deactivated, its previous keys are revoked. [Create new API keys](../07-api-key-management/create-an-api-key.md) |
 
-## Next
+## Next step
 
-See the record in [Audit logs](audit-logs.md).
+Review the record in [Audit logs](audit-logs.md).
 
 ---
 

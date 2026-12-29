@@ -2,25 +2,25 @@
 
 # User guides
 
-The portal includes two step-by-step guides with screenshots.
+The portal provides two illustrated onboarding guides, one for each administrator role.
 
-| Guide | For | What it covers |
+| Guide | Audience | Content |
 |---|---|---|
-| **Adopter Admin Guide** | People who run the platform | Setup, onboarding, monitoring and day-to-day management |
-| **Institution Admin Guide** | People who manage one institution | Activating the account, applications, API keys, users and usage |
+| **Adopter Admin Guide** | Adopter Admin | Setup, onboarding, monitoring and platform maintenance |
+| **Institution Admin Guide** | Institution Admin | Account activation, applications, API keys, users and usage |
 
-## Where to find them
+## Access to the guides
 
-| When | How |
+| State | Access |
 |---|---|
-| Before you sign in | Open them from the portal's home page |
-| After you sign in | Open the menu at the top right and click **Onboarding guide**. The guide for your role opens |
+| Not signed in | Links on the portal home page |
+| Signed in | **Onboarding guide** in the account menu at the top right |
 
-## Good to know
+## Key points
 
-The guides include a readiness checklist that saves your progress. You can also use the one in [Before you begin](../00-introduction/before-you-begin.md).
+Each guide includes a readiness checklist that saves its progress automatically. The same items are listed in the [Readiness checklist](../00-introduction/before-you-begin.md).
 
-## Next
+## Next step
 
 Follow the [End-to-end setup](../00-introduction/end-to-end-setup.md).
 

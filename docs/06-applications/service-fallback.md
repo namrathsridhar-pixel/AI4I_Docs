@@ -2,72 +2,72 @@
 
 # Service fallback
 
-A service fallback keeps an application running when its main service has a problem. You choose a primary service and a backup. AI4I Orchestrate switches to the backup automatically.
+A service fallback maintains application availability when a primary service is unavailable. AI4I Orchestrate automatically routes the application's requests to the configured fallback service.
 
 | | |
 |---|---|
-| **Who** | Institution Admin, Adopter Admin |
-| **Where** | The institution's **Applications** tab, then the **Service fallbacks** icon |
-| **Before you start** | The tier includes at least two published services of the same task type |
-| **Result** | Every API key of the application uses the fallback when needed |
+| **Role** | Institution Admin, Adopter Admin |
+| **Navigation** | **Applications** tab of the institution, **Service fallbacks** icon |
+| **Prerequisites** | The tier includes at least two published services of the same task type |
+| **Outcome** | The fallback applies to all API keys of the application |
 
 ## How it works
 
-![How a fallback works. The application sends a request. AI4I Orchestrate sends it to the primary service. If that service responds, the application gets the response. If not, AI4I Orchestrate sends the request to the fallback service. If that one does not respond either, the application gets an error.](../assets/flow-how-a-fallback-works.svg)
+![How a fallback works. The application sends a request. AI4I Orchestrate sends it to the primary service. If that service responds, the application receives the response. If not, AI4I Orchestrate sends the request to the fallback service. If the fallback service also fails, the application receives an error.](../assets/flow-how-a-fallback-works.svg)
 
-*Each column shows who acts.*
+*Each column identifies who performs the action.*
 
-Nothing changes in the application itself. It keeps calling the same service.
+No change is required in the application. It continues to call the primary service.
 
-## Flow
+## Process flow
 
 ![Set a service fallback: open Service fallbacks, add a fallback, choose the primary and fallback services, and save.](../assets/flow-set-a-fallback.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Click the **Service fallbacks** icon next to the application.
 2. Click **Add fallback**.
 3. Select the **Primary service**, then the **Fallback service**.
 4. Click **Save changes**.
 
-## Fields
+## Field reference
 
 ![The Service fallbacks dialog shows the tier and one fallback with its primary and fallback service.](../assets/screen-service-fallbacks.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | **Primary service** | The service the application normally calls |
-| 2 | **Fallback service** | The backup. It must be published, in the same tier and of the same task type |
-| 3 | **Add fallback** | Adds another pair, for another primary service. Use **Remove** to delete a pair |
+| 1 | **Primary service** | The service that the application calls |
+| 2 | **Fallback service** | The secondary service. Must be published, mapped to the same tier and of the same task type |
+| 3 | **Add fallback** | Adds a fallback for another primary service. **Remove** deletes a fallback |
 
-## When a fallback is used
+## Fallback conditions
 
-| Situation | Is the fallback used? |
+| Condition | Fallback used |
 |---|---|
-| The primary service takes too long, cannot be reached or has a server error | Yes |
-| The request itself is wrong, for example a field is missing | No |
-| The primary service is unpublished or no longer in the tier | No |
+| The primary service times out, is unreachable or returns a server error | Yes |
+| The request is invalid, for example a required field is missing | No |
+| The primary service is unpublished or no longer mapped to the tier | No |
 
-## Good to know
+## Key points
 
-- With the same model, the output stays consistent. With a different model, the output may differ, so choose one that suits the application.
-- A fallback does not guarantee that every request succeeds. The backup can have a problem too.
+- When both services use the same model, the output remains consistent. When the models differ, the output may differ. Select a model that is suitable for the application.
+- A fallback does not guarantee that every request succeeds. The request fails if the fallback service is also unavailable.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| **Save changes** is disabled | Every fallback needs both a primary and a fallback service |
-| No other service can be selected | The tier has only one published service of this task type |
-| A saved fallback is marked as no longer available | Its service was unpublished or left the tier. Replace or remove it, then save |
+| **Save changes** is disabled | Select both a primary and a fallback service for every fallback |
+| No fallback service is listed | The tier includes only one published service of this task type |
+| A saved fallback is marked as unavailable | Its service is unpublished or no longer mapped to the tier. Replace or remove the fallback, then save |
 
-## Next
+## Next step
 
-See how often fallbacks are used in the [Usage Dashboard](../11-usage-dashboard/applications.md).
+Review fallback usage in the [Usage Dashboard](../11-usage-dashboard/applications.md).
 
 ---
 

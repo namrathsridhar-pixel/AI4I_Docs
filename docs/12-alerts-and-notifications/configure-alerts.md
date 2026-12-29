@@ -1,80 +1,80 @@
-[Home](../../README.md) › [Alerts & Notifications](README.md) › Configure
+[Home](../../README.md) › [Alerts & Notifications](README.md) › Configure alerts and notifications
 
-# Configure
+# Configure alerts and notifications
 
-Choose which alerts are sent, at what level and to whom. Metering and monitoring each have their own tab.
+Define the scope, thresholds and recipients of each alert and notification. Metering and monitoring are configured on separate tabs.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin |
-| **Where** | **Govern > Alerts & Notifications** |
-| **Before you start** | You know which levels matter, for example 80% and 90% of a budget |
-| **Result** | The right people get an email at the right time |
+| **Role** | Adopter Admin |
+| **Navigation** | **Govern > Alerts & Notifications** |
+| **Prerequisites** | The required thresholds are approved, for example 80% and 90% of a budget |
+| **Outcome** | The selected recipients are notified when a threshold is reached |
 
-## Flow
+## Process flow
 
-![Configure notifications and usage alerts: set the scope, turn thresholds on, choose whether you get a copy, and submit.](../assets/flow-configure-metering-alerts.svg)
+![Configure notifications and usage alerts: set the scope, enable thresholds, select whether the Adopter Admin receives a copy, and submit.](../assets/flow-configure-metering-alerts.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Open **Alerts & Notifications** and the **Metering** tab. Then choose **Notifications Catalog** or **Alerts Catalog**.
-2. Set the **Scope** of each item: **Global** or **Institution**.
-3. For alerts, turn on the thresholds you want and edit their values.
-4. Tick **Adopter Admin** if you also want a copy. This is available for items with Global scope.
+1. Open **Alerts & Notifications** and select the **Metering** tab. Select **Notifications Catalog** or **Alerts Catalog**.
+2. Set the **Scope** of each item to **Global** or **Institution**.
+3. For alerts, enable the required thresholds and set their values.
+4. Select **Adopter Admin** to receive a copy. This option applies to items with Global scope.
 5. Click **Submit**.
 
-## Fields
+## Field reference
 
 ![Alerts and Notifications, Metering tab, Alerts Catalog. Each alert has a scope, a recipient option, three threshold values and a delivery channel.](../assets/screen-alerts-metering.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | Catalog | Switches between notifications and alerts |
-| 2 | **Scope** | **Global** reaches every Institution Admin. **Institution** reaches only those who subscribe |
+| 1 | Catalog tabs | Switch between notifications and alerts |
+| 2 | **Scope** | **Global**: all Institution Admins. **Institution**: subscribed institutions only |
 | 3 | **Recipient** | Sends a copy to the Adopter Admin |
-| 4 | **Threshold Values** | Three levels for each alert. Each one is on or off. Whole percentages from 1 to 99, with no duplicates |
+| 4 | **Threshold Values** | Three thresholds for each alert, enabled or disabled separately. Unique whole percentages from 1 to 99 |
 
 ## Monitoring alerts
 
-![Configure service performance alerts: turn on thresholds, choose recipients and submit. Both are needed for an alert to be sent.](../assets/flow-configure-monitoring-alerts.svg)
+![Configure service performance alerts: enable thresholds, select recipients and submit. Both are required for an alert to be sent.](../assets/flow-configure-monitoring-alerts.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-1. Open the **Monitoring** tab.
-2. Turn on the thresholds you want and edit their values.
-3. Choose who receives each alert: Adopter Admin, Moderator or both.
+1. Select the **Monitoring** tab.
+2. Enable the required thresholds and set their values.
+3. Select the recipients of each alert: Adopter Admin, Moderator or both.
 4. Click **Submit**.
 
 ![Alerts and Notifications, Monitoring tab. Each service performance alert has recipients and three threshold values.](../assets/screen-alerts-monitoring.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | **Recipient** | Nobody is selected at first |
-| 2 | **Threshold Values** | A percentage for error rates, or seconds for latency |
+| 1 | **Recipient** | No recipient is selected by default |
+| 2 | **Threshold Values** | Percentage for error rates, seconds for latency |
 
-## Good to know
+## Key points
 
-- Each alert has three thresholds. You can change them, but not add more.
-- When you move an item from Global to Institution, every institution is unsubscribed and must opt in again.
-- **Key Rotated** is always Global. **Grace Period Ending** and **API Key Expiring** are sent automatically and are not listed here.
+- Each alert has three thresholds. Their values can be changed, but thresholds cannot be added.
+- Changing an item from Global to Institution scope unsubscribes all institutions. Each institution must subscribe again.
+- The scope of **Key Rotated** is fixed. **Grace Period Ending** and **API Key Expiring** are sent automatically and are not listed on this page.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| No alerts arrive | Check that at least one threshold is on. For monitoring alerts, check that a recipient is selected too |
-| A value is refused | It is a duplicate or outside the allowed range |
+| Alerts are not received | Confirm that at least one threshold is enabled. For monitoring alerts, confirm that a recipient is also selected |
+| A threshold value is rejected | The value is a duplicate or outside the permitted range |
 
-## Next
+## Next step
 
-See [How emails are sent](delivery.md) to understand when an alert is repeated.
+See [Email delivery rules](delivery.md) for the conditions under which an alert is repeated.
 
 ---
 
-← [Alert and notification catalogue](alert-catalogue.md) &nbsp;|&nbsp; [Subscribe](subscribe.md) →
+← [Alert and notification catalogue](alert-catalogue.md) &nbsp;|&nbsp; [Subscribe to notifications](subscribe.md) →

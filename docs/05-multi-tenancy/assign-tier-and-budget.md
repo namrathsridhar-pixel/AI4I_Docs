@@ -2,66 +2,66 @@
 
 # Assign tier and budget
 
-An institution needs a tier and a budget before its applications can use any service. You set both in one step.
+An institution requires a tier and a budget before its applications can use any service. Both are assigned in one procedure.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin |
-| **Where** | **Manage > Institutions**, then **Assign Tier** in the **Actions** column |
-| **Before you start** | At least one active tier has a published service |
-| **Result** | The institution's limits and budget apply at once |
+| **Role** | Adopter Admin |
+| **Navigation** | **Manage > Institutions**, **Assign Tier** in the **Actions** column |
+| **Prerequisites** | At least one active tier has a published service |
+| **Outcome** | The limits and budget of the institution are in effect |
 
-## Flow
+## Process flow
 
 ![Assign a tier and budget: click Assign Tier, select the tier, enter the budget and dates, and click Assign.](../assets/flow-assign-a-tier-and-budget.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Find the institution and click the **Assign Tier** icon.
-2. Select the tier, enter the budget and set its dates.
+1. Locate the institution and click the **Assign Tier** icon.
+2. Select the tier, enter the budget and set its effective dates.
 3. Click **Assign**.
 
-## Fields
+## Field reference
 
 ![The Assign Tier dialog with the tier, the budget, and the dates the budget is effective from and to.](../assets/screen-assign-tier.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | Field | Required | Rule |
+| # | Field | Required | Validation rule |
 |---|---|---|---|
 | 1 | **Tier** | Yes | One active tier |
-| 2 | **Budget** | Yes | The total for the whole period, in rupees. More than 0 |
-| 3 | **Budget Effective From** | Yes | Today or later. Cannot be changed after you assign it |
-| 4 | **Budget Effective To** | Yes | At least one day after the start. Can be moved later |
+| 2 | **Budget** | Yes | Total amount in rupees for the budget period. Must be greater than 0 |
+| 3 | **Budget Effective From** | Yes | Current date or later. Cannot be changed after assignment |
+| 4 | **Budget Effective To** | Yes | At least one day after the start date. Can be extended later |
 
-## Change it later
+## Change an assignment
 
 Click **Manage Tier** next to the institution.
 
-| To change | Do this | Applies |
+| Change | Action | Effective |
 |---|---|---|
-| Tier | Select another active tier | At once. The budget and the amount already spent stay the same |
-| Budget | Enter the amount to add | At once. A budget can be increased, not reduced |
-| End date | Select a later date | At once |
+| Tier | Select another active tier | Immediately. The budget and the amount spent are unchanged |
+| Budget | Enter the amount to add | Immediately. A budget can be increased but not reduced |
+| End date | Select a later date | Immediately |
 
-## Good to know
+## Key points
 
-- A budget does not start again each month. It runs until its end date.
-- Quota use is counted for each tier. After a move, the institution starts from zero on the new tier. If it returns to the old tier in the same month, the earlier count continues.
+- The budget does not reset each month. It remains valid until its end date.
+- Quota usage is counted separately for each tier. After a tier change, usage starts from zero on the new tier. If the institution returns to its previous tier in the same month, the earlier count resumes.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The tier is not listed | It is not Active. [Activate it](../03-tier-management/tier-status.md) first |
-| **Budget expired** is shown | The end date has passed, and requests are refused. Extend the end date first, then add budget if needed |
-| Applications still cannot call a service | Check that the tier includes a published service |
+| The tier is not listed | The tier is not Active. [Activate it](../03-tier-management/tier-status.md) first |
+| **Budget expired** is displayed | The budget period has ended, and requests are rejected. Extend the end date, then increase the budget if required |
+| Applications cannot access a service | Confirm that the tier includes the published service |
 
-## Next
+## Next step
 
-The Institution Admin can now [create an application](../06-applications/create-an-application.md).
+The Institution Admin can [create an application](../06-applications/create-an-application.md).
 
 ---
 

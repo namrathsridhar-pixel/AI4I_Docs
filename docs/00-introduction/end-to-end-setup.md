@@ -1,51 +1,53 @@
 [Home](../../README.md) › [Introduction](README.md) › End-to-end setup
 
+![Implementation path, step 2 of 6: Prepare the implementation.](../assets/strip-2.svg)
+
 # End-to-end setup
 
-This is the full path from a new platform to the first request from an application. Follow the steps in order, because each one needs the step before it.
+This procedure covers the complete sequence from a new platform to the first request from an application. Complete the steps in order. Each step depends on the previous one.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Institution Admin |
-| **Where** | The AI4I Orchestrate portal |
-| **Before you start** | Complete the [checklist](before-you-begin.md) |
-| **Result** | An application can call an AI model with its own API key |
+| **Role** | Adopter Admin and Institution Admin |
+| **Navigation** | AI4I Orchestrate portal |
+| **Prerequisites** | The [Readiness checklist](before-you-begin.md) is complete |
+| **Outcome** | An application can access an AI service with its own API key |
 
-## Flow
+## Process flow
 
 ![End-to-end setup. The Adopter Admin registers a model, creates a tier, creates and publishes a service and onboards the institution. The Institution Admin activates the account. The Adopter Admin assigns a tier and budget. The Institution Admin creates an application and an API key, and the application sends its first request.](../assets/flow-end-to-end-setup.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. **Adopter Admin:** [register a model](../02-model-management/register-a-model.md).
-2. **Adopter Admin:** [create a tier](../03-tier-management/create-a-tier.md) and activate it.
-3. **Adopter Admin:** [create a service](../04-service-management/create-a-service.md) for the model and publish it.
-4. **Adopter Admin:** [create the institution](../05-multi-tenancy/onboard-an-institution.md).
-5. **Institution Admin:** set a password from the activation email.
-6. **Adopter Admin:** [assign a tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) to the institution.
-7. **Institution Admin:** [create an application](../06-applications/create-an-application.md) and give it a share of the budget.
-8. **Institution Admin:** [create an API key](../07-api-key-management/create-an-api-key.md) and give it to the application.
+1. **Adopter Admin:** [Register a model](../02-model-management/register-a-model.md).
+2. **Adopter Admin:** [Create a tier](../03-tier-management/create-a-tier.md) and activate it.
+3. **Adopter Admin:** [Create a service](../04-service-management/create-a-service.md) for the model and publish it.
+4. **Adopter Admin:** [Create the institution](../05-multi-tenancy/onboard-an-institution.md).
+5. **Institution Admin:** Set a password using the activation email.
+6. **Adopter Admin:** [Assign a tier and budget](../05-multi-tenancy/assign-tier-and-budget.md) to the institution.
+7. **Institution Admin:** [Create an application](../06-applications/create-an-application.md) and allocate a budget to it.
+8. **Institution Admin:** [Create an API key](../07-api-key-management/create-an-api-key.md) for the application.
 
-## Good to know
+## Key points
 
-- Repeat steps 1 and 3 for each model you offer. You need a new tier only when you want different limits.
+- Repeat steps 1 and 3 for each model. A new tier is required only when different usage limits apply.
 - Repeat steps 4 to 8 for each institution.
-- An institution's tier must include at least one published service. Otherwise there is nothing for its applications to call.
+- The assigned tier must include at least one published service.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| **Create Service** is not shown | Activate at least one tier (step 2) |
-| The institution stays Pending Activation | Its contact has not set a password yet. Send the email again (step 5). If email is not set up, see [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md#steps) |
-| An API key cannot be created | Check that the institution has a tier and a current budget, and that the application has a budget share (steps 6 and 7) |
+| **Create Service** is not displayed | Activate at least one tier (step 2) |
+| The institution remains in Pending Activation | The contact has not set a password. Resend the activation email (step 5). If email is not configured, see [Onboard an institution](../05-multi-tenancy/onboard-an-institution.md#procedure) |
+| An API key cannot be created | Confirm that the institution has a tier and a current budget, and that the application has a budget allocation (steps 6 and 7) |
 
-## Next
+## Next step
 
-After setup, follow the platform in the [Usage Dashboard](../11-usage-dashboard/README.md) and turn on [alerts](../12-alerts-and-notifications/README.md).
+Review platform activity in the [Usage Dashboard](../11-usage-dashboard/README.md) and configure [Alerts & Notifications](../12-alerts-and-notifications/README.md).
 
 ---
 
-← [Before you begin](before-you-begin.md) &nbsp;|&nbsp; [Key terms](key-terms.md) →
+← [Readiness checklist](before-you-begin.md) &nbsp;|&nbsp; [Key terms](key-terms.md) →

@@ -1,55 +1,57 @@
 [Home](../../README.md) › AI/ML Model types
 
+![Implementation path, step 3 of 6: Configure the AI service catalogue.](../assets/strip-3.svg)
+
 # AI/ML Model types
 
-A model task type describes the kind of work a model does. It decides how a model is called, how its use is counted and how it is priced.
+The model task type defines the task that a model performs. It determines the request format, the unit of measurement and the pricing of the service.
 
 ## Text
 
-| Type | What goes in | What comes out | Counted in |
+| Task type | Input | Output | Unit |
 |---|---|---|---|
-| **LLM**<br/>Large language model | Text | Text: answers, summaries, translations | Tokens |
-| **NMT**<br/>Neural machine translation | Text | The text in another language | Characters |
-| **NER**<br/>Named entity recognition | Text | Names, places, dates and organisations | Characters |
-| **Transliteration** | Text | The same words in another script | Characters |
-| **Text language detection** | Text | The language it is written in | Characters |
+| **LLM**<br/>Large language model | Text | Generated text, such as answers, summaries and translations | Tokens |
+| **NMT**<br/>Neural machine translation | Text | Translated text | Characters |
+| **NER**<br/>Named entity recognition | Text | Names, locations, dates and organisations | Characters |
+| **Transliteration** | Text | The same text in another script | Characters |
+| **Text language detection** | Text | Language of the text | Characters |
 
 ## Speech and audio
 
-| Type | What goes in | What comes out | Counted in |
+| Task type | Input | Output | Unit |
 |---|---|---|---|
-| **ASR**<br/>Automatic speech recognition | Speech | Text | Audio minutes |
-| **TTS**<br/>Text to speech | Text | Speech | Characters |
-| **Audio language detection** | Audio | The language spoken | Audio minutes |
-| **Speaker diarization** | Audio | Who spoke, and when | Audio minutes |
-| **Language diarization** | Audio | Which language was spoken, and when | Audio minutes |
+| **ASR**<br/>Automatic speech recognition | Audio | Transcribed text | Audio minutes |
+| **TTS**<br/>Text to speech | Text | Audio | Characters |
+| **Audio language detection** | Audio | Spoken language | Audio minutes |
+| **Speaker diarization** | Audio | Speaker segments with timestamps | Audio minutes |
+| **Language diarization** | Audio | Language segments with timestamps | Audio minutes |
 
 ## Images
 
-| Type | What goes in | What comes out | Counted in |
+| Task type | Input | Output | Unit |
 |---|---|---|---|
-| **OCR**<br/>Optical character recognition | An image or document | The text in it | Images |
+| **OCR**<br/>Optical character recognition | Image or document | Extracted text | Images |
 
-## Standard API formats
+## OpenAI-compatible endpoints
 
-LLM and speech services can also be called in the widely used OpenAI format. An application already built for it needs only three changes: your platform's address, an AI4I Orchestrate API key, and the **Service ID** as the model name.
+LLM and speech services are also available in the OpenAI API format. An existing OpenAI-compatible application requires three configuration changes: the platform URL, an AI4I Orchestrate API key, and the **Service ID** as the model name.
 
-| Purpose | Route |
+| Purpose | Endpoint |
 |---|---|
-| Chat, with optional streaming | `POST /api/v1/chat/completions` |
-| Speech to text | `POST /api/v1/audio/transcriptions` |
-| Speech to English text | `POST /api/v1/audio/translations` |
-| Text to speech | `POST /api/v1/audio/speech` |
-| List the available LLM services | `GET /api/v1/models` |
+| Chat completion, with optional streaming | `POST /api/v1/chat/completions` |
+| Speech transcription | `POST /api/v1/audio/transcriptions` |
+| Speech translation to English | `POST /api/v1/audio/translations` |
+| Speech synthesis | `POST /api/v1/audio/speech` |
+| List of available LLM services | `GET /api/v1/models` |
 
-## Good to know
+## Key points
 
-- Each deployment chooses which task types to offer, so your portal may show fewer.
-- Combining several task types in one call (a pipeline) is not available yet.
+- The available task types are configured for each deployment.
+- Pipelines, which combine several task types in one request, are not available in the current product.
 
-## Next
+## Next step
 
-[Register a model](../02-model-management/register-a-model.md), or try one in the [Playground](../14-orchestrate-portal/playground.md).
+[Register a model](../02-model-management/register-a-model.md), or evaluate a service in the [Playground](../14-orchestrate-portal/playground.md).
 
 ---
 

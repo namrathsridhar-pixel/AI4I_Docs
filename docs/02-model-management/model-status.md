@@ -2,61 +2,61 @@
 
 # Model status
 
-A model is either **Active** or **Deprecated**. Deprecate a model when you no longer want to offer it.
+A model is either **Active** or **Deprecated**. Deprecate a model to withdraw it from use in new services.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin, Moderator |
-| **Where** | **Catalog > Models**, in the **Actions** column |
-| **Before you start** | All services of the model are unpublished |
-| **Result** | The model can no longer be used for new services |
+| **Role** | Adopter Admin, Moderator |
+| **Navigation** | **Catalog > Models**, **Actions** column |
+| **Prerequisites** | All services of the model are unpublished |
+| **Outcome** | The model is unavailable for new services |
 
-## Status meaning
+## Status definitions
 
-| Status | What it means |
+| Status | Definition |
 |---|---|
-| **Active** | You can create services for the model and publish them |
-| **Deprecated** | You cannot create or publish services for the model |
+| **Active** | Services can be created and published for the model |
+| **Deprecated** | Services cannot be created or published for the model |
 
-## Status changes
+## Status transitions
 
 ![Model status: a registered model is Active. It can be deprecated when none of its services is published, and activated again.](../assets/state-model.svg)
 
-| From | To | When |
+| From | To | Condition |
 |---|---|---|
 | New | Active | The model is registered |
 | Active | Deprecated | None of its services is published |
-| Deprecated | Active | Fewer than 5 versions of the model are active |
+| Deprecated | Active | The model has fewer than five active versions (default limit) |
 
-## Flow
+## Process flow
 
-![Deprecate a model: find it, make sure none of its services is published, turn off its switch and confirm.](../assets/flow-deprecate-a-model.svg)
+![Deprecate a model: locate it, confirm that none of its services is published, turn off its toggle and confirm.](../assets/flow-deprecate-a-model.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Find the model in **Catalog > Models**.
-2. Turn off the switch in the **Actions** column.
+1. Locate the model in **Catalog > Models**.
+2. Turn off the toggle in the **Actions** column.
 3. Click **Confirm**.
 
-To bring a model back, turn the switch on and click **Confirm**.
+To activate a deprecated model, turn on the toggle and click **Confirm**.
 
-## Good to know
+## Key points
 
-- After you activate a model, its services stay unpublished until you publish them again.
-- A model that has no service shows **NA** instead of a switch. It is not available to anyone, so there is nothing to stop.
+- After activation, the services of the model remain unpublished until they are published again.
+- A model without services displays **NA** instead of a toggle. It is not available to institutions.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The switch is disabled | A service of this model is still published. [Unpublish](../04-service-management/service-status.md) it first |
-| The model cannot be activated | Too many versions are active. Deprecate another version first |
+| The toggle is disabled | At least one service of the model is published. [Unpublish](../04-service-management/service-status.md) it first |
+| The model cannot be activated | The limit of active versions is reached. Deprecate another version first |
 
-## Next
+## Next step
 
-Go to [Service status](../04-service-management/service-status.md), or back to [Model Management](README.md).
+See [Service status](../04-service-management/service-status.md), or return to [Model Management](README.md).
 
 ---
 

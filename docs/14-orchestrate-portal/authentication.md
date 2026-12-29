@@ -2,76 +2,76 @@
 
 # Authentication
 
-Sign in with your email and password, or with Google. If you do not have an account yet, you can sign up.
+Users sign in with an email address and password, or with Google single sign-on (SSO). New users can sign up for an account.
 
 | | |
 |---|---|
-| **Who** | Everyone |
-| **Where** | The portal link, shared by your Adopter Admin or implementation team |
-| **Before you start** | You have an account. If not, see [Sign up](#sign-up) |
-| **Result** | The page for your role opens |
+| **Role** | All users |
+| **Navigation** | Portal URL provided by the Adopter Admin or implementation team |
+| **Prerequisites** | An active account. To create one, see [Sign up](#sign-up) |
+| **Outcome** | The landing page for the user's role is displayed |
 
-## Flow
+## Process flow
 
-![Sign in with email and password or Google. If the details are correct and the account and institution are active, the page for your role opens.](../assets/flow-sign-in.svg)
+![Sign in with email and password or Google. If the credentials are valid and the account and institution are active, the landing page for the role opens.](../assets/flow-sign-in.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Open the portal link.
-2. Enter your email address and password.
+1. Open the portal URL.
+2. Enter the email address and password.
 3. Click **Sign In**.
 
-## Fields
+## Field reference
 
 ![The sign-in page with email, password, Sign In, Sign in with Google and Guest options, and a link to sign up.](../assets/screen-sign-in.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | **Email** and **Password** | Your sign-in details |
-| 2 | **Forgot Password?** | Sends you a link to [set a new password](password-management.md) |
-| 3 | **Sign in with Google** | Single sign-on (SSO) with your Google account, if your deployment has it turned on |
-| 4 | **Sign in as Guest** | Opens a [shared account](anonymous-access.md) with some services |
+| 1 | **Email** and **Password** | Sign-in credentials |
+| 2 | **Forgot Password?** | Starts the [password reset](password-management.md) |
+| 3 | **Sign in with Google** | Single sign-on (SSO) with a Google account, if enabled for the deployment |
+| 4 | **Sign in as Guest** | Opens the [shared guest account](anonymous-access.md) |
 | 5 | **Sign Up** | Creates a new account |
 
 ## Sign up
 
-![Sign up: enter your details, open the link in the verification email, and sign in. New accounts get the User role, which the Adopter Admin can change later.](../assets/flow-sign-up.svg)
+![Sign up: enter the account details, open the link in the verification email, and sign in. New accounts are assigned the User role, which the Adopter Admin can change later.](../assets/flow-sign-up.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-1. Open **Sign Up** and enter your full name, email address and password.
+1. Open **Sign Up** and enter the full name, email address and password.
 2. Accept the Terms of Service and Privacy Policy and click **Sign Up**.
-3. Open the link in the verification email. It is valid for 48 hours, unless your deployment sets another time.
+3. Open the link in the verification email. The link is valid for 48 hours by default.
 
-A new account gets the **User** role. The Adopter Admin can [change it later](../08-rbac/assign-roles.md).
+New accounts are assigned the **User** role. The Adopter Admin can [change it later](../08-rbac/assign-roles.md).
 
-People who belong to an institution do not sign up here. The Institution Admin's account is created when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md), and the Institution Admin [adds everyone else](../05-multi-tenancy/institution-users.md).
+Institution users do not sign up. The Institution Admin account is created when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md), and the Institution Admin [adds the other users](../05-multi-tenancy/institution-users.md).
 
 ## Sign out
 
-Open the menu at the top right and click **Sign out**. This signs you out on all your devices.
+Open the account menu at the top right and click **Sign out**. This ends the user's sessions on all devices.
 
-## Good to know
+## Key points
 
-- You can sign in on more than one device.
-- A session ends after a set time, or when you close the browser.
-- If your account uses the same email address as your Google account, both ways open the same account.
+- Concurrent sessions on multiple devices are permitted.
+- A session ends after a fixed duration, or when the browser is closed.
+- If a Google account uses the same email address as an existing account, both methods open the same account.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| Sign-in is refused | Check your details. If they are correct, your account or institution may be suspended. Contact your Adopter Admin or Institution Admin |
-| The email is already in use when you sign up | You already have an account. Sign in, or reset your password |
+| Sign-in is rejected | Verify the credentials. If they are correct, the account or institution may be suspended. Contact the Adopter Admin or Institution Admin |
+| The email address is already registered | Sign in with the existing account, or reset the password |
 | The verification link has expired | On the page that opens, click **Resend verification email** |
 
-## Next
+## Next step
 
-Take a first look in the [Playground](playground.md).
+Evaluate a service in the [Playground](playground.md).
 
 ---
 

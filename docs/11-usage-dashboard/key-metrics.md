@@ -2,38 +2,38 @@
 
 # Key metrics
 
-Seven cards at the top of the dashboard show the whole platform at a glance. The heading on screen is **Platform Overview**.
+Seven platform-wide indicators summarise adoption and growth. They are displayed under **Platform Overview** at the top of the dashboard.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin, Usage Viewer |
-| **Where** | **Monitor > Usage**, at the top of the page |
+| **Role** | Adopter Admin, Usage Viewer |
+| **Navigation** | **Monitor > Usage**, **Platform Overview** |
 
-## On screen
+## Screen reference
 
 ![Usage Dashboard for the Adopter Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-## What it shows
+## Metric definitions
 
-| Card | What it means | Period |
+| Metric | Definition | Period |
 |---|---|---|
-| **Total Institutions** | All institutions on the platform | Now |
+| **Total Institutions** | Institutions registered on the platform | Current |
 | **Active Institutions** | Institutions with at least one request | Last 30 days |
-| **New Institutions** | Institutions added | Last 15 days |
-| **Budget-Exhausted Institutions** | Institutions that have spent their whole budget | Now |
-| **Total Models** | All registered models | Now |
+| **New Institutions** | Institutions onboarded | Last 15 days |
+| **Budget-Exhausted Institutions** | Institutions that have spent 100% of their budget | Current |
+| **Total Models** | Models registered on the platform | Current |
 | **Active Models** | Models with at least one request | Last 30 days |
-| **Model Usage Growth** | Change in model use | Last 30 days compared with the 30 days before |
+| **Model Usage Growth** | Percentage change in model usage | Last 30 days compared with the previous 30 days |
 
-## Good to know
+## Key points
 
-Each card has its own period. The date range on the page does not change it.
+Each metric has a fixed period. The selected date range does not affect these values.
 
-## Next
+## Next step
 
-Open the [Institutions](institutions.md) tab to see who is using the platform.
+Review usage by institution in the [Institutions](institutions.md) report.
 
 ---
 

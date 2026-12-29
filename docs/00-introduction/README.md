@@ -1,33 +1,37 @@
 [Home](../../README.md) › Introduction
 
+![Implementation path, step 1 of 6: Understand the platform.](../assets/strip-1.svg)
+
 # Introduction
 
-AI4I Orchestrate is the control layer that lets a nation, state or organisation run AI as reliable and governed infrastructure. It sits between AI models and the applications that use them.
+AI4I Orchestrate is the control layer that enables a nation, state or organisation to run AI as reliable and governed infrastructure. It operates between AI models and the applications that use them.
 
-An **adopter** hosts AI models and sets the rules for using them. **Institutions** use those models in their own applications, within the limits they are given.
+The **adopter** hosts AI models, defines the rules for their use and onboards institutions. Each **institution** consumes those models in its own applications, within the limits assigned to it.
 
-![AI4I Orchestrate sits between applications and AI models. Applications send requests with an API key. AI4I Orchestrate checks access and limits, sends the request to the right model service, and records usage and spending.](../assets/pic-platform.svg)
+![AI4I Orchestrate sits between applications and AI models. Applications send requests with an API key. AI4I Orchestrate verifies access and limits, routes the request to the published model service, and records usage and spending.](../assets/pic-platform.svg)
 
-## What it gives you
+## Capabilities
 
-| You want to | AI4I Orchestrate gives you |
+| Objective | Capability |
 |---|---|
-| Offer many models through one platform | A model registry and priced services |
-| Share limited capacity fairly | Tiers with a monthly quota and a rate limit |
-| Keep spending under control | A budget for every institution, with a share for each application and API key |
-| Keep institutions separate | Separate users, applications, keys, usage and logs for each institution |
-| Keep applications running | A fallback service when the main one is unavailable |
-| Know what is happening | Usage dashboard, alerts, request logs and traces |
+| Offer multiple AI models through one platform | Model registry and priced services |
+| Allocate shared capacity fairly | Tiers with a monthly quota and a rate limit |
+| Control spending | Budgets at institution, application and API key level |
+| Isolate institutions from one another | Separate users, applications, API keys, usage and logs for each institution |
+| Secure application access | API keys with defined permissions, budget and expiry |
+| Maintain application availability | Automatic service fallback when a primary service is unavailable |
+| Maintain operational visibility | Usage dashboard, alerts, request logs and traces |
 
 ## In this section
 
-| Page | What it helps you do |
+| Page | Purpose |
 |---|---|
-| [How access works](how-access-works.md) | Understand the six building blocks and how they connect |
-| [Roles and menu](roles-and-menu.md) | See who does what, and where to find it |
-| [Before you begin](before-you-begin.md) | Collect everything you need before setup |
-| [End-to-end setup](end-to-end-setup.md) | Follow the full path from first model to first request |
-| [Key terms](key-terms.md) | Look up a word |
+| [How access works](how-access-works.md) | Understand the access model and the limits that apply to each request |
+| [Roles and navigation](roles-and-menu.md) | Identify each role and its menu |
+| [Readiness checklist](before-you-begin.md) | Confirm the prerequisites for implementation |
+| [End-to-end setup](end-to-end-setup.md) | Follow the full sequence, from model registration to the first request |
+| [Key terms](key-terms.md) | Look up the definition of a term |
+| [Documentation conventions](documentation-conventions.md) | Interpret the flowcharts, screens and page structure |
 
 ---
 

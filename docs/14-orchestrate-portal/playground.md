@@ -2,73 +2,73 @@
 
 # Playground
 
-Try a service in the browser without writing any code. In some menus the Playground is called **Explore**.
+The Playground enables users to evaluate AI services in the browser without development effort. For the User role, the menu item is **Explore**.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin, Moderator, Institution Admin, User, guest |
-| **Where** | **Playground**, or **Try > Explore** |
-| **Before you start** | At least one service is published |
-| **Result** | You have seen how the service responds to your own input |
+| **Role** | Adopter Admin, Moderator, Institution Admin, User, Guest |
+| **Navigation** | **Playground**, or **Try > Explore** |
+| **Prerequisites** | At least one service is published |
+| **Outcome** | The output of the service is available for assessment |
 
-## Flow
+## Process flow
 
-![Try a service in the Playground: choose a task type, select a service, enter your input and run it.](../assets/flow-try-a-service.svg)
+![Evaluate a service in the Playground: select a task type and a service, provide the input and run it.](../assets/flow-try-a-service.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Open the **Playground** and click **Try it now** on a task type.
+1. Open the **Playground** and click **Try it now** for a task type.
 2. Select a service and its options, such as the source and target language.
-3. Enter your text, or add audio or an image, and run it.
+3. Provide text, audio or an image, and run the service.
 
-## The home page
+## Task type selection
 
 ![The Playground home page, titled AI Accessibility Studio, with one card for each task type and a Try it now button.](../assets/screen-playground.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-## Fields
+## Field reference
 
-An example with a large language model:
+The following example uses a large language model.
 
 ![Trying an LLM service: select the service and languages, enter the source text, click Translate and see the result and response time.](../assets/screen-playground-llm.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | **LLM Service** | Selects the service to try |
-| 2 | **Source Language** and **Target Language** | Set the languages |
-| 3 | **Source Text** | Takes your input. Then click **Translate** |
-| 4 | Result | Shows the output, the word count and the response time. You can copy it |
+| 1 | **LLM Service** | Selects the service to evaluate |
+| 2 | **Source Language** and **Target Language** | Define the languages |
+| 3 | **Source Text** | Accepts the input text. Click **Translate** to submit it |
+| 4 | Result | Displays the output, word count and response time |
 
 ## Input limits
 
 | Input | Limit |
 |---|---|
 | **Text** | 512 characters |
-| **Audio** | MP3 or WAV, 1-60 seconds, up to 10 MB. Record it or upload a file |
-| **Image** | JPEG or PNG, up to 10 MB. Upload a file or give a link |
+| **Audio** | MP3 or WAV, 1-60 seconds, up to 10 MB. Recorded in the browser or uploaded |
+| **Image** | JPEG or PNG, up to 10 MB. Uploaded or referenced by URL |
 
-## Good to know
+## Key points
 
-- The Playground is free. It does not use any budget and is not counted in the Usage Dashboard.
-- You can copy text results, and download speech results and transcripts.
-- These limits are for the Playground only. They do not apply to requests with an API key.
+- Playground requests are free of charge. They do not consume budget and are excluded from the Usage Dashboard.
+- Text results can be copied. Speech output and transcripts can be downloaded.
+- These input limits apply to the Playground only, not to API requests.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| **Sign in required** | This service is for signed-in users. [Sign in](authentication.md) first |
-| No service is listed | No service of this type is published yet |
-| The input is refused | It is over a limit. Shorten the text, or use a smaller file |
+| **Sign in required** is displayed | The service requires a signed-in user. [Sign in](authentication.md) first |
+| No service is listed | No service of this task type is published |
+| The input is rejected | The input exceeds a limit. Reduce the text length or file size |
 
-## Next
+## Next step
 
-To use the service in an application, [create an API key](../07-api-key-management/create-an-api-key.md).
+To integrate the service into an application, [create an API key](../07-api-key-management/create-an-api-key.md).
 
 ---
 

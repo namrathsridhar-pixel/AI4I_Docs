@@ -2,37 +2,37 @@
 
 # Model
 
-This tab shows which models are used and how well they work.
+The **Model** tab reports the usage and success rate of each model and service.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Usage Viewer for all institutions. Institution Admin for their own |
-| **Where** | **Monitor > Usage > Model** tab |
+| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Navigation** | **Monitor > Usage > Model** tab |
 
-## On screen
+## Screen reference
 
 ![The Model tab: overall success rate, most used model, models ranked by requests, and a table with each model, service, requests and success rate.](../assets/screen-usage-model.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it means |
+| # | Element | Definition |
 |---|---|---|
-| 1 | Summary cards | The share of successful requests across all models, and the most used model |
-| 2 | **Model Consumption** | The 5 or 10 models with the most requests |
-| 3 | **Model Consumption Drill Down** | Requests, units used and success rate for each model and service |
+| 1 | Summary metrics | Overall success rate across all models, and the model with the highest request volume |
+| 2 | **Model Consumption** | The 5 or 10 models with the highest request volume |
+| 3 | **Model Consumption Drill Down** | Requests, success rate and units consumed for each model and service |
 
 An Institution Admin also sees **Total Models** and **Active Models**.
 
-## Good to know
+## Key points
 
-- One model can be used through several services. The table shows each service in its own row.
-- Units are shown in each type's own measure, such as tokens or characters.
-- Expand an LLM row to see its input, cached input and output tokens.
-- Use the **Task Type** filter to narrow the table.
+- A model with multiple services has one row for each service.
+- Consumption is displayed in the native unit of the task type, such as tokens or characters.
+- Expand an LLM row to display input, cached input and output tokens.
+- Use the **Task Type** filter to limit the table to specific task types.
 
-## Next
+## Next step
 
-Open the [Budget](budget.md) tab to see what this use costs.
+Review the cost of this usage in the [Budget](budget.md) report.
 
 ---
 

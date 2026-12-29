@@ -2,54 +2,54 @@
 
 # Create an application
 
-Add an application so that it can have its own API keys and its own share of the budget.
+Register an application so that it can receive API keys and a budget allocation.
 
 | | |
 |---|---|
-| **Who** | Institution Admin, Adopter Admin |
-| **Where** | The institution's **Applications** tab |
-| **Before you start** | The institution has a tier and a budget |
-| **Result** | The application is ready for its first API key |
+| **Role** | Institution Admin, Adopter Admin |
+| **Navigation** | **Applications** tab of the institution |
+| **Prerequisites** | The institution has a tier and a budget |
+| **Outcome** | The application is registered and ready for its first API key |
 
-## Flow
+## Process flow
 
-![Create an application: enter its name and, if needed, a share of the budget. AI4I Orchestrate checks both and creates it.](../assets/flow-create-an-application.svg)
+![Create an application: enter its name and an optional budget allocation. AI4I Orchestrate checks both and creates it.](../assets/flow-create-an-application.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Open the **Applications** tab and click **Create Application**.
-2. Enter the name. Add a description, a domain and a budget share if you want.
+2. Enter the application name. The description, domain and budget allocation are optional.
 3. Click **Create Application**.
-4. Set up [service fallbacks](service-fallback.md), or skip this for now.
+4. Configure [service fallbacks](service-fallback.md), or skip this step.
 
-## Fields
+## Field reference
 
 ![The Create Application panel with application name, description, domain and budget allocation.](../assets/screen-create-application.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | Field | Required | Rule |
+| # | Field | Required | Validation rule |
 |---|---|---|---|
-| 1 | **Application name** | Yes | Up to 255 characters. Must be unique in the institution |
+| 1 | **Application name** | Yes | Up to 255 characters. Must be unique within the institution. Not case-sensitive |
 | 2 | **Description** | No | Up to 500 characters |
-| 3 | **Domain** | No | For example, citizen-services.gov.in. Helps you search later |
-| 4 | **Budget allocation** | No | A percentage of the institution's budget |
+| 3 | **Domain** | No | Used for search, for example citizen-services.gov.in |
+| 4 | **Budget allocation** | No | Percentage of the institution's budget |
 
-## Good to know
+## Key points
 
-- If you leave the budget empty, the portal shows **No ceiling**. The institution's budget still applies.
-- An application needs a budget share before you can create an API key for it. You can add the share later.
+- If no budget is allocated, the portal displays **No ceiling** and the institution's budget applies.
+- A budget allocation is required before an API key can be created for the application. It can be added later.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The name is refused | Another application in the institution already has it. Capital letters make no difference |
-| The budget is refused | It is more than what the institution has left. Enter a smaller percentage, or reduce another application first |
+| The application name is rejected | Another application in the institution uses this name. Enter a unique name |
+| The budget allocation is rejected | The value exceeds the unallocated budget of the institution. Enter a lower percentage, or reduce the allocation of another application |
 
-## Next
+## Next step
 
 [Create an API key](../07-api-key-management/create-an-api-key.md) for the application.
 

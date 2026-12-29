@@ -2,84 +2,84 @@
 
 # Institution users
 
-Add the people who need the portal, and choose what each one can do.
+Add users to an institution and assign the role that each user requires.
 
 | | |
 |---|---|
-| **Who** | Institution Admin for their own institution. Adopter Admin for any |
-| **Where** | Institution Admin: **Manage > Institution > Users** tab<br/>Adopter Admin: **Manage > Institutions**, open the institution, **Users** tab |
-| **Before you start** | The institution is Active, and you have each person's name and email address |
-| **Result** | The person can sign in with the role you gave them |
+| **Role** | Institution Admin: own institution. Adopter Admin: any institution |
+| **Navigation** | Institution Admin: **Manage > Institution > Users** tab<br/>Adopter Admin: **Manage > Institutions**, select the institution, **Users** tab |
+| **Prerequisites** | The institution is Active, and the name and email address of each user are available |
+| **Outcome** | The user can sign in with the assigned role |
 
-## Flow
+## Process flow
 
 ![Add a user: the Adopter Admin or Institution Admin enters the details, the new user receives an email, sets a password and becomes Active.](../assets/flow-add-a-user.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Open the **Users** tab and click **Add User**.
-2. Enter the details, select the role and click **Add User**.
-3. The new user opens the email and sets a password.
+2. Enter the user details, select the role and click **Add User**.
+3. The new user opens the activation email and sets a password.
 
-## Fields
+## Field reference
 
 ![The Add User panel with email, full name, role, phone number and the agreement checkbox.](../assets/screen-add-user.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | Field | Required | Rule |
+| # | Field | Required | Validation rule |
 |---|---|---|---|
-| 1 | **Email** | Yes | Must not belong to any other user on the platform. Cannot be changed later |
+| 1 | **Email** | Yes | Must be unique across the platform. Cannot be changed after creation |
 | 2 | **Full Name** | Yes | 2-80 characters |
-| 3 | **Role** | Yes | **User** to explore and try services, or **Institution Admin** to manage the institution |
-| 4 | **Phone Number** | No | With country code |
-| 5 | **Terms of Service and Privacy Policy** | Yes | Tick the box after the person has accepted them |
+| 3 | **Role** | Yes | **User**: explores and evaluates services. **Institution Admin**: administers the institution |
+| 4 | **Phone Number** | No | Include the country code |
+| 5 | **Terms of Service and Privacy Policy** | Yes | Select only after the user has accepted both documents |
 
-## Add the adopter's own staff
+## Add adopter users
 
-The Adopter Admin adds staff in the same way: open **Manage > Institutions**, then *default organisation*, then the **Users** tab. The roles there are Adopter Admin, Moderator, Usage Viewer and User.
+The Adopter Admin adds users of the adopter organisation in the same way: open **Manage > Institutions**, select *default organisation* and open the **Users** tab. The available roles are Adopter Admin, Moderator, Usage Viewer and User.
 
-Staff can also [sign up](../14-orchestrate-portal/authentication.md#sign-up) by themselves. They get the User role at first, and the Adopter Admin can [change it later](../08-rbac/assign-roles.md).
+Adopter users can also [sign up](../14-orchestrate-portal/authentication.md#sign-up). They are assigned the User role by default, and the Adopter Admin can [change it later](../08-rbac/assign-roles.md).
 
 ## Manage users
 
 ![The Users tab. A list of users with email, name, role, status and actions.](../assets/screen-user-list.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| Action | What it does |
+| Action | Result |
 |---|---|
-| Edit | Changes the username, full name, role or phone number |
-| **Suspend** | Stops the user from signing in |
-| **Activate** | Lets a suspended user sign in again |
-| **Delete** | Removes the user for good. The email address can be used again for a new user |
-| **Resend setup link** | Sends a new password link to a user who is Pending Activation |
+| **Edit** | Updates the username, full name, role or phone number |
+| **Suspend** | Blocks the user from signing in |
+| **Activate** | Restores the access of a suspended user |
+| **Delete** | Permanently removes the user. The email address can be registered again |
+| **Resend setup link** | Sends a new activation link to a user in Pending Activation |
 
-For **Suspend** and **Activate**, check the new status and click **Update**.
+To suspend or activate a user, verify the new status in the dialog and click **Update**.
 
-## Status changes
+## Status transitions
 
 ![User status: an added user is Pending Activation, becomes Active after setting a password, can be suspended and activated again, and can be deleted at any time.](../assets/state-user.svg)
 
-## Good to know
+## Key points
 
-- The password link is valid for 48 hours, unless your deployment sets another time.
-- Suspending or deleting a user does not stop any API key. Keys belong to applications, not to people.
-- An institution always needs one active Institution Admin.
+- The activation link is valid for 48 hours by default.
+- API keys belong to applications, not to users. Suspending or deleting a user does not affect any API key.
+- An institution must have at least one active Institution Admin.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The email is refused | It already belongs to another user. Use a different address |
-| You cannot suspend, delete or change the role of an Institution Admin | This person may be the last active Institution Admin. Give the role to someone else first. If this person is the institution's contact, ask the Adopter Admin to use **Change contact** first |
-| The user did not get an email | Use **Resend setup link**. If email is not set up for your deployment, ask your Adopter Admin to activate the account and share the sign-in details with you |
+| The email address is rejected | The address is registered to another user. Enter a different address |
+| An Institution Admin cannot be suspended, deleted or assigned another role | If the user is the only active Institution Admin, assign the role to another user first. If the user is the institution contact, the Adopter Admin must use **Change contact** first |
+| The activation email is not received | Click **Resend setup link**. If email is not configured for your deployment, the Adopter Admin activates the account and shares the sign-in credentials directly |
 
-## Next
+## Next step
 
-See [User and role assignment](../08-rbac/assign-roles.md) to change a role later.
+See [User and role assignment](../08-rbac/assign-roles.md) to change a role.
 
 ---
 

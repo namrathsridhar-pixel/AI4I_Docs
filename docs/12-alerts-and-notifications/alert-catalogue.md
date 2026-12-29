@@ -2,60 +2,60 @@
 
 # Alert and notification catalogue
 
-Every alert and notification the platform can send. The list is fixed. You choose who receives each one and when. Account emails, such as password links, are sent separately.
+The catalogue lists every alert and notification. The entries are predefined. Scope, thresholds and recipients are configurable.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin, Institution Admin |
-| **Where** | **Govern > Alerts & Notifications** |
+| **Role** | Adopter Admin, Institution Admin |
+| **Navigation** | **Govern > Alerts & Notifications** |
 
 ## Notifications
 
-| Notification | Sent when | Scope at first |
+| Notification | Trigger | Default scope |
 |---|---|---|
-| **Tier Assigned** | An institution gets its first tier | Institution |
-| **Tier Reassigned** | An institution moves to another tier | Global |
-| **Budget Assigned** | An institution gets its first budget | Institution |
-| **Budget Revised** | An institution's budget changes | Global |
-| **Quota Limit Updated** | A tier's quota changes. The email gives the start date | Global |
-| **Quota Exhausted** | A monthly quota is used up | Global |
-| **Budget Exhausted** | A budget is used up | Global |
-| **Key Rotated** | An API key is rotated | Always Global |
-| **Grace Period Ending** | 10, 5 and 1 days before an old key stops | Always Global |
-| **API Key Expiring** | 10, 5 and 1 days before a key expires | Always Global |
+| **Tier Assigned** | An institution is assigned its first tier | Institution |
+| **Tier Reassigned** | An institution is assigned a different tier | Global |
+| **Budget Assigned** | An institution is assigned its first budget | Institution |
+| **Budget Revised** | The budget of an institution changes | Global |
+| **Quota Limit Updated** | The quota of a tier changes. The email states the effective date | Global |
+| **Quota Exhausted** | 100% of a monthly quota is used | Global |
+| **Budget Exhausted** | 100% of a budget is used | Global |
+| **Key Rotated** | An API key is rotated | Global (fixed) |
+| **Grace Period Ending** | 10, 5 and 1 days before a rotated key expires | Global (fixed) |
+| **API Key Expiring** | 10, 5 and 1 days before an API key expires | Global (fixed) |
 
 ## Metering alerts
 
-| Alert | Thresholds | Measured against |
+| Alert | Default thresholds | Basis |
 |---|---|---|
-| **Quota Threshold** | 70%, 80%, 90% | The monthly quota of a task type |
-| **Budget Threshold** | 70%, 80%, 90% | The institution's budget |
+| **Quota Threshold** | 70%, 80%, 90% | Monthly quota of a task type |
+| **Budget Threshold** | 70%, 80%, 90% | Budget of the institution |
 
 ## Monitoring alerts
 
-| Alert | Thresholds | What it measures |
+| Alert | Default thresholds | Metric |
 |---|---|---|
-| **4xx Error Rate** | 1%, 5%, 10% | Requests refused because of a problem on the caller's side |
-| **5xx Error Rate** | 1%, 5%, 10% | Requests that failed on the platform or model side |
-| **P50 Latency** | 1s, 2s, 5s | Half of all requests finish within this time |
-| **P95 Latency** | 2s, 5s, 10s | 95% of requests finish within this time |
-| **P99 Latency** | 5s, 10s, 20s | 99% of requests finish within this time |
+| **4xx Error Rate** | 1%, 5%, 10% | Requests rejected because of a client error |
+| **5xx Error Rate** | 1%, 5%, 10% | Requests failed because of a platform or model error |
+| **P50 Latency** | 1s, 2s, 5s | Response time within which 50% of requests are completed |
+| **P95 Latency** | 2s, 5s, 10s | Response time within which 95% of requests are completed |
+| **P99 Latency** | 5s, 10s, 20s | Response time within which 99% of requests are completed |
 
-## Scope
+## Scope definitions
 
-| Scope | Who receives it |
+| Scope | Recipients |
 |---|---|
-| **Global** | Every Institution Admin, automatically |
-| **Institution** | Only institutions that subscribe |
+| **Global** | All Institution Admins. Delivery is mandatory |
+| **Institution** | Institutions that subscribe |
 
-## Good to know
+## Key points
 
-The thresholds above are the starting values. The Adopter Admin can change them.
+Account emails, such as activation and password reset links, are not part of this catalogue.
 
-## Next
+## Next step
 
-[Configure](configure-alerts.md) thresholds and recipients, or [subscribe](subscribe.md) your institution.
+[Configure alerts and notifications](configure-alerts.md), or [subscribe to notifications](subscribe.md).
 
 ---
 
-← [Alerts & Notifications](README.md) &nbsp;|&nbsp; [Configure](configure-alerts.md) →
+← [Alerts & Notifications](README.md) &nbsp;|&nbsp; [Configure alerts and notifications](configure-alerts.md) →

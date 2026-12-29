@@ -1,47 +1,66 @@
-# AI4I Orchestrate documentation
+![AI4I Orchestrate functional documentation. The control layer for running AI as reliable and governed infrastructure.](docs/assets/hero.svg)
 
-AI4I Orchestrate is the control layer that lets a nation, state or organisation run AI as reliable and governed infrastructure. An **adopter** hosts AI models. **Institutions** use them in their own applications, within clear limits on access, usage and spending.
+AI4I Orchestrate enables a nation, state or organisation to run AI as reliable and governed infrastructure. It operates between AI models and the applications that use them. An **adopter** hosts the models and governs their use. **Institutions** consume those models in their applications, within defined limits on access, usage and spending.
 
-This documentation explains what the platform does, who does what, and how each task works.
+## Platform overview
 
-![AI4I Orchestrate sits between applications and AI models. Applications send requests with an API key. AI4I Orchestrate checks access and limits, sends the request to the right model service, and records usage and spending.](docs/assets/pic-platform.svg)
+![AI4I Orchestrate sits between applications and AI models. Applications send requests with an API key. AI4I Orchestrate verifies access and limits, routes the request to the published model service, and records usage and spending.](docs/assets/pic-platform.svg)
 
-## Start here
+## Implementation path
 
-| You are | Follow this path |
-|---|---|
-| **New to the platform** | [Introduction](docs/00-introduction/README.md) → [How access works](docs/00-introduction/how-access-works.md) → [Roles and menu](docs/00-introduction/roles-and-menu.md) |
-| **An Adopter Admin** | [Before you begin](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Usage Dashboard](docs/11-usage-dashboard/README.md) |
-| **An Institution Admin** | [Activate your account](docs/05-multi-tenancy/onboard-an-institution.md#steps) → [Sign in](docs/14-orchestrate-portal/authentication.md) → [Create an application](docs/06-applications/create-an-application.md) → [Create an API key](docs/07-api-key-management/create-an-api-key.md) → [Add users](docs/05-multi-tenancy/institution-users.md) → [Follow usage](docs/11-usage-dashboard/README.md) |
+Complete the six steps in order. Select a step to open it.
 
-Looking for a word? See [Key terms](docs/00-introduction/key-terms.md).
+[![Step 1: Understand the platform. Architecture, access model, roles and terminology.](docs/assets/step-1.svg)](docs/00-introduction/README.md)
+
+[Introduction](docs/00-introduction/README.md) &nbsp;·&nbsp; [How access works](docs/00-introduction/how-access-works.md) &nbsp;·&nbsp; [Roles and navigation](docs/00-introduction/roles-and-menu.md) &nbsp;·&nbsp; [Key terms](docs/00-introduction/key-terms.md)
+
+[![Step 2: Prepare the implementation. Prerequisites, readiness checklist and the end-to-end sequence.](docs/assets/step-2.svg)](docs/00-introduction/before-you-begin.md)
+
+[Readiness checklist](docs/00-introduction/before-you-begin.md) &nbsp;·&nbsp; [End-to-end setup](docs/00-introduction/end-to-end-setup.md)
+
+[![Step 3: Configure the AI service catalogue. Register models, define tiers and publish priced services.](docs/assets/step-3.svg)](docs/02-model-management/README.md)
+
+[Register a model](docs/02-model-management/register-a-model.md) &nbsp;·&nbsp; [Create a tier](docs/03-tier-management/create-a-tier.md) &nbsp;·&nbsp; [Create a service](docs/04-service-management/create-a-service.md)
+
+[![Step 4: Onboard institutions. Create institutions, assign tiers and budgets, and manage users and roles.](docs/assets/step-4.svg)](docs/05-multi-tenancy/README.md)
+
+[Onboard an institution](docs/05-multi-tenancy/onboard-an-institution.md) &nbsp;·&nbsp; [Assign tier and budget](docs/05-multi-tenancy/assign-tier-and-budget.md) &nbsp;·&nbsp; [Institution users](docs/05-multi-tenancy/institution-users.md) &nbsp;·&nbsp; [Roles and permissions](docs/08-rbac/README.md)
+
+[![Step 5: Enable applications. Create applications, issue API keys and configure service fallbacks.](docs/assets/step-5.svg)](docs/06-applications/README.md)
+
+[Create an application](docs/06-applications/create-an-application.md) &nbsp;·&nbsp; [Create an API key](docs/07-api-key-management/create-an-api-key.md) &nbsp;·&nbsp; [Service fallback](docs/06-applications/service-fallback.md)
+
+[![Step 6: Monitor and govern. Track usage and spending, configure alerts and analyse requests.](docs/assets/step-6.svg)](docs/11-usage-dashboard/README.md)
+
+[Usage Dashboard](docs/11-usage-dashboard/README.md) &nbsp;·&nbsp; [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) &nbsp;·&nbsp; [Logs Dashboard](docs/13-logs-dashboard/README.md)
+
+## Documentation by role
+
+| Role | Responsibility | Recommended reading |
+|---|---|---|
+| **Executive or programme sponsor** | Oversight of the implementation | [Introduction](docs/00-introduction/README.md) → [How access works](docs/00-introduction/how-access-works.md) → [Usage Dashboard](docs/11-usage-dashboard/README.md) |
+| **Adopter Admin** | Platform governance and operations | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
+| **Moderator** | Model and service administration | [Model Management](docs/02-model-management/README.md) → [Service Management](docs/04-service-management/README.md) → [Logs Dashboard](docs/13-logs-dashboard/README.md) |
+| **Institution Admin** | Institution, application and API key administration | [Account activation](docs/05-multi-tenancy/onboard-an-institution.md#procedure) → [Applications](docs/06-applications/README.md) → [API Key Management](docs/07-api-key-management/README.md) |
+| **Usage Viewer** | Usage and spending analysis | [Usage Dashboard](docs/11-usage-dashboard/README.md) |
 
 ## All sections
 
-| # | Section | Pages |
+| No. | Section | Scope |
 |---|---|---|
-| 1 | [Model Hosting](docs/01-model-hosting/README.md) | Recommended model serving frameworks · Hosting playbook and user guide |
-| 2 | [Model Management](docs/02-model-management/README.md) | [Register a model](docs/02-model-management/register-a-model.md) · [View models](docs/02-model-management/view-models.md) · [Model versioning](docs/02-model-management/model-versioning.md) · [Model status](docs/02-model-management/model-status.md) |
-| 3 | [Tier Management](docs/03-tier-management/README.md) | [Create a tier](docs/03-tier-management/create-a-tier.md) · [Edit a tier](docs/03-tier-management/edit-a-tier.md) · [Tier status](docs/03-tier-management/tier-status.md) |
-| 4 | [Service Management](docs/04-service-management/README.md) | [Create a service](docs/04-service-management/create-a-service.md) · [Service registry](docs/04-service-management/service-registry.md) · [Service status](docs/04-service-management/service-status.md) · [Edit a service](docs/04-service-management/edit-a-service.md) |
-| 5 | [Multi Tenancy](docs/05-multi-tenancy/README.md) | [Onboard an institution](docs/05-multi-tenancy/onboard-an-institution.md) · [View and edit institutions](docs/05-multi-tenancy/view-and-edit-institutions.md) · [Institution status](docs/05-multi-tenancy/institution-status.md) · [Institution users](docs/05-multi-tenancy/institution-users.md) · [Isolation](docs/05-multi-tenancy/isolation.md) · [Assign tier and budget](docs/05-multi-tenancy/assign-tier-and-budget.md) · [Audit logs](docs/05-multi-tenancy/audit-logs.md) |
-| 6 | [Applications](docs/06-applications/README.md) | [Create an application](docs/06-applications/create-an-application.md) · [Edit an application](docs/06-applications/edit-an-application.md) · [Service fallback](docs/06-applications/service-fallback.md) |
-| 7 | [API Key Management](docs/07-api-key-management/README.md) | [Create an API key](docs/07-api-key-management/create-an-api-key.md) · [Edit an API key](docs/07-api-key-management/edit-an-api-key.md) · [Rotate an API key](docs/07-api-key-management/rotate-an-api-key.md) · [Revoke an API key](docs/07-api-key-management/revoke-an-api-key.md) |
-| 8 | [RBAC](docs/08-rbac/README.md) | [Role management](docs/08-rbac/role-management.md) · [Role and permission mapping](docs/08-rbac/permission-mapping.md) · [User and role assignment](docs/08-rbac/assign-roles.md) · [Resource-level access control](docs/08-rbac/resource-access.md) |
-| 9 | [AI/ML Model types](docs/09-ai-ml-model-types/README.md) | Text · Speech and audio · Images · Standard API formats |
-| 10 | [Model Inferencing and Serving](docs/10-model-inferencing-and-serving/README.md) | API Gateway · Authentication and Authorization · Configuration Management |
-| 11 | [Usage Dashboard](docs/11-usage-dashboard/README.md) | [Key metrics](docs/11-usage-dashboard/key-metrics.md) · [Institutions](docs/11-usage-dashboard/institutions.md) · [Model](docs/11-usage-dashboard/model.md) · [Budget](docs/11-usage-dashboard/budget.md) · [Applications](docs/11-usage-dashboard/applications.md) |
-| 12 | [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) | [Alert and notification catalogue](docs/12-alerts-and-notifications/alert-catalogue.md) · [Configure](docs/12-alerts-and-notifications/configure-alerts.md) · [Subscribe](docs/12-alerts-and-notifications/subscribe.md) · [How emails are sent](docs/12-alerts-and-notifications/delivery.md) |
-| 13 | [Logs Dashboard](docs/13-logs-dashboard/README.md) | [View and filter logs](docs/13-logs-dashboard/view-and-filter-logs.md) · [View traces](docs/13-logs-dashboard/view-traces.md) |
-| 14 | [Orchestrate Portal](docs/14-orchestrate-portal/README.md) | [Authentication](docs/14-orchestrate-portal/authentication.md) · [Anonymous access](docs/14-orchestrate-portal/anonymous-access.md) · [Password management](docs/14-orchestrate-portal/password-management.md) · [Profile](docs/14-orchestrate-portal/profile.md) · [Playground](docs/14-orchestrate-portal/playground.md) · [User guides](docs/14-orchestrate-portal/user-guides.md) · [Platform monitoring](docs/14-orchestrate-portal/platform-monitoring.md) |
+| 1 | [Model Hosting](docs/01-model-hosting/README.md) | Serving frameworks and hosting guidance |
+| 2 | [Model Management](docs/02-model-management/README.md) | Model registration, versioning and status |
+| 3 | [Tier Management](docs/03-tier-management/README.md) | Usage limits: quota and rate limit |
+| 4 | [Service Management](docs/04-service-management/README.md) | Priced services, tier mapping and publication |
+| 5 | [Multi Tenancy](docs/05-multi-tenancy/README.md) | Institution onboarding, users, isolation, budgets and audit logs |
+| 6 | [Applications](docs/06-applications/README.md) | Application registration, budget allocation and service fallback |
+| 7 | [API Key Management](docs/07-api-key-management/README.md) | API key creation, rotation and revocation |
+| 8 | [RBAC](docs/08-rbac/README.md) | Roles, permissions and access control |
+| 9 | [AI/ML Model types](docs/09-ai-ml-model-types/README.md) | Supported task types and their units |
+| 10 | [Model Inferencing and Serving](docs/10-model-inferencing-and-serving/README.md) | API gateway, authentication and configuration |
+| 11 | [Usage Dashboard](docs/11-usage-dashboard/README.md) | Usage, performance and spending reports |
+| 12 | [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) | Thresholds, recipients and email delivery |
+| 13 | [Logs Dashboard](docs/13-logs-dashboard/README.md) | Request logs and traces |
+| 14 | [Orchestrate Portal](docs/14-orchestrate-portal/README.md) | Sign-in, profile, playground, guides and monitoring |
 
-## How to read this documentation
-
-Every task page has the same parts: who can do it, a flowchart, the steps, the fields, and what to do if something goes wrong.
-
-![How to read the flowcharts: each column shows who acts. Blue numbers match the steps on the page. Yellow is a check or a choice, green is success, orange needs attention, red is an error or permanent, grey is waiting or inactive.](docs/assets/pic-legend.svg)
-
-- In a flowchart, each column shows who acts. The blue numbers match the steps on the page.
-- On a screen, the orange numbers match the table below it.
-- Screens are illustrations with sample data. Every page uses the same sample institution, Department of Agriculture.
-- Menu paths are in bold, for example **Catalog > Models**.
+See the [full table of contents](SUMMARY.md) for every page, and [Documentation conventions](docs/00-introduction/documentation-conventions.md) for the flowchart legend and page structure.

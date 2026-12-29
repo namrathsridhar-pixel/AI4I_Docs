@@ -1,57 +1,57 @@
-[Home](../../README.md) › [Alerts & Notifications](README.md) › Subscribe
+[Home](../../README.md) › [Alerts & Notifications](README.md) › Subscribe to notifications
 
-# Subscribe
+# Subscribe to notifications
 
-Choose which optional messages your institution receives, and who else should get them.
+An Institution Admin manages the optional alerts and notifications of the institution, and can add recipients.
 
 | | |
 |---|---|
-| **Who** | Institution Admin |
-| **Where** | **Govern > Alerts & Notifications** |
-| **Before you start** | The people you want to add are active users of your institution |
-| **Result** | The right people in your institution get the emails |
+| **Role** | Institution Admin |
+| **Navigation** | **Govern > Alerts & Notifications** |
+| **Prerequisites** | Additional recipients are active users of the institution |
+| **Outcome** | The selected recipients receive the subscribed items by email |
 
-## Flow
+## Process flow
 
-![Subscribe: find an item, subscribe if it is optional, add other people and submit.](../assets/flow-subscribe.svg)
+![Subscribe: locate an item, subscribe if it is optional, add recipients and submit.](../assets/flow-subscribe.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
-1. Open **Govern > Alerts & Notifications** and find the item.
-2. If it is optional and you want it, click **Subscribe**.
-3. Under **Also Notify In Your Org**, add other people if needed.
+1. Open **Govern > Alerts & Notifications** and locate the item.
+2. If the item is optional, click **Subscribe** to receive it.
+3. Under **Also Notify In Your Org**, add recipients if required.
 4. Click **Submit**.
 
-## Fields
+## Field reference
 
-![Alerts and Notifications for an Institution Admin. Each item shows whether it is mandatory or subscribed, and lets the Institution Admin add other people.](../assets/screen-alerts-subscribe.svg)
+![Alerts and Notifications for an Institution Admin. Each item shows whether it is mandatory or subscribed, and lets the Institution Admin add recipients.](../assets/screen-alerts-subscribe.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | **My emails** | Subscribes or unsubscribes. A mandatory item always stays on |
-| 2 | **Also Notify In Your Org** | Adds other active users of your institution |
-| 3 | **Threshold Values** | Shows the levels set by the Adopter Admin |
+| 1 | **My emails** | Subscribes or unsubscribes. Mandatory items cannot be unsubscribed |
+| 2 | **Also Notify In Your Org** | Adds other active users of the institution as recipients |
+| 3 | **Threshold Values** | Displays the thresholds defined by the Adopter Admin |
 
-## Good to know
+## Key points
 
-- Every Institution Admin of your institution receives each mandatory or subscribed item.
-- Filter by **Mandatory**, **Subscribed** or **Unsubscribed** to review your choices.
+- Every Institution Admin of the institution receives all mandatory and subscribed items.
+- Filter the list by **Mandatory**, **Subscribed** or **Unsubscribed** to review the current settings.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| You cannot unsubscribe | The item is mandatory for every institution |
-| A person is not in the list | They are not an active user, or they are an Institution Admin who receives it already |
+| An item cannot be unsubscribed | The item is mandatory for all institutions |
+| A user is not listed as a recipient | The user is not active, or is an Institution Admin and already receives the item |
 
-## Next
+## Next step
 
-See [How emails are sent](delivery.md).
+See [Email delivery rules](delivery.md).
 
 ---
 
-← [Configure](configure-alerts.md) &nbsp;|&nbsp; [How emails are sent](delivery.md) →
+← [Configure alerts and notifications](configure-alerts.md) &nbsp;|&nbsp; [Email delivery rules](delivery.md) →

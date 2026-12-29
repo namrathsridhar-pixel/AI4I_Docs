@@ -2,51 +2,51 @@
 
 # Profile
 
-View and update your own details, or delete your account.
+Users can view and update their account details, or permanently delete their account.
 
 | | |
 |---|---|
-| **Who** | Everyone with a personal account |
-| **Where** | The menu at the top right, then **Profile** |
-| **Before you start** | You are signed in |
-| **Result** | Your details are up to date |
+| **Role** | All users with a personal account |
+| **Navigation** | Account menu at the top right, **Profile** |
+| **Prerequisites** | The user is signed in |
+| **Outcome** | The account details are updated, or the account is deleted |
 
-## Your details
+## Account details
 
 ![The Profile page, User Details tab, with name, username, email, phone number and timezone.](../assets/screen-profile.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-Click **Edit** to change your full name, phone number or timezone. The timezone sets how dates and times are shown to you. Your username and email address cannot be changed.
+Click **Edit** to update the full name, phone number or timezone. The timezone determines the display of dates and times. The username and email address cannot be changed.
 
-## Flow
+## Process flow
 
-This is the flow to delete your own account.
+The following flow applies to the deletion of an account.
 
-![Delete your account: open Profile, click Delete Account, tick each confirmation and confirm. The only Institution Admin must give the role to someone else first.](../assets/flow-delete-your-account.svg)
+![Delete an account: open Profile, click Delete Account, select each confirmation and confirm. A sole Institution Admin must assign the role to another user first.](../assets/flow-delete-your-account.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Open **Profile > User Details** and click **Delete Account**.
-2. Read each confirmation and tick it.
+2. Read and select each confirmation.
 3. Click **Delete Account**.
 
-## Good to know
+## Key points
 
-- A deleted account cannot be restored. The email address can be used again for a new account.
+- Account deletion is irreversible. The email address can be registered again.
 - An Adopter Admin account cannot be deleted from this page.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| You cannot delete your account | You are the only active Institution Admin. [Give someone else the role](../08-rbac/assign-roles.md) first |
+| The account cannot be deleted | The user is the only active Institution Admin. [Assign the role](../08-rbac/assign-roles.md) to another user first |
 
-## Next
+## Next step
 
-To change your password, see [Password management](password-management.md).
+See [Password management](password-management.md) to change a password.
 
 ---
 

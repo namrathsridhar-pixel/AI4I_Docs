@@ -2,11 +2,11 @@
 
 # Role and permission mapping
 
-What each role can do. **All** means every institution, and **Own** means the user's own institution. A dash means that the task is not part of that role.
+The following tables define the permissions of each role. **All** refers to every institution, and **Own** refers to the user's institution. A dash (-) indicates that the permission is outside the scope of the role.
 
 ## Models, services and tiers
 
-| Task | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | View models | Yes | Yes | - | Yes | - |
 | Register, deprecate or activate a model | Yes | Yes | - | - | - |
@@ -16,7 +16,7 @@ What each role can do. **All** means every institution, and **Own** means the us
 
 ## Institutions, applications and API keys
 
-| Task | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | Create institutions and change their status | All | - | - | - | - |
 | Assign a tier and budget | All | - | - | - | - |
@@ -26,26 +26,26 @@ What each role can do. **All** means every institution, and **Own** means the us
 
 ## Usage, alerts and logs
 
-| Task | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | View the Usage Dashboard | All | - | All | Own | - |
 | View logs and traces | All | All | - | Own | - |
 | Configure alerts and notifications | Yes | - | - | - | - |
 | Subscribe to optional notifications | - | - | - | Own | - |
 
-## Exploring services
+## Service evaluation in the portal
 
-| Who | Can try |
+| Role | Available services |
 |---|---|
-| **Adopter Admin, Moderator, Institution Admin, User** | The services available in the [Playground](../14-orchestrate-portal/playground.md) |
-| **Guest** | LLM, ASR, TTS and NMT, unless your deployment sets another list |
+| **Adopter Admin, Moderator, Institution Admin, User** | All services in the [Playground](../14-orchestrate-portal/playground.md) |
+| **Guest** | LLM, ASR, TTS and NMT by default |
 | **Visitor** | LLM |
 
-## Good to know
+## Key points
 
-Everyone with a personal account can edit their own [profile](../14-orchestrate-portal/profile.md) and [password](../14-orchestrate-portal/password-management.md).
+Every user with a personal account can manage their own [profile](../14-orchestrate-portal/profile.md) and [password](../14-orchestrate-portal/password-management.md).
 
-## Next
+## Next step
 
 [Assign a role](assign-roles.md) to a user.
 

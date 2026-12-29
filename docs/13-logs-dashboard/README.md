@@ -1,30 +1,34 @@
 [Home](../../README.md) › Logs Dashboard
 
+![Implementation path, step 6 of 6: Monitor and govern.](../assets/strip-6.svg)
+
 # Logs Dashboard
 
-The Logs Dashboard lists the requests sent to services and shows what happened to each one. Use it to find out why a request failed or was slow.
+The Logs Dashboard lists the requests processed by each service, with the complete trace of each request. Use it to investigate failed or slow requests.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Moderator for all institutions. Institution Admin for their own |
-| **Where** | **Monitor > Logs** |
+| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Navigation** | **Monitor > Logs** |
 
-![Investigate a request: set the time range, filter the list, open the request and read its trace. If you do not find the cause, search again.](../assets/flow-investigate-a-request.svg)
+## Investigation process
 
-*Each column shows who acts. The blue numbers match the steps below.*
+![Investigate a request: set the time range, filter the list, open the request and read its trace. If the cause is not identified, refine the search.](../assets/flow-investigate-a-request.svg)
+
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## In this section
 
-| Page | What it helps you do |
+| Page | Purpose |
 |---|---|
-| [View and filter logs](view-and-filter-logs.md) | Find the request you are looking for |
-| [View traces](view-traces.md) | See each step of a request, how long it took and where it failed |
+| [View and filter logs](view-and-filter-logs.md) | Locate a request |
+| [View traces](view-traces.md) | Analyse the status and duration of each processing stage |
 
-## Good to know
+## Key points
 
-- The Usage Dashboard shows totals and trends. The Logs Dashboard shows single requests.
-- A request that is refused before it reaches a service is not listed, for example when the API key is invalid or the budget is used up. The application gets an [error code](../08-rbac/resource-access.md) instead.
+- The Usage Dashboard reports totals and trends. The Logs Dashboard reports individual requests.
+- Requests rejected before they reach a service are not listed, for example when the API key is invalid or the budget is exhausted. The application receives a [response code](../08-rbac/resource-access.md#response-codes-for-rejected-requests).
 
 ---
 
-← [How emails are sent](../12-alerts-and-notifications/delivery.md) &nbsp;|&nbsp; [View and filter logs](view-and-filter-logs.md) →
+← [Email delivery rules](../12-alerts-and-notifications/delivery.md) &nbsp;|&nbsp; [View and filter logs](view-and-filter-logs.md) →

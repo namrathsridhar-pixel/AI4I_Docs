@@ -1,59 +1,62 @@
-[Home](../../README.md) › [Introduction](README.md) › Before you begin
+[Home](../../README.md) › [Introduction](README.md) › Readiness checklist
 
-# Before you begin
+![Implementation path, step 2 of 6: Prepare the implementation.](../assets/strip-2.svg)
 
-Collect these details first. Setup then takes only a few steps.
+# Readiness checklist
 
-## Checklist for the Adopter Admin
+Confirm each item before you start the implementation. The Adopter Admin and the Institution Admin each have a separate checklist.
+
+## Adopter Admin
 
 **Access**
 
-- [ ] Your Adopter Admin sign-in details, from your implementation team
-- [ ] The portal link, and it opens in your browser
-- [ ] The monitoring (Grafana) link and sign-in details
+- [ ] Adopter Admin credentials received from the implementation team
+- [ ] Portal URL received, and the sign-in page opens in a supported browser
+- [ ] Grafana URL and credentials received
 
 **Models**
 
 - [ ] Each model is hosted and running
-- [ ] The platform can reach each model's endpoint
-- [ ] Each model's name, version, task type, description, license and training data details
+- [ ] The platform can reach the endpoint of each model
+- [ ] The name, version, task type, description, license and training data details of each model are available
 
-**Services and prices**
+**Services and pricing**
 
-- [ ] The unit size and price for each service. An LLM service needs three prices: input, cached input and output tokens
-- [ ] The hardware description, for example NVIDIA: RTX 3090
-- [ ] The authentication token, if the endpoint needs one
+- [ ] The unit size and price of each service are approved. LLM services require separate prices for input, cached input and output tokens
+- [ ] The hardware description of each model host is available, for example NVIDIA: RTX 3090
+- [ ] The authentication token is available for each endpoint that requires one
 
 **Tiers**
 
-- [ ] How many tiers you will offer
-- [ ] The monthly quota for each task type, and the rate limit, for each tier
+- [ ] The number of tiers is approved
+- [ ] The monthly quota for each task type and the rate limit are approved for each tier
 
 **Institutions**
 
-- [ ] Each institution's name, and its contact's name and email address
-- [ ] The tier for each institution
-- [ ] The budget for each institution, with its start and end dates
+- [ ] The name of each institution, and the name and email address of its primary contact, are available
+- [ ] The tier for each institution is approved
+- [ ] The budget for each institution is approved, with its start and end dates
 
-## Checklist for the Institution Admin
+## Institution Admin
 
-- [ ] You have set your password from the activation email
-- [ ] You have told your Adopter Admin how much you expect to use and spend, so they can choose a tier and budget
-- [ ] Your institution has a tier and a budget
-- [ ] You have checked how your deployment handles, logs and keeps data. Your institution is responsible for the data its applications send
-- [ ] The list of applications that need access, and each one's share of the budget
-- [ ] For each API key: its name, permissions, budget share and expiry
-- [ ] The name and email address of each user you want to add
+- [ ] Account activated and password set
+- [ ] Expected usage and spending communicated to the Adopter Admin
+- [ ] Tier and budget assigned to the institution
+- [ ] Applications identified, with the budget allocation for each
+- [ ] Name, permissions, budget allocation and expiry defined for each API key
+- [ ] Name and email address available for each institution user
+- [ ] Data handling, logging and retention settings confirmed with the Adopter Admin
 
-## Good to know
+## Key points
 
-- You can onboard an institution before you decide its tier and budget. Its applications cannot use any model until it has both.
-- If the same model runs on several machines, register it once. Then create one service for each machine.
+- An institution can be onboarded before its tier and budget are approved. Its applications cannot access any service until both are assigned.
+- When a model runs on multiple machines, register it once and create one service for each machine.
+- Each institution is responsible for the data that its applications collect, use and share through AI4I Orchestrate.
 
-## Next
+## Next step
 
-Start the [End-to-end setup](end-to-end-setup.md).
+Proceed to the [End-to-end setup](end-to-end-setup.md).
 
 ---
 
-← [Roles and menu](roles-and-menu.md) &nbsp;|&nbsp; [End-to-end setup](end-to-end-setup.md) →
+← [Roles and navigation](roles-and-menu.md) &nbsp;|&nbsp; [End-to-end setup](end-to-end-setup.md) →

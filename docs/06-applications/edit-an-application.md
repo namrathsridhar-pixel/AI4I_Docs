@@ -2,58 +2,58 @@
 
 # Edit an application
 
-Change an application's details, or give it a larger or smaller share of the budget.
+Update the details of an application, or increase or reduce its budget allocation.
 
 | | |
 |---|---|
-| **Who** | Institution Admin, Adopter Admin |
-| **Where** | The institution's **Applications** tab, in the **Actions** column |
-| **Before you start** | The application exists |
-| **Result** | The change applies at once. Its API keys keep working |
+| **Role** | Institution Admin, Adopter Admin |
+| **Navigation** | **Applications** tab of the institution, **Actions** column |
+| **Prerequisites** | The application exists |
+| **Outcome** | The change takes effect immediately. API keys remain valid |
 
-## Flow
+## Process flow
 
 ![Edit an application budget: click Edit budget, review the current figures, enter a new percentage within the allowed range and save.](../assets/flow-edit-an-application-budget.svg)
 
-*Each column shows who acts. The blue numbers match the steps below.*
+*Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
-## Steps
+## Procedure
 
 1. Click the **Edit budget** icon next to the application.
-2. Review what is allocated, consumed and remaining.
+2. Review the allocated, consumed and remaining amounts.
 3. Enter the new percentage within the **Allowed range** and click **Save Changes**.
 
-To change the name, description or domain, click the edit icon. To change several budgets at once, click **Bulk Update Budgets**.
+To update the name, description or domain, click the edit icon. To update several allocations in one operation, click **Bulk Update Budgets**.
 
-## Fields
+## Field reference
 
 ![The Edit Budget dialog shows allocated, consumed and remaining amounts, the allowed range, and a field for the new percentage.](../assets/screen-edit-budget.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it means |
+| # | Element | Description |
 |---|---|---|
-| 1 | **Allocated** | The application's current share |
-| 2 | **Consumed** | What it has already spent |
-| 3 | **Remaining (Institution)** | What the institution has not allocated yet |
-| 4 | **Allowed range** | The lowest and highest values you can enter |
-| 5 | **New allocation** | The new percentage. The amount beside it updates as you type |
+| 1 | **Allocated** | Current allocation of the application |
+| 2 | **Consumed** | Amount spent to date |
+| 3 | **Remaining (Institution)** | Unallocated budget of the institution |
+| 4 | **Allowed range** | Minimum and maximum permitted values |
+| 5 | **New allocation** | New percentage. The corresponding amount is calculated automatically |
 
-## Good to know
+## Key points
 
-- The lowest value is what the application has already spent, or what its API keys already hold, whichever is higher.
-- In **Bulk Update Budgets**, only the rows you change are saved.
+- The minimum value is the greater of the amount already spent and the amount allocated to the application's API keys.
+- **Bulk Update Budgets** saves only the rows that are changed.
 
-## If something goes wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Issue | Resolution |
 |---|---|
-| The new percentage is too low | Reduce the budgets of its API keys first, or enter a higher value |
-| The new percentage is too high | The institution does not have that much left. Reduce another application first, or ask the Adopter Admin for more budget |
+| The value is below the allowed range | Reduce the budgets of the application's API keys first, or enter a higher percentage |
+| The value is above the allowed range | Reduce the allocation of another application, or request a budget increase from the Adopter Admin |
 
-## Next
+## Next step
 
-[Change the budget of its API keys](../07-api-key-management/edit-an-api-key.md) if needed.
+[Update the budgets of its API keys](../07-api-key-management/edit-an-api-key.md) if required.
 
 ---
 

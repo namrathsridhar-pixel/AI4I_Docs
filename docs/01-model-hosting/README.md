@@ -8,4 +8,4 @@
 
 ---
 
-← [Key terms](../00-introduction/key-terms.md) &nbsp;|&nbsp; [Model Management](../02-model-management/README.md) →
+← [Documentation conventions](../00-introduction/documentation-conventions.md) &nbsp;|&nbsp; [Model Management](../02-model-management/README.md) →

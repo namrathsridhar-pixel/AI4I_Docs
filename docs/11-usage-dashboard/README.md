@@ -1,46 +1,48 @@
 [Home](../../README.md) › Usage Dashboard
 
+![Implementation path, step 6 of 6: Monitor and govern.](../assets/strip-6.svg)
+
 # Usage Dashboard
 
-The Usage Dashboard shows how much the platform is used, how well requests succeed and how budgets are spent. It is the first page that opens for the Adopter Admin, Institution Admins and Usage Viewers.
+The Usage Dashboard reports platform usage, request performance and budget consumption. It is the landing page for the Adopter Admin, Institution Admins and Usage Viewers.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin and Usage Viewer for all institutions. Institution Admin for their own |
-| **Where** | **Monitor > Usage** |
+| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Navigation** | **Monitor > Usage** |
 
 ![Usage Dashboard for the Adopter Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
 
-*Illustration with sample data.*
+*Illustrative screen with sample data.*
 
-| # | On screen | What it does |
+| # | Element | Description |
 |---|---|---|
-| 1 | **Platform Overview** | Shows the platform at a glance. For the Adopter Admin and Usage Viewer |
-| 2 | Date range | Sets the period: Today, Yesterday, Last 7 Days, Last 30 Days or Custom Range |
-| 3 | **Institution** | Shows one institution, or all. For the Adopter Admin and Usage Viewer |
-| 4 | Tabs | Open the detailed views |
+| 1 | **Platform Overview** | Platform-wide indicators. Displayed to the Adopter Admin and Usage Viewer |
+| 2 | Date range | Reporting period: Today, Yesterday, Last 7 Days, Last 30 Days or Custom Range |
+| 3 | **Institution** | Filters the data by institution. Displayed to the Adopter Admin and Usage Viewer |
+| 4 | Tabs | Detailed reports by institution, model, budget and application |
 
 ## In this section
 
-| Page | The question it answers |
+| Page | Purpose |
 |---|---|
-| [Key metrics](key-metrics.md) | How is the platform growing? |
-| [Institutions](institutions.md) | Who is using it, and are requests succeeding? |
-| [Model](model.md) | Which models are used most, and how well do they work? |
-| [Budget](budget.md) | Who is spending, and who is close to the limit? |
-| [Applications](applications.md) | Which applications are active and healthy? |
+| [Key metrics](key-metrics.md) | Assess platform adoption and growth |
+| [Institutions](institutions.md) | Review request volume and success rate by institution |
+| [Model](model.md) | Compare usage and performance across models and services |
+| [Budget](budget.md) | Track allocation, spending and budget risk |
+| [Applications](applications.md) | Review the activity and request health of applications |
 
-## Drill down
+## Drill-down paths
 
-Click a name in a table to go one level deeper.
+Select a name in a table to open the next level of detail.
 
 ![How to drill down. Budget: institutions, one institution, one application, its API keys. Model: models, one model, its services and tokens. Applications: applications, one application, its API keys.](../assets/drill-usage.svg)
 
-## Good to know
+## Key points
 
-- Requests made with an API key are counted. Trying a service in the Playground is free and is not counted.
-- Requests refused before they reach a service are not counted, for example when a key is invalid or a budget is used up.
-- On a new platform, the dashboard stays empty until applications start sending requests.
+- Only requests authenticated with an API key are counted. Playground requests are excluded.
+- Requests rejected before they reach a service are excluded, for example when the API key is invalid or the budget is exhausted.
+- On a new platform, the dashboard displays no data until applications send requests.
 
 ---
 

@@ -1,31 +1,35 @@
 [Home](../../README.md) › Multi Tenancy
 
+![Implementation path, step 4 of 6: Onboard institutions.](../assets/strip-4.svg)
+
 # Multi Tenancy
 
-One platform can serve many organisations. Each one is an **institution** with its own users, applications, API keys, limits and data. You may also see the word *tenant*, which means the same thing.
+One AI4I Orchestrate instance serves multiple organisations. Each organisation is an **institution**, also referred to as a *tenant*, with its own users, applications, API keys, limits and data.
 
 | | |
 |---|---|
-| **Who** | Adopter Admin for all institutions. Institution Admin for their own |
-| **Where** | Adopter Admin: **Manage > Institutions**<br/>Institution Admin: **Manage > Institution** |
+| **Role** | Adopter Admin: all institutions. Institution Admin: own institution |
+| **Navigation** | Adopter Admin: **Manage > Institutions**<br/>Institution Admin: **Manage > Institution** |
+
+## Institution lifecycle
 
 ![Institution status. A new institution is Pending Activation. It becomes Active when its contact sets a password. An active institution can be suspended or deactivated. A suspended or deactivated institution can be activated again.](../assets/state-institution.svg)
 
 ## In this section
 
-| Page | What it helps you do |
+| Page | Purpose |
 |---|---|
-| [Onboard an institution](onboard-an-institution.md) | Add an institution and its first Institution Admin |
-| [View and edit institutions](view-and-edit-institutions.md) | Find an institution and update its details |
+| [Onboard an institution](onboard-an-institution.md) | Create an institution and its first Institution Admin |
+| [View and edit institutions](view-and-edit-institutions.md) | Locate an institution and update its details |
 | [Institution status](institution-status.md) | Suspend, deactivate or activate an institution |
-| [Institution users](institution-users.md) | Add people and manage their access |
-| [Isolation](isolation.md) | Understand what is kept separate |
-| [Assign tier and budget](assign-tier-and-budget.md) | Set an institution's limits and spending |
-| [Audit logs](audit-logs.md) | See who changed an institution's status, and why |
+| [Institution users](institution-users.md) | Add users and manage their access |
+| [Isolation](isolation.md) | Understand the separation of data between institutions |
+| [Assign tier and budget](assign-tier-and-budget.md) | Define the limits and spending of an institution |
+| [Audit logs](audit-logs.md) | Review the history of institution status changes |
 
-## Good to know
+## Key points
 
-The adopter has its own space too, called the *default organisation*. It holds the adopter's staff and people who sign up by themselves. It is always active.
+The adopter has its own organisation on the platform, displayed as *default organisation*. It contains the adopter's users and self-registered users, and is always active.
 
 ---
 
