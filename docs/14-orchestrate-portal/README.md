@@ -10,7 +10,7 @@ The portal is where adopters and institutions set up, manage, test and monitor t
 
 | Task | Reference |
 |---|---|
-| Create models | [Model Management](../02-model-management/README.md) |
+| Register models | [Model Management](../02-model-management/README.md) |
 | Define usage limits | [Tier Management](../03-tier-management/README.md) |
 | Publish priced services | [Service Management](../04-service-management/README.md) |
 | Onboard institutions, and assign tiers and budgets | [Multi Tenancy](../05-multi-tenancy/README.md) |

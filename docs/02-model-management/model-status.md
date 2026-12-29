@@ -9,7 +9,7 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 | **Objective** | Check the status of a model, deprecate it, or reactivate a deprecated model. |
 | **Role** | Admin, Moderator |
 | **Navigation** | **Catalog > Models**, **Actions** column |
-| **Prerequisites** | At least one model exists in the registry. |
+| **Prerequisites** | At least one model is registered. |
 
 ## Status definitions
 
@@ -24,7 +24,7 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 
 | From | To | Condition |
 |---|---|---|
-| New | Active | The model is created |
+| New | Active | The model is registered |
 | Active | Deprecated | The model has at least one service, and none of its services is published |
 | Deprecated | Active | The model has fewer than five active versions (default limit) |
 

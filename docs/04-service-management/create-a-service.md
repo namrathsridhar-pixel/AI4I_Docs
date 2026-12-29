@@ -9,7 +9,7 @@ A service is a model hosted on a specific machine and made available through the
 | **Objective** | Create a service by linking a model to its endpoint, setting its price and choosing the tiers that can access it. |
 | **Role** | Admin, Moderator |
 | **Navigation** | **Catalog > Services > Create Service** |
-| **Prerequisites** | The model is created, at least one tier is Active, and AI4I Orchestrate can reach the endpoint where the model is hosted. |
+| **Prerequisites** | The model is registered, at least one tier is Active, and AI4I Orchestrate can reach the endpoint where the model is hosted. |
 
 ## Conditions
 

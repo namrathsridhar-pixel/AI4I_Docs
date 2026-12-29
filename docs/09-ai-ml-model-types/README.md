@@ -51,7 +51,7 @@ LLM and speech services are also available in the OpenAI API format. An existing
 
 ## Next step
 
-[Create a model](../02-model-management/create-a-model.md), or test a service in the [Playground](../14-orchestrate-portal/playground.md).
+[Register a model](../02-model-management/register-a-model.md), or test a service in the [Playground](../14-orchestrate-portal/playground.md).
 
 ---
 

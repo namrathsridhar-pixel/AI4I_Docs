@@ -1,35 +1,35 @@
-[Home](../../README.md) › [Model Management](README.md) › Create a model
+[Home](../../README.md) › [Model Management](README.md) › Register a model
 
-# Create a model
+# Register a model
 
-Create a model by completing a JSON template and uploading it. AI4I Orchestrate validates the file and adds the model to the registry.
+Register a model by completing a JSON template and uploading it. AI4I Orchestrate validates the file and adds the model to the registry.
 
 | | |
 |---|---|
-| **Objective** | Create a hosted model in the registry so that a service can be created for it. |
+| **Objective** | Register a hosted model so that a service can be created for it. |
 | **Role** | Admin, Moderator |
-| **Navigation** | **Catalog > Models > Create Model** |
+| **Navigation** | **Catalog > Models > Register Model** |
 | **Prerequisites** | The model is hosted and running on your servers. Hosting is managed outside AI4I Orchestrate. |
 
 ## Process flow
 
-![Create a model: open Create Model, download the sample file, complete it and upload it, review it and create the model. AI4I Orchestrate checks the file, then the name and version.](../assets/flow-create-a-model.svg)
+![Register a model: open Register Model, download the sample file, complete it and upload it, review it and register the model. AI4I Orchestrate checks the file, then the name and version.](../assets/flow-register-a-model.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
-1. In the left navigation, under **Catalog**, click **Models** to open Model Management. Click **Create Model** to open the form.
+1. In the left navigation, under **Catalog**, click **Models** to open Model Management. Click **Register Model** to open the form.
 2. Under **Upload Model Definition**, find the template for the model type and click its **Sample JSON** button. For a large language model, use the LLM template (OpenAI specification). For every other task type, use the NLP (natural language processing) template (ULCA specification). JSON is the structured text format of the file.
 3. Enter the required model information in the downloaded JSON file, then save the file. Lines that start with `//` are help text and can stay in the file. Under **Upload JSON File**, click **Browse** and select the completed file. Expand **Field requirements** to check which fields are required. AI4I Orchestrate checks the file against the required schema and shows an error if any details need to be corrected. When the file passes, a message confirms that the JSON file was validated successfully.
-4. Review the model details shown under **Review Model**, such as the model name, version and task type. Then click **Create Model**. The panel shows **Created Model Data**. Click **Copy** to keep a record, or **Upload Another Model** to continue.
+4. Review the model details shown under **Review Model**, such as the model name, version and task type. Then click **Register Model**. The panel shows the data of the registered model. Click **Copy** to keep a record, or **Upload Another Model** to continue.
 
 > [!NOTE]
-> If the same model (same name and version) runs on more than one machine, create it only once. Then create one service for each machine, each with the endpoint of that machine. See [Create a service](../04-service-management/create-a-service.md).
+> If the same model (same name and version) runs on more than one machine, register it only once. Then create one service for each machine, each with the endpoint of that machine. See [Create a service](../04-service-management/create-a-service.md).
 
 ## Field reference
 
-![The Create Model panel: choose a format and download its sample, upload the JSON file, check the field requirements, review the model and create it.](../assets/screen-create-model.svg)
+![The Register Model panel: choose a format and download its sample, upload the JSON file, check the field requirements, review the model and register it.](../assets/screen-register-model.svg)
 
 *Illustrative screen with sample data.*
 
@@ -66,7 +66,7 @@ Create a model by completing a JSON template and uploading it. AI4I Orchestrate 
 
 ## Key points
 
-- A model cannot be edited after it is created. To correct its details, create it again with a new version.
+- A model cannot be edited after it is registered. To correct its details, register it again with a new version.
 - Keep the structure of the template.
 - An Admin or a Moderator can create a service for the model. Only an Admin can create a tier.
 
@@ -74,8 +74,8 @@ Create a model by completing a JSON template and uploading it. AI4I Orchestrate 
 
 | Issue | Resolution |
 |---|---|
-| Errors are shown after the upload or after **Create Model** | Review **Field requirements** and correct the file. Then click **Clear & Upload New File** |
-| The name and version already exist | Enter a new version |
+| Errors are shown after the upload or after **Register Model** | Review **Field requirements** and correct the file. Then click **Clear & Upload New File** |
+| The name and version are already registered | Enter a new version |
 | The limit of active versions is reached | [Deprecate](model-status.md) an earlier version. The default limit is five active versions for each model |
 
 ## Outcome and next step

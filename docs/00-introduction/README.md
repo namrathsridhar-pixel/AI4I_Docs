@@ -27,9 +27,9 @@ AI4I Orchestrate has two levels of access. The **adopter** governs AI4I Orchestr
 
 ## Functions
 
-![The eight functions of AI4I Orchestrate. Set up: 1 Create AI models, 2 Onboard institutions, 3 Allocate budget, 4 Discover models. For every request and in operation: 5 Authenticate, 6 Route, 7 Meter, 8 Monitor.](../assets/pic-functions.svg)
+![The eight functions of AI4I Orchestrate. Set up: 1 Register AI models, 2 Onboard institutions, 3 Allocate budget, 4 Discover models. For every request and in operation: 5 Authenticate, 6 Route, 7 Meter, 8 Monitor.](../assets/pic-functions.svg)
 
-### 1. Create AI models
+### 1. Register AI models
 
 A central registry of the hosted AI models, including LLMs: details, versions and status.
 
@@ -140,7 +140,7 @@ The health and performance of services are tracked through central dashboards.
 | [How access works](how-access-works.md) | Understand the access model and the limits that apply to each request |
 | [Roles and navigation](roles-and-menu.md) | Identify each role and its menu |
 | [Readiness checklist](before-you-begin.md) | Confirm the prerequisites before setup |
-| [End-to-end setup](end-to-end-setup.md) | Follow the full sequence, from model creation to the first request |
+| [End-to-end setup](end-to-end-setup.md) | Follow the full sequence, from model registration to the first request |
 | [Dependencies](dependencies.md) | See what each component requires, and the effect of a change |
 | [Key terms](key-terms.md) | Look up the definition of a term |
 | [Troubleshooting](troubleshooting.md) | Find an issue and its resolution |

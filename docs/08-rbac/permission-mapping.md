@@ -9,7 +9,7 @@ The following tables define the permissions of each role. **All** refers to ever
 | Permission | Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | View models | Yes | Yes | - | Yes | - |
-| Create, deprecate or activate a model | Yes | Yes | - | - | - |
+| Register, deprecate or activate a model | Yes | Yes | - | - | - |
 | Create, view, edit, publish, unpublish or delete a service | Yes | Yes | - | - | - |
 | Create and manage tiers | Yes | - | - | - | - |
 

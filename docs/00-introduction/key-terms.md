@@ -28,7 +28,7 @@ The following terms are used throughout this documentation.
 
 | Term | Definition |
 |---|---|
-| **Model** | An AI model hosted by the adopter and created in the model registry |
+| **Model** | An AI model hosted by the adopter and registered in AI4I Orchestrate |
 | **LLM** | Large language model. Generates text, such as answers, summaries and translations. Measured in tokens |
 | **NLP model** | A model for one language, speech or image task, such as translation, speech recognition, text to speech or text extraction (OCR) |
 | **Model task type** | The type of task a model performs, such as translation or speech recognition |

@@ -8,8 +8,8 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 
 | Role | Responsibilities |
 |---|---|
-| **Admin** | Creates models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages the users and applications of any institution, and views, rotates or revokes its API keys<br/>Configures alerts, and monitors platform health, usage and budgets |
-| **Moderator** | Creates models and their versions, and deprecates earlier versions<br/>Creates, edits, publishes, unpublishes and deletes services<br/>Reviews request logs for all institutions |
+| **Admin** | Registers models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages the users and applications of any institution, and views, rotates or revokes its API keys<br/>Configures alerts, and monitors platform health, usage and budgets |
+| **Moderator** | Registers models and their versions, and deprecates earlier versions<br/>Creates, edits, publishes, unpublishes and deletes services<br/>Reviews request logs for all institutions |
 | **Usage Viewer** | Reviews usage and spending for all institutions<br/>Receives the scheduled usage report by email |
 | **User** (Adopter User) | Explores available models through the portal. Added by the Admin, or self-registered. The role of a self-registered user cannot be changed |
 

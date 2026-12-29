@@ -9,7 +9,7 @@ The model list shows every model in the registry, with its version, status, task
 | **Objective** | View the models in the registry. |
 | **Role** | Admin, Moderator, Institution Admin (view only) |
 | **Navigation** | **Catalog > Models** |
-| **Prerequisites** | At least one model exists in the registry. |
+| **Prerequisites** | At least one model is registered. |
 
 ## Procedure
 
@@ -50,4 +50,4 @@ Select a model to view its Model ID, version, status, task type, description, li
 
 ---
 
-← [Create a model](create-a-model.md) &nbsp;|&nbsp; [Model versioning](model-versioning.md) →
+← [Register a model](register-a-model.md) &nbsp;|&nbsp; [Model versioning](model-versioning.md) →

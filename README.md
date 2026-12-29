@@ -6,7 +6,7 @@ AI4I Orchestrate is the control layer that allows a nation, state or organisatio
 
 ![Where AI4I Orchestrate sits. AI model providers on the left publish AI services: sovereign LLMs, NLP, speech, vision and other AI services. AI-powered applications on the right consume them: government portals, enterprise applications, domain solutions, third-party apps and custom integrations. AI4I Orchestrate is the control layer between them, with a unified control plane and operational services. It returns operational metrics to providers, and usage, logs and metrics to applications. It runs on shared AI infrastructure: compute, storage, network, security, and cloud or on-premises.](docs/assets/pic-overview.svg)
 
-See its [eight functions](docs/00-introduction/README.md#functions), from the creation of models to monitoring.
+See its [eight functions](docs/00-introduction/README.md#functions), from the registration of models to monitoring.
 
 ## Functional flow
 
@@ -20,9 +20,9 @@ The six steps show how AI4I Orchestrate is set up and used, in order. Select a s
 
 [Readiness checklist](docs/00-introduction/before-you-begin.md) &nbsp;·&nbsp; [End-to-end setup](docs/00-introduction/end-to-end-setup.md) &nbsp;·&nbsp; [Dependencies](docs/00-introduction/dependencies.md)
 
-[![Step 3: Set up models, tiers and services. Create models, configure tiers, and create and publish services.](docs/assets/step-3.svg)](docs/02-model-management/README.md)
+[![Step 3: Set up models, tiers and services. Register models, configure tiers, and create and publish services.](docs/assets/step-3.svg)](docs/02-model-management/README.md)
 
-[Create a model](docs/02-model-management/create-a-model.md) &nbsp;·&nbsp; [Create a tier](docs/03-tier-management/create-a-tier.md) &nbsp;·&nbsp; [Create a service](docs/04-service-management/create-a-service.md)
+[Register a model](docs/02-model-management/register-a-model.md) &nbsp;·&nbsp; [Create a tier](docs/03-tier-management/create-a-tier.md) &nbsp;·&nbsp; [Create a service](docs/04-service-management/create-a-service.md)
 
 [![Step 4: Onboard institutions. Create institutions, assign tiers and budgets, and manage users and roles.](docs/assets/step-4.svg)](docs/05-multi-tenancy/README.md)
 
@@ -67,7 +67,7 @@ After setup, use these pages for day-to-day operations. To resolve an issue, see
 | No. | Section | Scope |
 |---|---|---|
 | 1 | [Model Hosting](docs/01-model-hosting/README.md) | Serving frameworks and hosting guidance |
-| 2 | [Model Management](docs/02-model-management/README.md) | Model creation, versioning and status |
+| 2 | [Model Management](docs/02-model-management/README.md) | Model registration, versioning and status |
 | 3 | [Tier Management](docs/03-tier-management/README.md) | Usage limits: quota and rate limit |
 | 4 | [Service Management](docs/04-service-management/README.md) | Service endpoint, pricing, tiers and status |
 | 5 | [Multi Tenancy](docs/05-multi-tenancy/README.md) | Onboarding institutions, users, tier and budget assignment, and audit logs |

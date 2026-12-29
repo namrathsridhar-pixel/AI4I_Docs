@@ -6,20 +6,20 @@ This procedure covers the complete sequence from a new platform to the first req
 
 | | |
 |---|---|
-| **Objective** | Complete the full setup, from the creation of a model to the first request from an application. |
+| **Objective** | Complete the full setup, from the registration of a model to the first request from an application. |
 | **Role** | Admin and Institution Admin |
 | **Navigation** | AI4I Orchestrate portal |
 | **Prerequisites** | AI4I Orchestrate is deployed, and the implementation team has shared the Admin credentials. The Admin part of the [Readiness checklist](before-you-begin.md) is complete. The Institution Admin completes the other part during steps 5 to 7. |
 
 ## Process flow
 
-![End-to-end setup. The Admin creates a model, creates a tier, publishes a service and creates the institution. The Institution Admin sets a password from the activation email. The Admin assigns a tier and budget. The Institution Admin creates an application and an API key and gives the key to the application team, which sends a test request.](../assets/flow-end-to-end-setup.svg)
+![End-to-end setup. The Admin registers a model, creates a tier, publishes a service and creates the institution. The Institution Admin sets a password from the activation email. The Admin assigns a tier and budget. The Institution Admin creates an application and an API key and gives the key to the application team, which sends a test request.](../assets/flow-end-to-end-setup.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
-1. **Admin:** [Create a model](../02-model-management/create-a-model.md).
+1. **Admin:** [Register a model](../02-model-management/register-a-model.md).
 2. **Admin:** [Create a tier](../03-tier-management/create-a-tier.md) and activate it.
 3. **Admin:** [Create a service](../04-service-management/create-a-service.md) for the model and publish it.
 4. **Admin:** [Create the institution](../05-multi-tenancy/onboard-an-institution.md).
@@ -52,7 +52,7 @@ This procedure covers the complete sequence from a new platform to the first req
 | | |
 |---|---|
 | **Outcome** | The application can access AI models within the quota of its tier and its allocated budget. |
-| **Next** | Continue to [Create a model](../02-model-management/create-a-model.md) for the first step. After setup, review platform activity in the [Usage Dashboard](../11-usage-dashboard/README.md) and configure [Alerts & Notifications](../12-alerts-and-notifications/README.md). |
+| **Next** | Continue to [Register a model](../02-model-management/register-a-model.md) for the first step. After setup, review platform activity in the [Usage Dashboard](../11-usage-dashboard/README.md) and configure [Alerts & Notifications](../12-alerts-and-notifications/README.md). |
 
 ---
 
