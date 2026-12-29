@@ -8,10 +8,10 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 
 | Role | Responsibilities |
 |---|---|
-| **Adopter Admin** | Registers models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages users, applications and API keys for any institution<br/>Configures alerts, and monitors platform health, usage and budgets |
+| **Admin** | Registers models and publishes services<br/>Creates tiers with quotas and rate limits, and sets service pricing<br/>Onboards institutions and assigns each a tier and budget<br/>Manages users, applications and API keys for any institution<br/>Configures alerts, and monitors platform health, usage and budgets |
 | **Moderator** | Registers models and their versions, and deprecates earlier versions<br/>Edits, publishes, unpublishes and deletes services<br/>Reviews request logs for all institutions |
 | **Usage Viewer** | Reviews usage and spending for all institutions |
-| **User** (Adopter User) | Explores available models through the portal. Added by the Adopter Admin, or self-registered |
+| **User** (Adopter User) | Explores available models through the portal. Added by the Admin, or self-registered |
 
 ## Institution roles
 
@@ -30,7 +30,7 @@ AI4I Orchestrate provides predefined roles. Roles are assigned to users and do n
 ## Key points
 
 - Each user has one role at a time.
-- The implementation team provides the first Adopter Admin account. The first Institution Admin is the contact entered when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
+- The implementation team provides the first Admin account. The first Institution Admin is the contact entered when the institution is [onboarded](../05-multi-tenancy/onboard-an-institution.md).
 
 ## Next step
 

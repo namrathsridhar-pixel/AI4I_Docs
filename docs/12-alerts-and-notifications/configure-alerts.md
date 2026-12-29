@@ -7,7 +7,7 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 | | |
 |---|---|
 | **Objective** | Define which alerts and notifications are sent, at what threshold and to whom. |
-| **Role** | Adopter Admin |
+| **Role** | Admin |
 | **Navigation** | **Govern > Alerts & Notifications** |
 | **Prerequisites** | The required thresholds are decided, for example 80% and 90% of a budget. |
 
@@ -22,7 +22,7 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 
 ## Process flow
 
-![Configure notifications and usage alerts: set the scope, enable thresholds, select whether the Adopter Admin receives a copy, and submit.](../assets/flow-configure-metering-alerts.svg)
+![Configure notifications and usage alerts: set the scope, enable thresholds, select whether the Admin receives a copy, and submit.](../assets/flow-configure-metering-alerts.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -31,7 +31,7 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 1. Open **Alerts & Notifications** and select the **Metering** tab. Select **Notifications Catalog** or **Alerts Catalog**.
 2. Set the **Scope** of each item to **Global** or **Institution**.
 3. For an alert, click the **Edit thresholds** icon. Enable the required thresholds, set their values, then click **Apply**.
-4. Under **Recipient**, select **Adopter Admin** to receive a copy. This option applies to items with Global scope.
+4. Under **Recipient**, select **Admin** to receive a copy. This option applies to items with Global scope.
 5. Click **Submit**. If an item changed to Institution scope, click **Submit** again in the confirmation dialog.
 
 ## Field reference
@@ -44,7 +44,7 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 |---|---|---|
 | 1 | Catalog tabs | Switch between notifications and alerts |
 | 2 | **Scope** | **Global**: all Institution Admins. **Institution**: subscribed institutions only |
-| 3 | **Recipient** | Sends a copy to the Adopter Admin |
+| 3 | **Recipient** | Sends a copy to the Admin |
 | 4 | **Threshold Values** | Three thresholds for each alert, enabled or disabled separately. Unique whole percentages from 1 to 99 |
 
 ## Monitoring alerts
@@ -55,7 +55,7 @@ Define the scope, thresholds and recipients of each alert and notification. Mete
 
 1. Select the **Monitoring** tab.
 2. Click the **Edit thresholds** icon of an alert. Enable the required thresholds, set their values, then click **Apply**.
-3. Select the recipients of each alert: Adopter Admin, Moderator or both.
+3. Select the recipients of each alert: Admin, Moderator or both.
 4. Click **Submit**.
 
 ![Alerts and Notifications, Monitoring tab. Each service performance alert has recipients and three threshold values.](../assets/screen-alerts-monitoring.svg)

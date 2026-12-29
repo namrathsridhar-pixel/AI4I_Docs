@@ -11,7 +11,9 @@ The following terms are used throughout this documentation.
 | **Adopter** | The organisation that deploys and governs an AI4I Orchestrate instance. It hosts models and onboards institutions that use them |
 | **Institution** | An organisation onboarded by the adopter to use its hosted models. It receives a tier and budget, and registers applications that operate within those limits. Also referred to as a tenant |
 | **Default organisation** | The adopter's own organisation on the platform. It contains the adopter's users and applications |
-| **Implementation team** | The team that deploys AI4I Orchestrate for the adopter organisation. It shares the Adopter Admin credentials |
+| **Admin** | The administrator of the adopter organisation, who governs the platform for all institutions |
+| **Institution Admin** | The administrator of one institution, who manages its users, applications and API keys |
+| **Implementation team** | The team that deploys AI4I Orchestrate for the adopter organisation. It shares the Admin credentials |
 
 ## Applications and access
 

@@ -6,7 +6,7 @@ The portal provides two illustrated onboarding guides, one for each administrato
 
 | Guide | Audience | Content |
 |---|---|---|
-| **Adopter Admin Guide** | Adopter Admin | Setup, onboarding, monitoring and platform maintenance |
+| **Admin Guide** | Admin | Setup, onboarding, monitoring and platform maintenance |
 | **Institution Admin Guide** | Institution Admin | Account activation, applications, API keys, users and usage |
 
 ## Access to the guides

@@ -7,7 +7,7 @@ Two preconfigured Grafana dashboards report the health of the platform and its s
 | | |
 |---|---|
 | **Objective** | Check platform health and performance using the Grafana dashboards provided with the deployment. |
-| **Role** | Adopter Admin |
+| **Role** | Admin |
 | **Navigation** | Grafana URL provided by the implementation team |
 | **Prerequisites** | The Grafana link and sign-in credentials are available. |
 
@@ -24,7 +24,7 @@ Two preconfigured Grafana dashboards report the health of the platform and its s
 3. Click **AI4ICore LLM Operations Dashboard** to view latency, errors and payload size for LLM requests across the platform. Choose the time range and refresh interval. To view CPU, memory and disk usage by service, return to the dashboard list and click **Pod Resources — Service-aware**.
 
 > [!NOTE]
-> The implementation team sets up Grafana and the default dashboards, then shares the access link and sign-in credentials with the Adopter Admin. Additional metrics and dashboards can be configured directly in Grafana.
+> The implementation team sets up Grafana and the default dashboards, then shares the access link and sign-in credentials with the Admin. Additional metrics and dashboards can be configured directly in Grafana.
 
 ## Dashboards
 
@@ -37,7 +37,7 @@ Two preconfigured Grafana dashboards report the health of the platform and its s
 
 ## Key points
 
-- Monitoring is part of the responsibilities of the Adopter Admin. It covers response time, error rates, request and response sizes, and CPU, memory and disk usage.
+- Monitoring is part of the responsibilities of the Admin. It covers response time, error rates, request and response sizes, and CPU, memory and disk usage.
 - Grafana reports platform health. The [Usage Dashboard](../11-usage-dashboard/README.md) reports usage and spending.
 
 ## Troubleshooting

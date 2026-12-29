@@ -7,9 +7,9 @@ The **Budget** tab reports allocated, spent and remaining amounts, and identifie
 | | |
 |---|---|
 | **Objective** | Track allocated, spent and remaining budgets, and identify budget risk by institution, application and API key. |
-| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Role** | Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage > Budget** tab |
-| **Prerequisites** | Adopter Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
+| **Prerequisites** | Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
 
 ## Procedure
 

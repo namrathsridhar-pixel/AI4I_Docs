@@ -8,8 +8,8 @@ One AI4I Orchestrate instance serves multiple organisations. Each organisation i
 
 | | |
 |---|---|
-| **Role** | Adopter Admin: all institutions. Institution Admin: own institution |
-| **Navigation** | Adopter Admin: **Manage > Institutions**<br/>Institution Admin: **Manage > Institution** |
+| **Role** | Admin: all institutions. Institution Admin: own institution |
+| **Navigation** | Admin: **Manage > Institutions**<br/>Institution Admin: **Manage > Institution** |
 
 ## Institution lifecycle
 

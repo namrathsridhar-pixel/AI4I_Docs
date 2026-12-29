@@ -22,7 +22,7 @@ Institutions share the platform infrastructure, but not their data. No instituti
 | **Institution Admin** | Own institution |
 | **Moderator** | Request logs of all institutions |
 | **Usage Viewer** | Usage and spending of all institutions |
-| **Adopter Admin** | All institutions |
+| **Admin** | All institutions |
 
 ## Key points
 

@@ -4,7 +4,7 @@
 
 Six components define which models an institution can use, how much it can use and at what price. Each component works within the limits of the one before it.
 
-![The six building blocks in order: model, tier and service are configured by the Adopter Admin; the institution is assigned a tier and budget; the application and API key are created by the Institution Admin.](../assets/pic-access-chain.svg)
+![The six building blocks in order: model, tier and service are configured by the Admin; the institution is assigned a tier and budget; the application and API key are created by the Institution Admin.](../assets/pic-access-chain.svg)
 
 ## Components
 

@@ -39,7 +39,7 @@ The following flow applies to the deletion of an account.
 ## Key points
 
 - A deleted account cannot be restored. The email address can be registered again.
-- An Adopter Admin account cannot be deleted from this page.
+- an Admin account cannot be deleted from this page.
 
 ## Troubleshooting
 

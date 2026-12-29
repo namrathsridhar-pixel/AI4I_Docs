@@ -7,7 +7,7 @@ An active tier can be edited. A quota change takes effect at the start of the ne
 | | |
 |---|---|
 | **Objective** | View a tier, update its details or schedule a quota change. |
-| **Role** | Adopter Admin |
+| **Role** | Admin |
 | **Navigation** | **Catalog > Tiers**, edit icon |
 | **Prerequisites** | At least one tier exists. |
 
@@ -52,7 +52,7 @@ To change the **Tier Name**, **Description** or **Rate Limit (per minute)**, upd
 
 ## Example
 
-The Standard tier has a quota of 1M translation characters a month. On 10 Jan 2027, the Adopter Admin schedules a quota of 1.5M characters.
+The Standard tier has a quota of 1M translation characters a month. On 10 Jan 2027, the Admin schedules a quota of 1.5M characters.
 
 | Period | Quota in effect |
 |---|---|

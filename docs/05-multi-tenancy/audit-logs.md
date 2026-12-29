@@ -6,7 +6,7 @@ The audit log records every change to the status of an institution: the user who
 
 | | |
 |---|---|
-| **Role** | Adopter Admin |
+| **Role** | Admin |
 | **Navigation** | Available through the platform API. Request access from the implementation team |
 
 ## Record contents
@@ -17,7 +17,7 @@ The audit log records every change to the status of an institution: the user who
 | Previous status | Active |
 | New status | Suspended |
 | Reason, if entered | Agreement renewal pending |
-| Changed by | The Adopter Admin who made the change |
+| Changed by | The Admin who made the change |
 | Date and time | 15 Jan 2027, 10:42 |
 
 *Illustrative record with sample data.*

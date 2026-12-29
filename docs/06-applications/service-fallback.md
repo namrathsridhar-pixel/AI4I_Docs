@@ -7,7 +7,7 @@ A service fallback keeps an application working when one of its services is unav
 | | |
 |---|---|
 | **Objective** | Set the service that receives an application's requests when its primary service is unavailable. |
-| **Role** | Institution Admin, Adopter Admin |
+| **Role** | Admin, Institution Admin |
 | **Navigation** | **Applications** tab of the institution, **Service fallbacks** icon |
 | **Prerequisites** | The institution has at least one onboarded application. Its tier includes at least two published services of the same model task type. |
 
@@ -15,7 +15,7 @@ A service fallback keeps an application working when one of its services is unav
 
 | Condition | If it is not met |
 |---|---|
-| The institution has a tier | Fallbacks cannot be configured. The Adopter Admin assigns a tier first |
+| The institution has a tier | Fallbacks cannot be configured. The Admin assigns a tier first |
 | The tier includes **another published service of the same model task type** as the primary service | No fallback is possible for that task type. The portal shows “No other service is available in this Tier” |
 | Both services are published and mapped to the tier of the institution | The service is not listed |
 | Both services have the same model task type. The models can be different | The service is not listed |
@@ -29,7 +29,7 @@ A service fallback keeps an application working when one of its services is unav
 | NMT | `indic-translate/v2`, published | No. The tier has only one published NMT service |
 | ASR | `speech-recogniser/1`, unpublished | No. The tier has no published ASR service |
 
-To make a fallback possible, the Adopter Admin [creates and publishes](../04-service-management/create-a-service.md) a second service of the same task type and maps it to the tier.
+To make a fallback possible, the Admin [creates and publishes](../04-service-management/create-a-service.md) a second service of the same task type and maps it to the tier.
 
 ## How it works
 
@@ -85,7 +85,7 @@ No change is required in the application. It continues to call the primary servi
 | Issue | Resolution |
 |---|---|
 | **Save changes** is disabled | Select both a primary and a fallback service for every fallback |
-| No service is listed, or the portal shows “No other service is available in this Tier” | The tier has only one published service for each task type. Ask the Adopter Admin to publish a second service of the same task type and map it to the tier |
+| No service is listed, or the portal shows “No other service is available in this Tier” | The tier has only one published service for each task type. Ask the Admin to publish a second service of the same task type and map it to the tier |
 | A saved fallback is marked as unavailable | Its service is unpublished or no longer mapped to the tier. Select another service or click **Remove**, then click **Save changes** |
 
 ## Outcome and next step

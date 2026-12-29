@@ -7,7 +7,7 @@ The request list can be searched and filtered by time, institution, task type, s
 | | |
 |---|---|
 | **Objective** | Review request logs and find a specific request. |
-| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Role** | Admin and Moderator: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Logs** |
 | **Prerequisites** | At least one request has been made. For an Institution Admin, the request used an API key of the institution. |
 
@@ -28,7 +28,7 @@ The request list can be searched and filtered by time, institution, task type, s
 | # | Element | Description |
 |---|---|---|
 | 1 | Request totals | Total, successful and failed requests in the selected period |
-| 2 | **Search**, **Institution**, **Task Type**, **Status** | Filter the list. **Institution** is shown to the Adopter Admin and Moderator |
+| 2 | **Search**, **Institution**, **Task Type**, **Status** | Filter the list. **Institution** is shown to the Admin and Moderator |
 | 3 | **Time range** | Last 1 hour, 24 hours, 7 days or 30 days, or a custom start and end time |
 | 4 | **Auto-refresh** | Loads new requests automatically |
 

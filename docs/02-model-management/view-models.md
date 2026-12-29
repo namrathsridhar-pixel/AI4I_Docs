@@ -7,7 +7,7 @@ The model list shows every registered model with its version, status, task type 
 | | |
 |---|---|
 | **Objective** | View the models registered on the platform. |
-| **Role** | Adopter Admin, Moderator, Institution Admin (view only) |
+| **Role** | Admin, Moderator, Institution Admin (view only) |
 | **Navigation** | **Catalog > Models** |
 | **Prerequisites** | At least one model is registered. |
 

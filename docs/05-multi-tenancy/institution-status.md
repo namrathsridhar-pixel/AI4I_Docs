@@ -7,7 +7,7 @@ The status of an institution determines whether its users can sign in and whethe
 | | |
 |---|---|
 | **Objective** | Suspend an institution, reactivate a suspended institution, or deactivate it. |
-| **Role** | Adopter Admin |
+| **Role** | Admin |
 | **Navigation** | **Manage > Institutions**, **Actions** column |
 | **Prerequisites** | The institution is already onboarded. |
 
@@ -27,10 +27,10 @@ The status of an institution determines whether its users can sign in and whethe
 | From | To | Condition |
 |---|---|---|
 | New | Pending Activation | The institution is created |
-| Pending Activation | Active | The contact sets a password. If email is not configured, the Adopter Admin [activates the institution](onboard-an-institution.md#procedure) |
-| Active | Suspended | The Adopter Admin suspends the institution |
-| Active, Suspended or Pending Activation | Deactivated | The Adopter Admin deactivates the institution |
-| Suspended or Deactivated | Active | The Adopter Admin activates the institution |
+| Pending Activation | Active | The contact sets a password. If email is not configured, the Admin [activates the institution](onboard-an-institution.md#procedure) |
+| Active | Suspended | The Admin suspends the institution |
+| Active, Suspended or Pending Activation | Deactivated | The Admin deactivates the institution |
+| Suspended or Deactivated | Active | The Admin activates the institution |
 
 ## Conditions
 
@@ -49,9 +49,9 @@ The status of an institution determines whether its users can sign in and whethe
 ## Procedure
 
 1. In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Find the institution and open its **Actions** dropdown.
-2. To suspend the institution, click **Suspend**. In the confirmation dialog, enter a reason if needed, then click **Update**. The reason is optional. To deactivate the institution, click **Deactivate**, select a **Reason**, then click **Deactivate**. A reason is required before you can deactivate the institution.
+2. To suspend the institution, click **Suspend**. In the confirmation dialog, select a reason if needed, then click **Suspend**. The reason is optional. To deactivate the institution, click **Deactivate**, select a **Reason**, then click **Deactivate**. A reason is required before you can deactivate the institution.
 
-To reactivate the institution, open its **Actions** dropdown and click **Activate**. In the confirmation dialog, click **Update**.
+To reactivate the institution, open its **Actions** dropdown and click **Activate**. In the confirmation dialog, click **Activate**.
 
 > [!IMPORTANT]
 > **Suspending** an institution immediately makes its API keys Inactive and blocks requests from its applications. Its Institution Admin and users can no longer sign in to the portal. On reactivation, these keys automatically return to Active. Keys that were revoked are not restored.
@@ -59,7 +59,7 @@ To reactivate the institution, open its **Actions** dropdown and click **Activat
 > [!IMPORTANT]
 > **Deactivating** an institution revokes its API keys. If the institution is reactivated later, its Institution Admin must create new keys before its applications can access models again.
 
-![Two dialogs. Change institution status, for Suspend: API keys become Inactive and return to Active on reactivation. The reason is optional. Deactivate institution: API keys are Revoked and new ones must be created. The reason is required.](../assets/screen-institution-status.svg)
+![Two dialogs. Suspend institution: API keys become Inactive and return to Active on reactivation. The reason is optional. Deactivate institution: API keys are Revoked and new ones must be created. The reason is required.](../assets/screen-institution-status.svg)
 
 *Illustrative screen with sample data.*
 

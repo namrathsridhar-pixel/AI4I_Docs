@@ -7,7 +7,7 @@ A service is a registered model hosted on a specific machine and made available 
 | | |
 |---|---|
 | **Objective** | Create a service by linking a registered model to its endpoint, setting its price and choosing the tiers that can access it. |
-| **Role** | Adopter Admin |
+| **Role** | Admin |
 | **Navigation** | **Catalog > Services > Create Service** |
 | **Prerequisites** | The model is registered, at least one tier is Active, and the platform can reach the endpoint where the model is hosted. |
 

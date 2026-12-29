@@ -6,7 +6,7 @@ The catalogue lists every alert and notification. The entries are predefined. Sc
 
 | | |
 |---|---|
-| **Role** | Adopter Admin, Institution Admin |
+| **Role** | Admin, Institution Admin |
 | **Navigation** | **Govern > Alerts & Notifications** |
 
 ## Notifications

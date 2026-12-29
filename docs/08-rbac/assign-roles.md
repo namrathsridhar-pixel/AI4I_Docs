@@ -7,7 +7,7 @@ A role is assigned when a user is added and can be changed later.
 | | |
 |---|---|
 | **Objective** | Assign or change the role of a user. |
-| **Role** | Adopter Admin, Institution Admin |
+| **Role** | Admin, Institution Admin |
 | **Navigation** | **Users** tab of the institution |
 | **Prerequisites** | The user already exists. To add a user, see [Institution users](../05-multi-tenancy/institution-users.md). |
 
@@ -15,8 +15,8 @@ A role is assigned when a user is added and can be changed later.
 
 | Assigned by | Assigned to | Available roles |
 |---|---|---|
-| **Adopter Admin** | Users of the adopter organisation | Adopter Admin, Moderator, Usage Viewer, User |
-| **Adopter Admin** | Users of any institution | Institution Admin, User |
+| **Admin** | Users of the adopter organisation | Admin, Moderator, Usage Viewer, User |
+| **Admin** | Users of any institution | Institution Admin, User |
 | **Institution Admin** | Users of their own institution | Institution Admin, User |
 
 ## Conditions
@@ -40,7 +40,7 @@ A role is assigned when a user is added and can be changed later.
 
 ## Assignment through the Profile page
 
-For users of the adopter organisation, the Adopter Admin can also open **Profile > Roles**.
+For users of the adopter organisation, the Admin can also open **Profile > Roles**.
 
 ![The Roles tab on the Profile page. Select a user, then click Manage Roles.](../assets/screen-manage-roles.svg)
 
@@ -54,7 +54,7 @@ For users of the adopter organisation, the Adopter Admin can also open **Profile
 ## Key points
 
 - When the role of an institution user changes, the user is signed out and must sign in again.
-- Self-registered users are assigned the User role by default. The Adopter Admin can change it later.
+- Self-registered users are assigned the User role by default. The Admin can change it later.
 
 ## Troubleshooting
 

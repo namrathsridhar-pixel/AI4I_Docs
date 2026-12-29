@@ -7,7 +7,7 @@ Seven platform-wide indicators summarise adoption and growth. They are shown und
 | | |
 |---|---|
 | **Objective** | Review platform-wide institution and model indicators. |
-| **Role** | Adopter Admin, Usage Viewer |
+| **Role** | Admin, Usage Viewer |
 | **Navigation** | **Monitor > Usage**, **Platform Overview** |
 | **Prerequisites** | None. On a new deployment, the indicators show little or no data until institutions start using the platform. |
 
@@ -18,7 +18,7 @@ Seven platform-wide indicators summarise adoption and growth. They are shown und
 
 ## Screen reference
 
-![Usage Dashboard for the Adopter Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
+![Usage Dashboard for the Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
 
 *Illustrative screen with sample data.*
 

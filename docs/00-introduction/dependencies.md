@@ -24,7 +24,7 @@ Each component of the platform depends on others. This page shows what must be i
 | **A model is deprecated** | It cannot be selected for new services. Its unpublished services cannot be published |
 | **A service is unpublished, or its tier is unmapped** | Institutions on the tier lose access to the service. Fallbacks that use the service are no longer used |
 | **An institution is assigned a different tier** | Only the services of the new tier are available. Fallbacks that use other services are no longer used and must be replaced. Quota usage starts from zero on the new tier. The budget does not change |
-| **The budget period ends** | Requests are blocked, and API keys cannot be created. The Adopter Admin extends the end date |
+| **The budget period ends** | Requests are blocked, and API keys cannot be created. The Admin extends the end date |
 | **An institution is suspended** | Its API keys become Inactive. They return to Active when the institution is reactivated |
 | **An institution is deactivated** | Its API keys are revoked. New keys must be created after reactivation |
 | **An API key expires** | The key becomes Inactive and cannot be edited or rotated. Create a new key |

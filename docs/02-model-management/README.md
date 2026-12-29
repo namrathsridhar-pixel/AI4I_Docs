@@ -8,7 +8,7 @@ The model registry contains every AI model available on the platform. A model mu
 
 | | |
 |---|---|
-| **Role** | Adopter Admin and Moderator: manage. Institution Admin: view |
+| **Role** | Admin and Moderator: manage. Institution Admin: view |
 | **Navigation** | **Catalog > Models** |
 
 ## Model lifecycle

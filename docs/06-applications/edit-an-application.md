@@ -7,7 +7,7 @@ The budget allocation of an application is a percentage of the institution's bud
 | | |
 |---|---|
 | **Objective** | View the applications of an institution, and adjust their details and budget allocations. |
-| **Role** | Institution Admin, Adopter Admin |
+| **Role** | Admin, Institution Admin |
 | **Navigation** | **Applications** tab of the institution, **Actions** column |
 | **Prerequisites** | The institution has at least one onboarded application. |
 
@@ -15,7 +15,7 @@ The budget allocation of an application is a percentage of the institution's bud
 
 | Condition | If it is not met |
 |---|---|
-| The institution has a budget | A budget allocation cannot be entered. The Adopter Admin assigns a tier and budget first |
+| The institution has a budget | A budget allocation cannot be entered. The Admin assigns a tier and budget first |
 | The new value is within the **Allowed Range** | An error is shown, and the budget is not changed |
 
 ## Process flow
@@ -56,7 +56,7 @@ To view the details of an application, click the application in the list. The de
 | Issue | Resolution |
 |---|---|
 | The value is below the allowed range | Reduce the budgets of the application's API keys first, or enter a higher percentage |
-| The value is above the allowed range | Reduce the allocation of another application, or request a budget increase from the Adopter Admin |
+| The value is above the allowed range | Reduce the allocation of another application, or request a budget increase from the Admin |
 
 ## Outcome and next step
 

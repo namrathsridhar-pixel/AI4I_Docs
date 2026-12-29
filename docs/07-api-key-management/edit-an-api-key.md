@@ -7,7 +7,7 @@ Update the name, permissions or budget of an API key. The key value does not cha
 | | |
 |---|---|
 | **Objective** | Rename an API key, change its permissions or adjust its budget. |
-| **Role** | Institution Admin, Adopter Admin |
+| **Role** | Admin, Institution Admin |
 | **Navigation** | **Manage > API Keys**, **Actions** column |
 | **Prerequisites** | At least one Active API key exists. |
 

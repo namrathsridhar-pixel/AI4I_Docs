@@ -6,7 +6,7 @@ The service registry lists every service on the platform, with its task type, ti
 
 | | |
 |---|---|
-| **Role** | Adopter Admin, Moderator |
+| **Role** | Admin, Moderator |
 | **Navigation** | **Catalog > Services** |
 
 ## Screen reference

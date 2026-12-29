@@ -7,7 +7,7 @@ The Playground allows users to explore and test available models in the browser.
 | | |
 |---|---|
 | **Objective** | Explore the available model task types and try a service directly in the portal. |
-| **Role** | Adopter Admin, Moderator, Institution Admin, User, Guest |
+| **Role** | Admin, Moderator, Institution Admin, User, Guest |
 | **Navigation** | **Playground**, or **Try > Explore** |
 | **Prerequisites** | At least one service is published. |
 

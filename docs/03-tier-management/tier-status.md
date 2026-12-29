@@ -7,7 +7,7 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 | | |
 |---|---|
 | **Objective** | Deactivate, reactivate or delete a tier. |
-| **Role** | Adopter Admin |
+| **Role** | Admin |
 | **Navigation** | **Catalog > Tiers**, **Actions** column |
 | **Prerequisites** | At least one tier exists. To deactivate a tier, all its mappings and assignments are removed. |
 
@@ -27,9 +27,9 @@ A tier must be **Active** before it can be mapped to a service or assigned to an
 | From | To | Condition |
 |---|---|---|
 | New | Inactive | The tier is created |
-| Inactive or Deactivated | Active | The Adopter Admin activates the tier |
+| Inactive or Deactivated | Active | The Admin activates the tier |
 | Active | Deactivated | The tier is not mapped or assigned |
-| Deactivated | Deleted | The Adopter Admin deletes the tier |
+| Deactivated | Deleted | The Admin deletes the tier |
 
 ## Conditions
 

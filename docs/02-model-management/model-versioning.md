@@ -7,7 +7,7 @@ A new version is registered with the **same model name** and a **new version ide
 | | |
 |---|---|
 | **Objective** | Release a new version of a model, switch applications to it and deprecate the earlier version. |
-| **Role** | Adopter Admin. A Moderator can register and deprecate versions |
+| **Role** | Admin. A Moderator can register and deprecate versions |
 | **Navigation** | **Catalog > Models** and **Catalog > Services** |
 | **Prerequisites** | The new version is hosted and running on your infrastructure. |
 
@@ -21,7 +21,7 @@ A new version is registered with the **same model name** and a **new version ide
 
 ## Process flow
 
-![Release a new version. The Adopter Admin registers it with the same name and publishes a service for it. The application team switches to the new Service ID. When all applications have switched, the Adopter Admin unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
+![Release a new version. The Admin registers it with the same name and publishes a service for it. The application team switches to the new Service ID. When all applications have switched, the Admin unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 

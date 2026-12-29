@@ -53,7 +53,7 @@ After setup, use these pages for day-to-day operations.
 | Role | Responsibility | Recommended reading |
 |---|---|---|
 | **Executive or programme sponsor** | Consumption oversight and operational visibility | [Introduction](docs/00-introduction/README.md) → [How access works](docs/00-introduction/how-access-works.md) → [Usage Dashboard](docs/11-usage-dashboard/README.md) |
-| **Adopter Admin** | Governance and day-to-day operations of the platform | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
+| **Admin** | Governance and day-to-day operations of the platform | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
 | **Moderator** | Management of models and services | [Model Management](docs/02-model-management/README.md) → [Service Management](docs/04-service-management/README.md) → [Logs Dashboard](docs/13-logs-dashboard/README.md) |
 | **Institution Admin** | Management of the institution, its applications and API keys | [Account activation](docs/05-multi-tenancy/onboard-an-institution.md#procedure) → [Applications](docs/06-applications/README.md) → [API Key Management](docs/07-api-key-management/README.md) |
 | **Usage Viewer** | Tracking of usage and spend | [Usage Dashboard](docs/11-usage-dashboard/README.md) |

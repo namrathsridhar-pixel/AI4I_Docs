@@ -8,7 +8,7 @@ AI4I Orchestrate notifies administrators by email when a configuration changes, 
 
 | | |
 |---|---|
-| **Role** | Adopter Admin: configure. Institution Admin: subscribe |
+| **Role** | Admin: configure. Institution Admin: subscribe |
 | **Navigation** | **Govern > Alerts & Notifications** |
 
 ## Categories
@@ -30,7 +30,7 @@ AI4I Orchestrate notifies administrators by email when a configuration changes, 
 
 ## Key points
 
-All alert thresholds are **disabled** by default. No alert is sent until the Adopter Admin enables at least one threshold.
+All alert thresholds are **disabled** by default. No alert is sent until the Admin enables at least one threshold.
 
 ---
 

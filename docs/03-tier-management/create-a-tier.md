@@ -7,7 +7,7 @@ Tiers allow the adopter to share its infrastructure fairly. Each tier gives an i
 | | |
 |---|---|
 | **Objective** | Create a tier that sets how much model usage an institution is allowed. |
-| **Role** | Adopter Admin |
+| **Role** | Admin |
 | **Navigation** | **Catalog > Tiers > Create Tier** |
 | **Prerequisites** | The monthly quota for each model task type and the rate limit of the tier are decided. |
 

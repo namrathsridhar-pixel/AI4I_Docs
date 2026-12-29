@@ -7,7 +7,7 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 | | |
 |---|---|
 | **Objective** | Add an institution to the platform and activate its Institution Admin account. |
-| **Role** | Adopter Admin, then the primary contact of the institution |
+| **Role** | Admin, then the primary contact of the institution |
 | **Navigation** | **Manage > Institutions > Create Institution** |
 | **Prerequisites** | The name of the institution, and the name and email address of its primary contact, are available. A phone number is optional. |
 
@@ -21,13 +21,13 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 
 ## Process flow
 
-![Onboard an institution: the Adopter Admin creates it, the contact receives an email and sets a password, and the institution becomes Active.](../assets/flow-onboard-an-institution.svg)
+![Onboard an institution: the Admin creates it, the contact receives an email and sets a password, and the institution becomes Active.](../assets/flow-onboard-an-institution.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
 ## Procedure
 
-1. **Adopter Admin:** In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Click **Create Institution** to open the form. Enter the institution name under **Organisation**, then the **Contact Name** and **Email**. Add a **Phone Number** if available. Review the Terms of Service and Privacy Policy, select the agreement checkbox and click **Create Institution**. The institution appears in the list with **Pending Activation** status.
+1. **Admin:** In the left navigation, under **Manage**, click **Institutions** to open Institution Management. Click **Create Institution** to open the form. Enter the institution name under **Organisation**, then the **Contact Name** and **Email**. Add a **Phone Number** if available. Review the Terms of Service and Privacy Policy, select the agreement checkbox and click **Create Institution**. The institution appears in the list with **Pending Activation** status.
 2. **Primary contact:** Open the activation email from AI4I Orchestrate and click **Set Your Password**.
 3. **Primary contact:** Enter a password that meets the requirements shown. Enter it again in **Confirm Password**, then click **Set Password**. Once the password is set, click **Go to sign in**. A confirmation email includes the institution name and sign-in email address. Keep it for reference.
 
@@ -35,7 +35,7 @@ An institution is an organisation onboarded by the adopter to use its hosted mod
 > The person entered as the contact becomes the default Institution Admin of the institution.
 
 > [!IMPORTANT]
-> The institution must be activated before its applications can send any requests to models. If email is not configured for your deployment, the Adopter Admin activates the institution and shares the sign-in credentials with the Institution Admin directly.
+> The institution must be activated before its applications can send any requests to models. If email is not configured for your deployment, the Admin activates the institution and shares the sign-in credentials with the Institution Admin directly.
 
 ## Field reference
 

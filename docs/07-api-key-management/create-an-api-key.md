@@ -7,7 +7,7 @@ An API key is the credential that an application uses to authenticate its reques
 | | |
 |---|---|
 | **Objective** | Create an API key that gives an onboarded application access to models. |
-| **Role** | Institution Admin, Adopter Admin |
+| **Role** | Admin, Institution Admin |
 | **Navigation** | **Manage > API Keys > Create API Key** |
 | **Prerequisites** | The application is onboarded and has a budget allocation. The permissions, budget allocation and expiry of the key are decided. |
 
@@ -15,8 +15,8 @@ An API key is the credential that an application uses to authenticate its reques
 
 | Condition | If it is not met |
 |---|---|
-| The institution has an Active tier | The key cannot be created. The Adopter Admin assigns a tier first |
-| The budget period of the institution has not ended | The key cannot be created. The Adopter Admin extends the end date first |
+| The institution has an Active tier | The key cannot be created. The Admin assigns a tier first |
+| The budget period of the institution has not ended | The key cannot be created. The Admin extends the end date first |
 | The application has a budget allocation, and enough of it is unallocated | The key cannot be created. [Allocate a budget](../06-applications/edit-an-application.md) to the application first |
 | For each selected permission, the tier has a quota and a published service of that task type | The key is created, but requests for that task type are blocked |
 
@@ -64,7 +64,7 @@ An API key is the credential that an application uses to authenticate its reques
 | Issue | Resolution |
 |---|---|
 | The application has no budget | [Allocate a budget](../06-applications/edit-an-application.md) to the application first |
-| The institution has no tier, or its budget period has ended | Request the [assignment or extension](../05-multi-tenancy/assign-tier-and-budget.md) from the Adopter Admin |
+| The institution has no tier, or its budget period has ended | Request the [assignment or extension](../05-multi-tenancy/assign-tier-and-budget.md) from the Admin |
 | An error is shown for the budget allocation | The value exceeds the unallocated budget of the application. Enter a lower percentage |
 | The key was not saved | [Rotate the key](rotate-an-api-key.md) to obtain a new one |
 
@@ -73,8 +73,8 @@ An API key is the credential that an application uses to authenticate its reques
 | Information | Source |
 |---|---|
 | API key | Step 5 of this procedure |
-| Platform URL | Adopter Admin |
-| **Service ID** of each service | Adopter Admin. For LLM services, the application can also [retrieve the list](../09-ai-ml-model-types/README.md#openai-compatible-endpoints) with its API key |
+| Platform URL | Admin |
+| **Service ID** of each service | Admin. For LLM services, the application can also [retrieve the list](../09-ai-ml-model-types/README.md#openai-compatible-endpoints) with its API key |
 
 ## Outcome and next step
 

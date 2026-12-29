@@ -6,7 +6,7 @@ The following tables define the permissions of each role. **All** refers to ever
 
 ## Models, services and tiers
 
-| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | View models | Yes | Yes | - | Yes | - |
 | Register, deprecate or activate a model | Yes | Yes | - | - | - |
@@ -16,7 +16,7 @@ The following tables define the permissions of each role. **All** refers to ever
 
 ## Institutions, applications and API keys
 
-| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | Create institutions and change their status | All | - | - | - | - |
 | Assign a tier and budget | All | - | - | - | - |
@@ -26,7 +26,7 @@ The following tables define the permissions of each role. **All** refers to ever
 
 ## Usage, alerts and logs
 
-| Permission | Adopter Admin | Moderator | Usage Viewer | Institution Admin | User |
+| Permission | Admin | Moderator | Usage Viewer | Institution Admin | User |
 |---|---|---|---|---|---|
 | View the Usage Dashboard | All | - | All | Own | - |
 | View logs and traces | All | All | - | Own | - |
@@ -37,7 +37,7 @@ The following tables define the permissions of each role. **All** refers to ever
 
 | Role | Available services |
 |---|---|
-| **Adopter Admin, Moderator, Institution Admin, User** | All services in the [Playground](../14-orchestrate-portal/playground.md) |
+| **Admin, Moderator, Institution Admin, User** | All services in the [Playground](../14-orchestrate-portal/playground.md) |
 | **Guest** | LLM, ASR, TTS and NMT by default |
 | **Visitor** | LLM |
 

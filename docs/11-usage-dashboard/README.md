@@ -4,22 +4,22 @@
 
 # Usage Dashboard
 
-The Usage Dashboard reports platform usage, request performance and budget consumption. It is the landing page for the Adopter Admin, Institution Admins and Usage Viewers.
+The Usage Dashboard reports platform usage, request performance and budget consumption. It is the landing page for the Admin, Institution Admins and Usage Viewers.
 
 | | |
 |---|---|
-| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Role** | Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage** |
 
-![Usage Dashboard for the Adopter Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
+![Usage Dashboard for the Admin. Platform Overview cards, then the date range, the institution filter and the four tabs.](../assets/screen-usage-overview.svg)
 
 *Illustrative screen with sample data.*
 
 | # | Element | Description |
 |---|---|---|
-| 1 | **Platform Overview** | Platform-wide indicators. Shown to the Adopter Admin and Usage Viewer |
+| 1 | **Platform Overview** | Platform-wide indicators. Shown to the Admin and Usage Viewer |
 | 2 | Date range | Reporting period: Today, Yesterday, Last 7 Days, Last 30 Days or Custom Range |
-| 3 | **Institution** | Filters the data by institution. Shown to the Adopter Admin and Usage Viewer |
+| 3 | **Institution** | Filters the data by institution. Shown to the Admin and Usage Viewer |
 | 4 | Tabs | Detailed reports by institution, model, budget and application |
 
 ## In this section

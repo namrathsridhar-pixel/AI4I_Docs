@@ -7,7 +7,7 @@ Revoking a key stops it immediately and permanently. The unused budget of the ke
 | | |
 |---|---|
 | **Objective** | Stop an API key from authenticating requests, immediately and permanently. |
-| **Role** | Institution Admin, Adopter Admin |
+| **Role** | Admin, Institution Admin |
 | **Navigation** | **Manage > API Keys**, **Revoke key** icon |
 | **Prerequisites** | The application no longer needs the key. |
 

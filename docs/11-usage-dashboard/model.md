@@ -7,9 +7,9 @@ The **Model** tab reports the usage and success rate of each model and service.
 | | |
 |---|---|
 | **Objective** | Review model usage and request performance for the selected period. |
-| **Role** | Adopter Admin and Usage Viewer: all institutions. Institution Admin: own institution |
+| **Role** | Admin and Usage Viewer: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Usage > Model** tab |
-| **Prerequisites** | Adopter Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
+| **Prerequisites** | Admin and Usage Viewer: at least one institution with an assigned tier and budget is using a published service. Institution Admin: the institution has at least one application in use. |
 
 ## Procedure
 

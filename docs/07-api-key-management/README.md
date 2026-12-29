@@ -8,7 +8,7 @@ An API key is a credential that an application uses to authenticate its requests
 
 | | |
 |---|---|
-| **Role** | Institution Admin: own institution. Adopter Admin: all institutions |
+| **Role** | Institution Admin: own institution. Admin: all institutions |
 | **Navigation** | **Manage > API Keys** |
 
 ## API key lifecycle

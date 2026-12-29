@@ -7,7 +7,7 @@ A model is either **Active** or **Deprecated**. A deprecated model cannot be sel
 | | |
 |---|---|
 | **Objective** | Check the status of a registered model, deprecate it, or reactivate a deprecated model. |
-| **Role** | Adopter Admin, Moderator |
+| **Role** | Admin, Moderator |
 | **Navigation** | **Catalog > Models**, **Actions** column |
 | **Prerequisites** | At least one model is registered. |
 

@@ -8,7 +8,7 @@ The Logs Dashboard lists the requests processed by each service, with the comple
 
 | | |
 |---|---|
-| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Role** | Admin and Moderator: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Logs** |
 
 ## Investigation process

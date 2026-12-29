@@ -7,7 +7,7 @@ A trace records the complete processing of a request. Each processing stage is a
 | | |
 |---|---|
 | **Objective** | Review the trace of a request to see its details, timing and result. |
-| **Role** | Adopter Admin and Moderator: all institutions. Institution Admin: own institution |
+| **Role** | Admin and Moderator: all institutions. Institution Admin: own institution |
 | **Navigation** | **Monitor > Logs**, select a request |
 | **Prerequisites** | At least one request is listed in the Logs Dashboard. |
 
