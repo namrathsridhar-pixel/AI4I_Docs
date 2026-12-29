@@ -9,7 +9,7 @@ Key rotation replaces an API key with a new one, for example on a regular securi
 | **Objective** | Replace an API key with a new one while its application, budget, permissions and expiry are kept. |
 | **Role** | Admin, Institution Admin |
 | **Navigation** | **Manage > API Keys**, **Rotate key** icon |
-| **Prerequisites** | The key is Active, and the application team is informed of the change. |
+| **Prerequisites** | The key is Active, and the application can be updated with the new key during the grace period. |
 
 ## Conditions
 
@@ -38,7 +38,7 @@ The new key keeps the application, budget, permissions and expiry date of the pr
 
 ## Process flow
 
-![Rotate an API key. The Admin or Institution Admin selects a grace period and receives a new key. The application team updates the application while both keys work. If required, the grace period is extended. When it ends, the old key stops.](../assets/flow-rotate-an-api-key.svg)
+![Rotate an API key. The Admin or Institution Admin selects a grace period and receives a new key. The application is updated while both keys work. If required, the grace period is extended. When it ends, the old key stops.](../assets/flow-rotate-an-api-key.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 

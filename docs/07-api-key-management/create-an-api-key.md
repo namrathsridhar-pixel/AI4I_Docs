@@ -74,12 +74,12 @@ An API key is the credential that an application uses to authenticate its reques
 | The key is not in the list | The key was not created. Correct the error shown and create it again |
 | The key is in the list, but its value was not copied | [Rotate the key](rotate-an-api-key.md) to obtain a new value |
 
-## Information for the application team
+## Information for the application
 
 | Information | Source |
 |---|---|
 | API key | Step 5 of this procedure |
-| Platform URL | Admin |
+| AI4I Orchestrate URL | Admin |
 | **Service ID** of each service | Admin. For LLM services, the application can also [retrieve the list](../09-ai-ml-model-types/README.md#openai-compatible-endpoints) with its API key |
 
 ## Outcome and next step
@@ -87,7 +87,7 @@ An API key is the credential that an application uses to authenticate its reques
 | | |
 |---|---|
 | **Outcome** | The application has an API key with the defined permissions, budget allocation and expiry. |
-| **Next** | Provide the application team with the information listed above, then continue to [Send a test request](send-a-test-request.md). |
+| **Next** | Add the information listed above to the application, then continue to [Send a test request](send-a-test-request.md). |
 
 ---
 

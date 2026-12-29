@@ -21,7 +21,7 @@ A new version is registered with the **same model name** and a **new version ide
 
 ## Process flow
 
-![Release a new version. The Admin or Moderator registers it with the same name and publishes a service for it. The application team switches to the new Service ID. When all applications have switched, the Admin or Moderator unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
+![Release a new version. The Admin or Moderator registers it with the same name and publishes a service for it. The application is changed to the new Service ID. When all applications have switched, the Admin or Moderator unpublishes the old services and deprecates the old version.](../assets/flow-release-a-new-version.svg)
 
 *Each column identifies who performs the action. The numbers correspond to the steps of the procedure.*
 
@@ -29,7 +29,7 @@ A new version is registered with the **same model name** and a **new version ide
 
 1. [Register](register-a-model.md) the new version with the same model name.
 2. In **Catalog > Models**, click the new version, then click **Create Service**. The form opens with this version selected. [Create and publish the service](../04-service-management/create-a-service.md).
-3. **Admin or Moderator:** In **Catalog > Services**, click **Columns** and select **Service ID**. Share the new Service ID with the application teams. **Application teams:** Switch the application to the new Service ID, test it and confirm the change to the Admin or Moderator.
+3. **Admin or Moderator:** In **Catalog > Services**, click **Columns** and select **Service ID**. Share the new Service ID with the Institution Admins. **Institution Admin:** Change the application to the new Service ID, test it and confirm the change to the Admin or Moderator.
 4. When all applications have switched, [unpublish](../04-service-management/service-status.md) the services of the earlier version.
 5. [Deprecate](model-status.md) the earlier version.
 

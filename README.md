@@ -1,10 +1,10 @@
 ![AI4I Orchestrate functional documentation. The control layer for running AI as a reliable, shared and governed service.](docs/assets/hero.svg)
 
-AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as a reliable, shared and governed service. It sits between AI models and the applications that use them, and supports both LLM (large language) and NLP (language, speech and image) models. Institutions can use AI in a controlled and accountable way, while the adopter keeps central control of access, usage and spending.
+AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as a reliable, shared and governed service. It sits between AI models and the applications that use them, and supports both LLM (large language) and NLP (language, speech and image) models.
 
 ## Where AI4I Orchestrate sits
 
-![Where AI4I Orchestrate sits. AI model providers on the left publish AI services: sovereign LLMs, NLP, speech, vision and other AI services. AI-powered applications on the right consume them: government portals, enterprise applications, domain solutions, third-party apps and custom integrations. AI4I Orchestrate is the control layer between them, with a unified control plane and operational services. It returns operational metrics to providers, and usage, logs and metrics to applications. It runs on shared AI infrastructure: compute, storage, network, security, and cloud or on-premises.](docs/assets/pic-overview.svg)
+![Where AI4I Orchestrate sits. AI model providers on the left publish AI services: sovereign LLMs, NLP, speech, vision and language detection. AI-powered applications on the right consume them: government portals, enterprise applications, domain solutions, third-party apps and custom integrations. AI4I Orchestrate is the control layer between them, with a unified control plane and operational services. It returns operational metrics to providers, and usage, logs and metrics to applications. It runs on shared AI infrastructure: compute, storage, network, security, and cloud or on-premises.](docs/assets/pic-overview.svg)
 
 See its [eight functions](docs/00-introduction/README.md#functions), from the registration of models to monitoring.
 
@@ -52,33 +52,31 @@ After setup, use these pages for day-to-day operations. To resolve an issue, see
 
 ## Documentation by role
 
-| Role | Responsibility | Recommended reading |
-|---|---|---|
-| **Executive or programme sponsor** | Oversight of consumption and operations across all institutions | [Introduction](docs/00-introduction/README.md) → [How access works](docs/00-introduction/how-access-works.md) → [Usage Dashboard](docs/11-usage-dashboard/README.md) |
-| **Admin** | Governance and day-to-day operations of AI4I Orchestrate for all institutions | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
-| **Moderator** | Management of models and services, and review of request logs across all institutions | [Model Management](docs/02-model-management/README.md) → [Service Management](docs/04-service-management/README.md) → [Logs Dashboard](docs/13-logs-dashboard/README.md) |
-| **Institution Admin** | Management of the institution, its applications and API keys | [Account activation](docs/05-multi-tenancy/onboard-an-institution.md#procedure) → [Applications](docs/06-applications/README.md) → [API Key Management](docs/07-api-key-management/README.md) |
-| **Usage Viewer** | Tracking of usage and spend across all institutions | [Usage Dashboard](docs/11-usage-dashboard/README.md) |
-| **User** | Testing of the available models in the portal | [Playground](docs/14-orchestrate-portal/playground.md) → [Profile](docs/14-orchestrate-portal/profile.md) |
-| **Application team** | Connection of an application to the models | [Send a test request](docs/07-api-key-management/send-a-test-request.md) → [AI/ML Model types](docs/09-ai-ml-model-types/README.md) → [Service fallback](docs/06-applications/service-fallback.md) |
+| Role | Recommended reading |
+|---|---|
+| **Admin** | [Readiness checklist](docs/00-introduction/before-you-begin.md) → [End-to-end setup](docs/00-introduction/end-to-end-setup.md) → [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) |
+| **Moderator** | [Model Management](docs/02-model-management/README.md) → [Service Management](docs/04-service-management/README.md) → [Logs Dashboard](docs/13-logs-dashboard/README.md) |
+| **Institution Admin** | [Account activation](docs/05-multi-tenancy/onboard-an-institution.md#procedure) → [Applications](docs/06-applications/README.md) → [API Key Management](docs/07-api-key-management/README.md) |
+| **Usage Viewer** | [Usage Dashboard](docs/11-usage-dashboard/README.md) |
+| **User** | [Playground](docs/14-orchestrate-portal/playground.md) → [Profile](docs/14-orchestrate-portal/profile.md) |
 
-## All sections
+## Sections by function
 
-| No. | Section | Scope |
+| Function | Section | Scope |
 |---|---|---|
-| 1 | [Model Hosting](docs/01-model-hosting/README.md) | Serving frameworks and hosting guidance |
-| 2 | [Model Management](docs/02-model-management/README.md) | Model registration, versioning and status |
-| 3 | [Tier Management](docs/03-tier-management/README.md) | Usage limits: quota and rate limit |
-| 4 | [Service Management](docs/04-service-management/README.md) | Service endpoint, pricing, tiers and status |
-| 5 | [Multi Tenancy](docs/05-multi-tenancy/README.md) | Onboarding institutions, users, tier and budget assignment, and audit logs |
-| 6 | [Applications](docs/06-applications/README.md) | Onboarding applications, budget allocation and service fallbacks |
-| 7 | [API Key Management](docs/07-api-key-management/README.md) | Creating, editing, rotating and revoking API keys |
-| 8 | [RBAC](docs/08-rbac/README.md) | Roles, responsibilities and permissions |
-| 9 | [AI/ML Model types](docs/09-ai-ml-model-types/README.md) | Supported task types and their units |
-| 10 | [Model Inferencing and Serving](docs/10-model-inferencing-and-serving/README.md) | API gateway, authentication and configuration |
-| 11 | [Usage Dashboard](docs/11-usage-dashboard/README.md) | Usage, budgets and spend across institutions, models, applications and API keys |
-| 12 | [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) | Email alerts for quotas, budgets, API keys and service performance |
-| 13 | [Logs Dashboard](docs/13-logs-dashboard/README.md) | Request logs and traces across all institutions |
-| 14 | [Orchestrate Portal](docs/14-orchestrate-portal/README.md) | Sign-in, profile, playground, guides and monitoring |
+| **Register AI models** | 1. [Model Hosting](docs/01-model-hosting/README.md) | Serving frameworks and hosting guidance |
+|  | 2. [Model Management](docs/02-model-management/README.md) | Model registration, versioning and status |
+|  | 4. [Service Management](docs/04-service-management/README.md) | Service endpoint, pricing, tiers and status |
+|  | 9. [AI/ML Model types](docs/09-ai-ml-model-types/README.md) | Supported task types and their units |
+| **Onboard institutions** | 5. [Multi Tenancy](docs/05-multi-tenancy/README.md) | Onboarding institutions, users, tier and budget assignment, and audit logs |
+|  | 6. [Applications](docs/06-applications/README.md) | Onboarding applications, budget allocation and service fallbacks |
+| **Allocate budget** | 3. [Tier Management](docs/03-tier-management/README.md) | Usage limits: quota and rate limit |
+| **Discover models** | 14. [Orchestrate Portal](docs/14-orchestrate-portal/README.md) | Sign-in, profile, playground, guides and monitoring |
+| **Authenticate** | 7. [API Key Management](docs/07-api-key-management/README.md) | Creating, editing, rotating and revoking API keys |
+|  | 8. [RBAC](docs/08-rbac/README.md) | Roles, responsibilities and permissions |
+| **Route** | 10. [Model Inferencing and Serving](docs/10-model-inferencing-and-serving/README.md) | API gateway, authentication and configuration |
+| **Meter** | 11. [Usage Dashboard](docs/11-usage-dashboard/README.md) | Usage, budgets and spend across institutions, models, applications and API keys |
+| **Monitor** | 12. [Alerts & Notifications](docs/12-alerts-and-notifications/README.md) | Emails about quotas, budgets, tiers, API keys and service performance |
+|  | 13. [Logs Dashboard](docs/13-logs-dashboard/README.md) | Request logs and traces across all institutions |
 
 See the [full table of contents](SUMMARY.md) for every page, and [Documentation conventions](docs/00-introduction/documentation-conventions.md) for the flowchart legend and page structure.

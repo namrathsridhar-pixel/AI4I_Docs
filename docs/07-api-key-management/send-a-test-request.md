@@ -7,9 +7,9 @@ A test request confirms that the API key, the tier, the budget and the service w
 | | |
 |---|---|
 | **Objective** | Send the first request with an API key and confirm that the response is received. |
-| **Role** | Application team |
+| **Role** | Institution Admin: applications of own institution. Admin: applications of the *default organisation* |
 | **Navigation** | Command line, or any tool that can send HTTPS requests |
-| **Prerequisites** | The [information for the application team](create-an-api-key.md#information-for-the-application-team) is received: the API key, the AI4I Orchestrate URL and the Service ID. |
+| **Prerequisites** | The [information for the application](create-an-api-key.md#information-for-the-application) is available: the API key, the AI4I Orchestrate URL and the Service ID. |
 
 ## Procedure
 
@@ -142,7 +142,7 @@ A blocked request returns a status code and a message. For example, an invalid A
 
 | | |
 |---|---|
-| **Outcome** | The application team receives a successful response, and the request is listed in the Logs Dashboard. |
+| **Outcome** | The application receives a successful response, and the request is listed in the Logs Dashboard. |
 | **Next** | Connect the application, then track its requests in the [Usage Dashboard](../11-usage-dashboard/README.md). |
 
 ---
