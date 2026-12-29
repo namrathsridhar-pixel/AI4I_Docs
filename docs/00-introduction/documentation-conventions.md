@@ -26,9 +26,7 @@ Each column identifies who performs the action. The numbers correspond to the st
 
 ## Colour coding
 
-![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
-
-Each step of the implementation path has its own colour. The flowcharts and screens of a section use the colour of its step. The strip at the top of a section shows the current step.
+Each step of the [implementation path](../../README.md#implementation-path) has its own colour. The flowcharts and screens of a section use the colour of its step.
 
 ## Screens
 

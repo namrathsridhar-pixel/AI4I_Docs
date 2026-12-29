@@ -1,7 +1,5 @@
 [Home](../../README.md) › Introduction
 
-![Implementation path, step 1 of 6: Understand the platform.](../assets/strip-1.svg)
-
 # Introduction
 
 AI4I Orchestrate is the control layer that allows a nation, state or organisation to run AI as a reliable, shared and governed service. It sits between AI models and the applications that use them. Institutions can use AI in a controlled and accountable way, while the adopter keeps central control of access, usage and spending.

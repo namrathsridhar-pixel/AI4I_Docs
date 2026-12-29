@@ -1,7 +1,5 @@
 [Home](../../README.md) › Applications
 
-![Implementation path, step 5 of 6: Onboard applications.](../assets/strip-5.svg)
-
 # Applications
 
 An application is a solution built by an institution that uses AI services. Each application has its own API keys, budget allocation and service fallbacks.

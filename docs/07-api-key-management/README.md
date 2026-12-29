@@ -1,7 +1,5 @@
 [Home](../../README.md) › API Key Management
 
-![Implementation path, step 5 of 6: Onboard applications.](../assets/strip-5.svg)
-
 # API Key Management
 
 An API key is a credential that an application uses to authenticate its requests to models. Each key belongs to one application and has its own permissions, budget allocation and expiry.

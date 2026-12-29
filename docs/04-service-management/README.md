@@ -1,7 +1,5 @@
 [Home](../../README.md) › Service Management
 
-![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
-
 # Service Management
 
 A service makes a registered model available to institutions. It connects the model to its endpoint, defines the price and specifies the allowed tiers.

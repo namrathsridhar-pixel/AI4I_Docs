@@ -1,7 +1,5 @@
 [Home](../../README.md) › Logs Dashboard
 
-![Implementation path, step 6 of 6: Monitor and track.](../assets/strip-6.svg)
-
 # Logs Dashboard
 
 The Logs Dashboard lists the requests processed by each service, with the complete trace of each request. Use it to investigate failed or slow requests.

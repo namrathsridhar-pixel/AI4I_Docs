@@ -1,7 +1,5 @@
 [Home](../../README.md) › [Introduction](README.md) › Readiness checklist
 
-![Implementation path, step 2 of 6: Plan and prepare.](../assets/strip-2.svg)
-
 # Readiness checklist
 
 Check each item before you start the setup, so that the details needed at each step are available. The Admin and the Institution Admin each have a separate checklist.

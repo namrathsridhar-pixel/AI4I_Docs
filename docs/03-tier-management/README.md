@@ -1,7 +1,5 @@
 [Home](../../README.md) › Tier Management
 
-![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
-
 # Tier Management
 
 A tier is a named set of usage limits. Each institution is assigned one tier, which applies the same limits to every institution assigned to it.

@@ -1,7 +1,5 @@
 [Home](../../README.md) › AI/ML Model types
 
-![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
-
 # AI/ML Model types
 
 The model task type defines the task that a model performs. It determines the request format, the unit of measurement and the pricing of the service.

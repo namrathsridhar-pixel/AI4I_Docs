@@ -1,7 +1,5 @@
 [Home](../../README.md) › Model Management
 
-![Implementation path, step 3 of 6: Set up models, tiers and services.](../assets/strip-3.svg)
-
 # Model Management
 
 The model registry contains every AI model available on the platform. A model must be registered before it can be offered to institutions as a service.

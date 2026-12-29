@@ -1,7 +1,5 @@
 [Home](../../README.md) › [Introduction](README.md) › End-to-end setup
 
-![Implementation path, step 2 of 6: Plan and prepare.](../assets/strip-2.svg)
-
 # End-to-end setup
 
 This procedure covers the complete sequence from a new platform to the first request from an application. Complete the steps in order. Each step depends on the previous one.

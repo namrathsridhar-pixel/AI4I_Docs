@@ -1,7 +1,5 @@
 [Home](../../README.md) › RBAC
 
-![Implementation path, step 4 of 6: Onboard institutions.](../assets/strip-4.svg)
-
 # RBAC
 
 Role-based access control (RBAC) defines what each user can see and do in the portal. Each user has one role, and each role has a predefined set of permissions.

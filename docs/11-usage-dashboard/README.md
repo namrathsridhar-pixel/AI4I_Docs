@@ -1,7 +1,5 @@
 [Home](../../README.md) › Usage Dashboard
 
-![Implementation path, step 6 of 6: Monitor and track.](../assets/strip-6.svg)
-
 # Usage Dashboard
 
 The Usage Dashboard reports platform usage, request performance and budget consumption. It is the landing page for the Admin, Institution Admins and Usage Viewers.

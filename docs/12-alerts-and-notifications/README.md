@@ -1,7 +1,5 @@
 [Home](../../README.md) › Alerts & Notifications
 
-![Implementation path, step 6 of 6: Monitor and track.](../assets/strip-6.svg)
-
 # Alerts & Notifications
 
 AI4I Orchestrate notifies administrators by email when a configuration changes, a limit is approached or service performance degrades.

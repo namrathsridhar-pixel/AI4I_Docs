@@ -1,7 +1,5 @@
 [Home](../../README.md) › Multi Tenancy
 
-![Implementation path, step 4 of 6: Onboard institutions.](../assets/strip-4.svg)
-
 # Multi Tenancy
 
 One AI4I Orchestrate instance serves multiple organisations. Each organisation is an **institution**, also referred to as a *tenant*, with its own users, applications, API keys, limits and data.
